@@ -1,4 +1,4 @@
-/* megacook.si home page. No network requests, no storage beyond one sizer choice. */
+/* megacook.si home page. No network requests here, no storage beyond one sizer choice. */
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
