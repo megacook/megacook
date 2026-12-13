@@ -2,7 +2,7 @@
  "slug": "megacook-for-codex",
  "title": "megacook for Codex: install the skill and check it loaded",
  "desc": "How to install the free megacook skill in ChatGPT Codex with one command, check it loaded with spells, and what megacook and swarm do. Not tested by us yet.",
- "summary": "To use megacook in Codex, run npx skills add megacook/megacook -g -a codex in a terminal, then type spells in Codex. We have not run this one ourselves.",
+ "summary": "To use megacook in Codex, run npx skills add megacook/megacook -g -a codex in a terminal, then type spells in Codex. The install is tested on a Mac; using megacook inside Codex is not.",
  "category": "Tools",
  "related": [
   "install",
@@ -13,7 +13,7 @@
  "qa": [
   [
    "How do I install megacook in Codex?",
-   "<p>Run this in a terminal:</p><p><code>npx skills add megacook/megacook -g -a codex</code></p><p>This command has not been run by us.</p><p>More install options are on the <a href=\"/guides/install/\">install guide</a> and in the <a href=\"/#get\">install box</a>.</p>"
+   "<p>Run this in a terminal:</p><p><code>npx skills add megacook/megacook -g -a codex</code></p><p>We ran this install command on a Mac and the skill landed in the right folder. We have not used megacook inside Codex yet.</p><p>More install options are on the <a href=\"/guides/install/\">install guide</a> and in the <a href=\"/#get\">install box</a>.</p>"
   ],
   [
    "How do I check megacook loaded?",
@@ -29,7 +29,7 @@
   ],
   [
    "Was megacook tested on Codex?",
-   "<p>No. The only setup we tested is Claude Code on a Mac. The install command for Codex uses npx skills, a third-party open-source installer, and has not been run by us. It should work because Agent Skills are an open standard, but we have not seen it. If it does not load, check the tool's own documentation.</p>"
+   "<p>No. The only setup we tested is Claude Code on a Mac. The install command for Codex uses npx skills, a third-party open-source installer. We ran it on a Mac and the skill landed in the right folder. It should work because Agent Skills are an open standard, but we have not seen it. If it does not load, check the tool's own documentation.</p>"
   ],
   [
    "What is npx skills?",

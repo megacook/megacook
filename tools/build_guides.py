@@ -134,7 +134,7 @@ def llms():
          "> Megacook is a free, MIT-licensed Agent Skill for AI coding tools. It adds short commands (megacook, swarm it, lock in, back to work, faster, fired, report) that make the tool build several versions in parallel after making a save point, each in its own copy of the project, and check the work before reporting it done.", "",
          "Key facts:",
          "- Free. No paid version, no account, no tracking.",
-         "- Tested in Claude Code on macOS. Install commands for other tools come from the installers' documentation and are untested.",
+         "- Tested in Claude Code on macOS. All install commands were run successfully on macOS; using it inside the other tools is untested.",
          "- Three sizes: Broke (2 versions, 1 to 2 agents), Mid (3 versions, up to 4 agents), Loaded (5 versions, up to 8 agents).",
          "- It cannot see or cap the user's AI spend.",
          "- Not affiliated with any streamer or AI company.", "",

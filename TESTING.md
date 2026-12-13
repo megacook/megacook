@@ -43,7 +43,6 @@ Everything megacook claims has been run. Everything that has not been run is lis
 
 Nothing below is claimed to work.
 
-- **The GitHub install command** (`/plugin install megacook --marketplace megacook/megacook`). The repo is not published yet. Only the same route from a local folder was tested.
 - **Copying to `~/.claude/skills/`** (the all-projects location). Only the per-project location was tested.
 - **Any tool other than Claude Code.** None is installed on this machine.
 - **Windows and Linux.** The helper needs bash and git; on Windows that means Git for Windows. Not run there.
@@ -72,7 +71,7 @@ Run against the local copy at `http://localhost:4173` in Chrome on this Mac.
 
 Not tested on the site: Safari, Firefox, a real phone, a screen reader, the pages with JavaScript switched off (fallback text is in the page but was not looked at), the clipboard copy on a live https address, the redirects, and the IndexNow script.
 
-The Copilot install command comes from GitHub's documentation. Codex, Grok Build and Antigravity use `npx skills`, a third-party installer. None of them has been run.
+All six published install commands were run from GitHub on 13 December 2026 in a throwaway home folder on this Mac. Claude Code installed the plugin and answered `SPELLS`. For Codex, Grok Build, Antigravity, Copilot and the general command, the skill file landed in the folder that tool reads. Those tools themselves were not opened.
 
 Plan prices and limits in the calculator were read from the providers' own pages on 13 December 2026 through a tool that summarises pages, so check them against the live pages before launch.
 

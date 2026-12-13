@@ -2,7 +2,7 @@
  "slug": "megacook-for-cursor-grok-build",
  "title": "megacook for Cursor and Grok Build: install and check it loaded",
  "desc": "How to install the free megacook skill in Grok Build (the new name for Cursor), check it loaded with spells, and what megacook and swarm do. Not tested yet.",
- "summary": "Cursor is now called Grok Build. Install megacook there with npx skills add megacook/megacook -g -a grok -a cursor, then type spells. We have not run this ourselves.",
+ "summary": "Cursor is now called Grok Build. Install megacook there with npx skills add megacook/megacook -g -a grok -a cursor, then type spells. The install is tested on a Mac; using megacook inside Grok Build is not.",
  "category": "Tools",
  "related": [
   "install",
@@ -13,7 +13,7 @@
  "qa": [
   [
    "How do I install megacook in Grok Build (Cursor)?",
-   "<p>Cursor is now Grok Build (renamed 30 Nov 2026). Run this in a terminal; it covers both names:</p><p><code>npx skills add megacook/megacook -g -a grok -a cursor</code></p><p>This command has not been run by us.</p><p>More install options are on the <a href=\"/guides/install/\">install guide</a> and in the <a href=\"/#get\">install box</a>.</p>"
+   "<p>Cursor is now Grok Build (renamed 30 Nov 2026). Run this in a terminal; it covers both names:</p><p><code>npx skills add megacook/megacook -g -a grok -a cursor</code></p><p>We ran this install command on a Mac and the skill landed in the right folder. We have not used megacook inside Grok Build yet.</p><p>More install options are on the <a href=\"/guides/install/\">install guide</a> and in the <a href=\"/#get\">install box</a>.</p>"
   ],
   [
    "How do I check megacook loaded?",
@@ -29,7 +29,7 @@
   ],
   [
    "Was megacook tested on Grok Build (Cursor)?",
-   "<p>No. The only setup we tested is Claude Code on a Mac. The install command for Grok Build (Cursor) uses npx skills, a third-party open-source installer, and has not been run by us. It should work because Agent Skills are an open standard, but we have not seen it. If it does not load, check the tool's own documentation.</p>"
+   "<p>No. The only setup we tested is Claude Code on a Mac. The install command for Grok Build (Cursor) uses npx skills, a third-party open-source installer. We ran it on a Mac and the skill landed in the right folder. It should work because Agent Skills are an open standard, but we have not seen it. If it does not load, check the tool's own documentation.</p>"
   ],
   [
    "Is Cursor now called Grok Build?",

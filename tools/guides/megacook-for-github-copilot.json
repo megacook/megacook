@@ -2,7 +2,7 @@
  "slug": "megacook-for-github-copilot",
  "title": "megacook for GitHub Copilot: install and check it loaded",
  "desc": "How to install the free megacook skill for GitHub Copilot with gh skill install, check it loaded with spells, and what megacook and swarm do. Not tested yet.",
- "summary": "To use megacook with GitHub Copilot, run gh skill install megacook/megacook megacook --scope user, then type spells. The command comes from GitHub's docs and we have not run it.",
+ "summary": "To use megacook with GitHub Copilot, run gh skill install megacook/megacook megacook --scope user, then type spells. The install is tested on a Mac; using megacook inside Copilot is not.",
  "category": "Tools",
  "related": [
   "install",
@@ -13,7 +13,7 @@
  "qa": [
   [
    "How do I install megacook in GitHub Copilot?",
-   "<p>Run this in a terminal:</p><p><code>gh skill install megacook/megacook megacook --scope user</code></p><p>This command has not been run by us.</p><p>More install options are on the <a href=\"/guides/install/\">install guide</a> and in the <a href=\"/#get\">install box</a>.</p>"
+   "<p>Run this in a terminal:</p><p><code>gh skill install megacook/megacook megacook --scope user</code></p><p>We ran this install command on a Mac and the skill landed in the right folder. We have not used megacook inside Copilot yet.</p><p>More install options are on the <a href=\"/guides/install/\">install guide</a> and in the <a href=\"/#get\">install box</a>.</p>"
   ],
   [
    "How do I check megacook loaded?",
@@ -29,7 +29,7 @@
   ],
   [
    "Was megacook tested on GitHub Copilot?",
-   "<p>No. The only setup we tested is Claude Code on a Mac. The install command for GitHub Copilot comes from GitHub's documentation and has not been run by us. It should work because Agent Skills are an open standard, but we have not seen it. If it does not load, check the tool's own documentation.</p>"
+   "<p>No. The only setup we tested is Claude Code on a Mac. The install command for GitHub Copilot uses GitHub's own command line tool. We ran it on a Mac and the skill landed in the right folder. It should work because Agent Skills are an open standard, but we have not seen it. If it does not load, check the tool's own documentation.</p>"
   ],
   [
    "What do I need before running the Copilot command?",

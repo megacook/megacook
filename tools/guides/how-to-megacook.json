@@ -33,7 +33,7 @@
   ],
   [
    "Does megacook work in any AI coding tool?",
-   "<p>It was tested in Claude Code on a Mac. For other tools the install commands come from the installers' documentation and have not been run by us. See <a href=\"/guides/install/\">How to install megacook</a>.</p>"
+   "<p>It was tested in Claude Code on a Mac. For other tools the install commands work, but we have not used megacook inside those tools yet. See <a href=\"/guides/install/\">How to install megacook</a>.</p>"
   ]
  ]
 }

@@ -32,7 +32,7 @@
   ],
   [
    "How do I try it safely?",
-   "<p>Use a copy of a tiny project, with a save point you can go back to (<a href=\"/guides/how-to-undo-ai-code-changes/\">How to undo AI code changes and restore your project</a>). Install steps are in the <a href=\"/#get\">install box</a>. The install command comes from each tool's documentation for tools other than Claude Code, and has not been run by us. Tell us how it goes.</p>"
+   "<p>Use a copy of a tiny project, with a save point you can go back to (<a href=\"/guides/how-to-undo-ai-code-changes/\">How to undo AI code changes and restore your project</a>). Install steps are in the <a href=\"/#get\">install box</a>.  Tell us how it goes.</p>"
   ]
  ],
  "category": "Build"

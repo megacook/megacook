@@ -91,7 +91,7 @@ Say `switch to loaded` (or `mid`, or `broke`) to change it.
 |---|---|---|
 | Claude Code | OpenAI Codex, Grok Build (was Cursor), Antigravity (replaced Gemini CLI), GitHub Copilot, OpenCode, Windsurf, Amp, Goose, Cline, Zed | None found yet |
 
-"Should work" means the tool's own documentation says it loads skills in this format. Nobody has run megacook there yet. Every test and its result is in [TESTING.md](TESTING.md).
+"Should work" means the tool's own documentation says it loads skills in this format. The install commands have been run and work, but nobody has used megacook inside those tools yet. Every test and its result is in [TESTING.md](TESTING.md).
 
 ## Not affiliated
 
