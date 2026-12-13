@@ -76,7 +76,7 @@ The Copilot install command comes from GitHub's documentation. Codex, Grok Build
 
 Plan prices and limits in the calculator were read from the providers' own pages on 13 December 2026 through a tool that summarises pages, so check them against the live pages before launch.
 
-All 84 internal link targets load (73 guides).
+All internal link targets load (75 guides).
 
 ## Cost of testing
 
