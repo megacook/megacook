@@ -10,3 +10,4 @@ __pycache__/
 /LAUNCH.md
 /design/
 /tools/guides/FACTS.md
+.netlify/
