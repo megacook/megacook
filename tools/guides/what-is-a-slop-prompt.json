@@ -1,0 +1,34 @@
+{
+ "slug": "what-is-a-slop-prompt",
+ "title": "What is a slop prompt? Slop prompt meaning",
+ "desc": "A slop prompt is a lazy, low-effort instruction to an AI, like \"make it good\". What the term means, the joke behind it and when a short prompt is fine.",
+ "summary": "A slop prompt is a lazy, low-effort instruction given to an AI, such as \"make me an app\" with no detail. It is also a joke: \"my job is to write slop prompts\".",
+ "category": "Slang",
+ "related": [
+  "what-is-ai-slop",
+  "what-is-a-prompt-overlord",
+  "what-is-vibe-coding"
+ ],
+ "qa": [
+  [
+   "What is a slop prompt?",
+   "<p>A slop prompt is a short, vague instruction you give an AI without thinking much. \"Make it better\" and \"build a game\" are examples. People often say it as a joke about how little effort they put in.</p>"
+  ],
+  [
+   "Why do people say \"my job is to write slop prompts\"?",
+   "<p>It is a joke about the new way of working. The AI writes the code. The person only types the orders. The full line is usually \"your job is to write code, my job is to write slop prompts\". It spread through live-coding streams and social posts.</p>"
+  ],
+  [
+   "Do slop prompts work?",
+   "<p>Sometimes, for small or common things. For bigger jobs the AI has to guess what you mean, and guesses are often wrong. A slop prompt plus a check works better than a slop prompt alone. Try <a href=\"/guides/boot-it-and-verify/\">\"Boot it and verify\" prompt</a>.</p>"
+  ],
+  [
+   "How do I make a slop prompt better?",
+   "<ol><li>Say what you want and what done looks like.</li><li>Ask for more than one version.</li><li>Ask it to run the result and report what it checked.</li></ol><p>The <a href=\"/rage/\">rage prompt generator</a> can wrap a short prompt in these habits.</p>"
+  ],
+  [
+   "Is a slop prompt the same as slop mode?",
+   "<p>No. A slop prompt is a lazy instruction. Slop mode is a megacook command that asks for the fastest rough version with no testing, on purpose.</p>"
+  ]
+ ]
+}

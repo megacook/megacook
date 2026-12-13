@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-run-multiple-ai-agents-at-once",
+ "title": "How to run multiple AI agents in parallel (no coding)",
+ "desc": "How to run multiple AI agents in parallel on one project: split the job, give each agent its own files, then combine the results. Plain prompts, no code.",
+ "summary": "To run AI agents in parallel, split the job into pieces that share no files, ask your AI tool to start one sub-agent per piece at the same time, then combine only the pieces that ran. More agents use your plan faster.",
+ "category": "How to",
+ "related": [
+  "what-is-an-agent-swarm",
+  "what-are-sub-agents",
+  "what-is-a-git-worktree",
+  "megacook-vs-swarm"
+ ],
+ "qa": [
+  [
+   "How do I run multiple AI agents at once?",
+   "<p>Ask the main AI to split the job and hand each piece to its own helper. Type:</p><p><code>Split this job into pieces that do not touch the same files. Start one sub-agent for each piece and run them at the same time. When they finish, combine the results and tell me which pieces actually ran.</code></p>"
+  ],
+  [
+   "What is parallel agents coding?",
+   "<p>It means several AI helpers work on different parts of a project at the same moment instead of one after another. The helpers are called <a href=\"/guides/what-are-sub-agents/\">sub-agents</a>. The group is a <a href=\"/guides/what-is-an-agent-swarm/\">swarm</a>.</p>"
+  ],
+  [
+   "How do I stop agents overwriting each other?",
+   "<p>Two things. First, split by files: one agent per page or per feature, never two agents on the same file. Second, give each agent its own copy of the project. That is a <a href=\"/guides/what-is-a-git-worktree/\">git worktree</a>. Prompt: <code>Give each agent its own separate copy of the project so they cannot overwrite each other.</code></p>"
+  ],
+  [
+   "What is the easiest way to do it?",
+   "<p>Install the free <a href=\"/#get\">megacook skill</a> and type <code>swarm it</code>. It splits the job into pieces that share no files, starts one sub-agent per piece, and merges only the pieces that ran.</p>"
+  ],
+  [
+   "Does running more agents cost more?",
+   "<p>Yes, use it up faster. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation (Anthropic docs). Start with two agents and see how fast your plan drains. The <a href=\"/calculator/\">calculator</a> shows sizes for each plan.</p>"
+  ],
+  [
+   "When should I not use parallel agents?",
+   "<p>When the job is one small file, or when every piece must change the same files. Then one agent is faster and safer.</p>"
+  ]
+ ]
+}

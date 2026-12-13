@@ -1,0 +1,39 @@
+{
+ "slug": "megacook-for-github-copilot",
+ "title": "megacook for GitHub Copilot: install and check it loaded",
+ "desc": "How to install the free megacook skill for GitHub Copilot with gh skill install, check it loaded with spells, and what megacook and swarm do. Not tested yet.",
+ "summary": "To use megacook with GitHub Copilot, run gh skill install megacook/megacook megacook --scope user, then type spells. The command comes from GitHub's docs and we have not run it.",
+ "category": "Tools",
+ "related": [
+  "install",
+  "what-is-megacook",
+  "what-is-an-agent-swarm",
+  "best-ai-plan-for-vibe-coding"
+ ],
+ "qa": [
+  [
+   "How do I install megacook in GitHub Copilot?",
+   "<p>Run this in a terminal:</p><p><code>gh skill install megacook/megacook megacook --scope user</code></p><p>This command has not been run by us.</p><p>More install options are on the <a href=\"/guides/install/\">install guide</a> and in the <a href=\"/#get\">install box</a>.</p>"
+  ],
+  [
+   "How do I check megacook loaded?",
+   "<p>Open a new session in the tool and type <code>spells</code>. If megacook loaded, it lists its commands. If nothing happens, start a fresh session and try again.</p>"
+  ],
+  [
+   "What does megacook ask the first time?",
+   "<p>The first run asks which plan size you want: Broke, Mid or Loaded. If you do not answer, it uses Broke. Change it later by typing \"switch to mid\" or \"switch to loaded\".</p><table class=\"plans\"><tr><th>Size</th><th>Versions</th><th>Agents at once</th></tr><tr><td>Broke</td><td>2, one after another</td><td>1 to 2</td></tr><tr><td>Mid</td><td>3</td><td>up to 4</td></tr><tr><td>Loaded</td><td>5</td><td>up to 8</td></tr></table><p>These are megacook's suggestions, not numbers from any provider. Switch with \"switch to mid\" or similar. The <a href=\"/calculator/\">calculator</a> matches a plan to a size.</p>"
+  ],
+  [
+   "What do megacook and swarm do here?",
+   "<p><b>megacook</b> (for example <code>megacook 3</code>) builds several different versions, each in its own separate copy of the project, runs each one, keeps the best and removes the rest.</p><p><b>swarm it</b> splits a job into pieces that share no files, starts one sub-agent per piece at once, and merges only the pieces that ran. Both make a save point first (a git commit and tag) and never rewrite or delete git history.</p>"
+  ],
+  [
+   "Was megacook tested on GitHub Copilot?",
+   "<p>No. The only setup we tested is Claude Code on a Mac. The install command for GitHub Copilot comes from GitHub's documentation and has not been run by us. It should work because Agent Skills are an open standard, but we have not seen it. If it does not load, check the tool's own documentation.</p>"
+  ],
+  [
+   "What do I need before running the Copilot command?",
+   "<p>The command uses <code>gh</code>, the GitHub command line tool. If <code>gh</code> is missing or the command is not recognised, check GitHub's own documentation for how to install skills in Copilot.</p>"
+  ]
+ ]
+}

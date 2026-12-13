@@ -1,0 +1,29 @@
+{
+ "slug": "what-is-megacook",
+ "title": "What is megacook? Megacooking explained",
+ "desc": "Megacook means making an AI coding tool build several versions of something at once and keeping the best. What megacooking means, where it came from and how to do it.",
+ "summary": "To megacook is to make an AI coding tool build several different versions of the same thing at once, then keep the best one. It is vibe coding slang from late 2026.",
+ "qa": [
+  [
+   "What does megacook mean?",
+   "<p>To megacook is to tell an AI coding tool to build several different versions of what you asked for at the same time, compare them, and keep the best. \"Cooking\" is slang for an AI working on something; megacooking is doing it many times over in parallel. A typical order: \"megacook 5 versions of the main menu\".</p>"
+  ],
+  [
+   "Where does megacook come from?",
+   "<p>From live-coding streams in late 2026, where short, angry prompts like \"megacook 5 versions\" and \"swarm it hard\" were typed at AI coding tools. Related phrases: \"cook the fuck out of it\" and \"super mega ultra cook\".</p>"
+  ],
+  [
+   "How do I megacook?",
+   "<p>In a plain AI tool, type it and the tool will take its best guess at what you mean. With the free <a href=\"/#get\">megacook skill</a> installed, the word triggers fixed steps:</p><ol><li>A save point of your project.</li><li>Several different versions, each in its own separate copy.</li><li>Every version is run to see which ones work.</li><li>The best is kept, the rest removed, and a short report printed.</li></ol>"
+  ],
+  [
+   "Does megacooking cost more?",
+   "<p>Yes. Each version is extra work for the AI and uses more of your plan or API credit. One measured example: a three-version megacook of a small browser game in Claude Code cost about $7 at API list prices. The <a href=\"/calculator/\">megacook calculator</a> suggests a size for your plan.</p>"
+  ],
+  [
+   "What is the difference between megacook and swarm?",
+   "<p>Megacook builds several versions of one thing and keeps one. A <a href=\"/guides/what-is-an-agent-swarm/\">swarm</a> splits one job into pieces and builds them at the same time.</p>"
+  ]
+ ],
+ "category": "Megacook"
+}

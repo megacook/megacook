@@ -1,0 +1,35 @@
+{
+ "slug": "what-is-a-save-point",
+ "title": "What is a save point? Checkpoint before AI coding changes",
+ "desc": "A save point is a saved copy of your project's current state that you can return to. Why to make one before AI changes, and the exact prompt to use.",
+ "summary": "A save point is a saved snapshot of your project at one moment that you can go back to. Make one before asking AI for big changes so a bad result costs you nothing.",
+ "category": "How to",
+ "related": [
+  "how-to-undo-ai-code-changes",
+  "how-to-stop-ai-breaking-working-code",
+  "is-megacook-safe",
+  "what-is-a-git-worktree"
+ ],
+ "qa": [
+  [
+   "What is a save point in AI coding?",
+   "<p>A snapshot of the project as it is now. If the AI breaks things, you return to it. In git, the standard version-history tool, this is a commit. Megacook also adds a tag so it is easy to find.</p>"
+  ],
+  [
+   "How do I make a checkpoint before AI changes?",
+   "<p>Type: <code>Save the current state of the project so I can go back to it. Tell me how you saved it.</code> Do this before every big request.</p>"
+  ],
+  [
+   "How do I go back to a save point?",
+   "<p>Type: <code>Restore the project to the last save point. Show me what will change first.</code> More in <a href=\"/guides/how-to-undo-ai-code-changes/\">how to undo AI changes</a>.</p>"
+  ],
+  [
+   "Does megacook make save points?",
+   "<p>Yes, before every megacook or swarm, and it never rewrites or deletes git history. <code>fired</code> restores the last save point. See <a href=\"/guides/is-megacook-safe/\">Is megacook safe</a> and <a href=\"/#get\">get the skill</a>.</p>"
+  ],
+  [
+   "How often should I save?",
+   "<p>Before any change you would be sad to lose. A good rule: save before each new request that touches several things.</p>"
+  ]
+ ]
+}

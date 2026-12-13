@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-get-ai-to-build-multiple-versions",
+ "title": "How to get AI to make multiple versions and pick the best",
+ "desc": "How to get AI to generate several different versions of your app or page, run them, and pick the best one. Exact prompts for non-coders.",
+ "summary": "To get AI to make several versions, ask for a set number of genuinely different approaches, ask it to run each one, then ask which is best and why. Keep that one and remove the rest.",
+ "category": "How to",
+ "related": [
+  "how-to-megacook",
+  "what-is-megacook",
+  "what-is-one-shotting",
+  "how-to-check-ai-code-works"
+ ],
+ "qa": [
+  [
+   "How do I get AI to make multiple versions of something?",
+   "<p>Say the number and say they must differ. Type:</p><p><code>Make 3 versions of [thing]. Each must use a different approach, not the same idea with different colours. Describe each in one sentence first.</code></p><p>Asking for a one-sentence description first stops the AI making three copies of one idea.</p>"
+  ],
+  [
+   "How do I make AI generate several options and pick the best?",
+   "<ol><li><code>Run each version.</code></li><li><code>Compare them on [what matters to you, e.g. looks clean on a phone, loads fast, no errors].</code></li><li><code>Pick the best one, say why, and say what you did not check.</code></li><li><code>Keep the best and remove the others.</code></li></ol><p>If you want to choose yourself, say: <code>Show me all three and let me choose.</code></p>"
+  ],
+  [
+   "Why not just ask for one version and fix it?",
+   "<p>One try is a guess. Three tries show you what is possible and the best one is usually better than the average. It uses more of your plan, so use it on things that matter.</p>"
+  ],
+  [
+   "How do I keep the versions from mixing together?",
+   "<p>Ask for each version in its own folder or its own copy of the project: <code>Keep each version completely separate from the others.</code> The <a href=\"/#get\">megacook skill</a> does this with a <a href=\"/guides/what-is-a-git-worktree/\">git worktree</a> per version and cleans up after.</p>"
+  ],
+  [
+   "Is this the same as megacook?",
+   "<p>Yes. <a href=\"/guides/how-to-megacook/\">Megacook</a> is a short word for this exact method: several different versions, run each, keep the best, remove the rest.</p>"
+  ]
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "what-is-rage-prompting",
+ "title": "What is rage prompting? Rage prompts explained",
+ "desc": "Rage prompting is typing short, angry, all-caps orders at an AI instead of careful instructions. What a rage prompt is, whether it works and how to write one.",
+ "summary": "Rage prompting (sometimes written rageprompting) is giving an AI short, angry, all-caps orders instead of careful instructions. The anger does nothing. The specific demands inside a good rage prompt do.",
+ "qa": [
+  [
+   "What is rage prompting?",
+   "<p>Rage prompting is typing short, furious orders at an AI, usually in capitals, instead of polite, detailed instructions. The message itself is called a rage prompt. A typical one: \"MEGACOOK 5 VERSIONS. MAKE NO MISTAKES. STOP TELLING ME IT WORKS.\"</p>"
+  ],
+  [
+   "Does rage prompting work?",
+   "<p>Not because of the rage. Capitals and swearing do not make an AI model more capable. What helps is what a good rage prompt demands: several attempts instead of one, proof that the result was actually run, and no claims of success without a check.</p>"
+  ],
+  [
+   "What makes a good rage prompt?",
+   "<ul><li><b>A number.</b> \"Five versions\" beats \"make it good\".</li><li><b>A check.</b> \"Boot it and verify\" means the AI has to run it.</li><li><b>A stop on excuses.</b> \"Stop telling me it works\" asks for evidence.</li></ul>"
+  ],
+  [
+   "Is there a rage prompt generator?",
+   "<p>Yes. The <a href=\"/rage/\">rage button</a> turns a plain request into a rage prompt. Type what you want, pick how mad you are, copy the result. It runs in your browser and sends nothing anywhere.</p>"
+  ],
+  [
+   "Do the words megacook and swarm do anything on their own?",
+   "<p>In a plain AI tool they are just words and the tool guesses. With the <a href=\"/#get\">megacook skill</a> installed, \"megacook\", \"swarm it\" and \"lock in\" trigger fixed steps: a save point, separate copies, real checks and a report.</p>"
+  ],
+  [
+   "Is it rage prompt or rageprompt?",
+   "<p>Both get used. \"Rage prompt\", two words, is the more common spelling. \"Rageprompt\" and \"rageprompting\" mean the same thing.</p>"
+  ],
+  [
+   "Does rage prompt mean anything else?",
+   "<p>Yes. Some product teams use \"rage prompt\" for the frustrated messages people send when an AI keeps getting it wrong, such as \"no, that is not what I asked\". That is the chat version of a rage click.</p>"
+  ]
+ ],
+ "category": "Slang",
+ "related": [
+  "rage-prompt-examples",
+  "rage-prompt-generator",
+  "what-does-make-no-mistakes-mean",
+  "vibe-coding-slang"
+ ]
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Megacook calculator: how many AI agents can your plan take? | Megacook</title>
+<meta name="description" content="Pick your AI coding tool and plan. The megacook calculator tells you how many versions and parallel agents to run: Broke, Mid or Loaded.">
+<link rel="canonical" href="https://megacook.si/calculator/">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Megacook">
+<meta property="og:title" content="Megacook calculator: how many AI agents can your plan take?">
+<meta property="og:description" content="Pick your AI coding tool and plan. The megacook calculator tells you how many versions and parallel agents to run: Broke, Mid or Loaded.">
+<meta property="og:url" content="https://megacook.si/calculator/">
+<meta property="og:image" content="https://megacook.si/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body class="sub">
+<div class="hull">
+  <div class="top small">
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br>UNIT MC-0.1.0 // CLASS: OVERLORD</div>
+    <div class="barcode" aria-hidden="true"></div>
+  </div>
+  <nav class="nav small" aria-label="Site">
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+  </nav>
+
+  <main>
+    <h1><span>How hard</span> <span class="out">can you cook?</span></h1>
+    <div class="stripes" aria-hidden="true"></div>
+    <section class="band first" id="calculator">
+      <p>More agents means more of your plan used, faster. Pick what you pay for and this tells you which size to run. Megacook is free on every size.</p>
+      <div class="sizer" id="sizer">
+        <div>
+          <div class="field"><label class="small" for="s-tool">Your tool</label><select id="s-tool"></select></div>
+          <div class="field" style="margin-top:14px"><label class="small" for="s-plan">Your plan</label><select id="s-plan"></select></div>
+          <p class="fine" style="margin-top:14px">The size is our suggestion, not a number from the provider. Providers change prices and limits often, so check their page before you rely on it. Megacook cannot see your usage or your bill, and it cannot cap what you spend.</p>
+        </div>
+        <div class="plate" aria-live="polite">
+          <div class="small">Run it on</div>
+          <div class="tier" id="s-tier">Broke</div>
+          <dl>
+            <dt>Versions per megacook</dt><dd id="s-versions">2, one after another</dd>
+            <dt>Agents at once</dt><dd id="s-agents">1 to 2</dd>
+            <dt>Listed price</dt><dd id="s-price">-</dd>
+          </dl>
+          <p class="limits"><b>What the provider says about limits:</b> <span id="s-limits">-</span></p>
+          <p class="limits" id="s-note" hidden></p>
+          <p class="fine" style="margin:12px 0 0"><a id="s-src" href="#" rel="noopener">Provider's page</a> // last checked <span id="s-date">-</span></p>
+          <div class="set"><span>Then tell it:</span> <code id="s-say">switch to broke</code></div>
+        </div>
+      </div>
+      <noscript>
+        <table class="plans">
+          <tr><th>Size</th><th>Versions per megacook</th><th>Agents at once</th><th>Roughly</th></tr>
+          <tr><td>Broke</td><td>2, one after another</td><td>1 to 2</td><td>Free and cheapest plans</td></tr>
+          <tr><td>Mid</td><td>3</td><td>up to 4</td><td>Standard paid plans</td></tr>
+          <tr><td>Loaded</td><td>5</td><td>up to 8</td><td>Top plans</td></tr>
+        </table>
+      </noscript>
+    </section>
+
+    <div class="center" style="margin-top:60px">
+      <div class="block"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a></div>
+    </div>
+  </main>
+  <footer class="small">
+    <div class="links">
+      <a href="/">Megacook</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/rage/">Rage button</a>
+      <a href="/guides/">Guides</a>
+      <a href="/chat/">Chat apps</a>
+      <a href="/fine-print/">Fine print</a>
+      <a href="https://github.com/megacook/megacook">GitHub</a>
+    </div>
+    <div>Free. MIT licence. No accounts, no tracking, no cookies.</div>
+    <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
+  </footer>
+</div>
+<script src="/assets/plans.js" defer></script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

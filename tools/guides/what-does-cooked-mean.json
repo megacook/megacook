@@ -1,0 +1,29 @@
+{
+ "slug": "what-does-cooked-mean",
+ "title": "What do cooking, cooked and \"let it cook\" mean in AI coding?",
+ "desc": "In vibe coding, cooking means the AI is working well, cooked means it is ruined, and overcooked means it went too far. The cooking slang explained.",
+ "summary": "In AI coding slang, \"cooking\" means the AI is working and doing well, \"cooked\" means something is ruined or done for, and \"overcooked\" means the AI went too far.",
+ "qa": [
+  [
+   "What does cooking mean?",
+   "<p>To cook is to work on something and do it well. \"It's cooking\" means the AI is busy and it is going well. \"Let it cook\" means leave it alone and let it finish.</p>"
+  ],
+  [
+   "What does cooked mean?",
+   "<p>The opposite: done for. \"The project is cooked\" means it is broken past easy repair. \"I'm cooked\" means I am out of options, or out of usage on my AI plan.</p>"
+  ],
+  [
+   "What does overcooked mean?",
+   "<p>The AI did too much: rewrote things nobody asked it to touch, or added features until it broke.</p>"
+  ],
+  [
+   "What is a megacook?",
+   "<p>Cooking several versions at once and keeping the best. See <a href=\"/guides/what-is-megacook/\">What is megacook</a>.</p>"
+  ],
+  [
+   "What do I do when my project is cooked?",
+   "<p>Go back to a point where it worked. If your tool made save points, restore the last one. The <a href=\"/#get\">megacook skill</a> makes a save point before every big job, and the word \"fired\" puts the project back to it.</p>"
+  ]
+ ],
+ "category": "Slang"
+}

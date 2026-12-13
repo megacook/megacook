@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make a Roblox simulator game with AI (beginner steps) | Megacook</title>
+<meta name="description" content="How to make a simulator game on Roblox with AI: plan the click-collect-upgrade loop, get Luau scripts from AI, add pets or zones later, and test with Play.">
+<link rel="canonical" href="https://megacook.si/guides/how-to-make-a-roblox-simulator-with-ai/">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Megacook">
+<meta property="og:title" content="How to make a Roblox simulator game with AI (beginner steps)">
+<meta property="og:description" content="How to make a simulator game on Roblox with AI: plan the click-collect-upgrade loop, get Luau scripts from AI, add pets or zones later, and test with Play.">
+<meta property="og:url" content="https://megacook.si/guides/how-to-make-a-roblox-simulator-with-ai/">
+<meta property="og:image" content="https://megacook.si/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to make a Roblox simulator game with AI (beginner steps)", "description": "How to make a simulator game on Roblox with AI: plan the click-collect-upgrade loop, get Luau scripts from AI, add pets or zones later, and test with Play.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://megacook.si/guides/how-to-make-a-roblox-simulator-with-ai/", "author": {"@type": "Organization", "name": "Megacook", "url": "https://megacook.si/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I make a simulator game on Roblox?", "acceptedAnswer": {"@type": "Answer", "text": "Write the loop in one line: click a thing, get coins, buy a bigger tool. In Roblox Studio ( Roblox Studio setup page ) make one object players can interact with. Ask an AI for a script that adds coins when it is used. Show coins on screen. Add one upgrade that makes each action give more. Test with Play. Then add zones, pets or ranks, one at a time."}}, {"@type": "Question", "name": "What should I ask the AI for?", "acceptedAnswer": {"@type": "Answer", "text": "Write a Luau Script for Roblox Studio. When a player clicks a Part named Rock with a ClickDetector, add 1 to a Coins leaderstat. Say where the script goes and what to name things. Add an upgrade: if the player has 50 Coins, let them spend 50 to make each click give 2. Explain every line like I am 12. Ask for one change at a time."}}, {"@type": "Question", "name": "Where do the scripts go and what runs where?", "acceptedAnswer": {"@type": "Answer", "text": "The docs say server scripts go in ServerScriptService and client scripts in StarterPlayerScripts . Keep the coin counting on the server. Ask: Which parts of this should be server-side so players cannot cheat? Tell me which container each file goes in."}}, {"@type": "Question", "name": "How do I add pets, zones or ranks?", "acceptedAnswer": {"@type": "Answer", "text": "After the first loop works. Ask for one at a time: Add a second zone that unlocks when the player reaches 500 Coins. Test, then move on. Every new system is a new place for bugs, so do not stack five at once."}}, {"@type": "Question", "name": "Can I earn Robux from a simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Roblox has rules for monetising. Read the official Monetize on Roblox page before adding anything that costs Robux. Also read the publishing rules on the publishing page ."}}, {"@type": "Question", "name": "Something broke. What do I do?", "acceptedAnswer": {"@type": "Answer", "text": "Open the Output window while testing, copy the error and send it to the AI. See Roblox AI script not working ."}}]}]}</script>
+</head>
+<body class="guide">
+<div class="hull">
+  <div class="top small">
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br><a href="/guides/">GUIDES</a> // UPDATED 2026-12-13</div>
+    <div class="barcode" aria-hidden="true"></div>
+  </div>
+  <nav class="nav small" aria-label="Site">
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+  </nav>
+  <main>
+    <article class="center plain article">
+      <h1 class="gh">How to make a Roblox simulator game with AI (beginner steps)</h1>
+      <p class="lede">A simulator game has a simple loop: do an action, collect a number, spend it to get stronger. To make one with AI, build that loop first in Roblox Studio and test it before adding pets or zones.</p>
+      <h2>How do I make a simulator game on Roblox?</h2>
+      <ol><li>Write the loop in one line: <i>click a thing, get coins, buy a bigger tool.</i></li><li>In Roblox Studio (<a href="https://create.roblox.com/docs/studio/setup">Roblox Studio setup page</a>) make one object players can interact with.</li><li>Ask an AI for a script that adds coins when it is used.</li><li>Show coins on screen.</li><li>Add one upgrade that makes each action give more.</li><li>Test with Play. Then add zones, pets or ranks, one at a time.</li></ol>
+      <h2>What should I ask the AI for?</h2>
+      <ul><li><code>Write a Luau Script for Roblox Studio. When a player clicks a Part named Rock with a ClickDetector, add 1 to a Coins leaderstat. Say where the script goes and what to name things.</code></li><li><code>Add an upgrade: if the player has 50 Coins, let them spend 50 to make each click give 2.</code></li><li><code>Explain every line like I am 12.</code></li></ul><p>Ask for one change at a time.</p>
+      <h2>Where do the scripts go and what runs where?</h2>
+      <p>The docs say server scripts go in <b>ServerScriptService</b> and client scripts in <b>StarterPlayerScripts</b>. Keep the coin counting on the server. Ask: <code>Which parts of this should be server-side so players cannot cheat? Tell me which container each file goes in.</code></p>
+      <h2>How do I add pets, zones or ranks?</h2>
+      <p>After the first loop works. Ask for one at a time: <code>Add a second zone that unlocks when the player reaches 500 Coins.</code> Test, then move on. Every new system is a new place for bugs, so do not stack five at once.</p>
+      <h2>Can I earn Robux from a simulator?</h2>
+      <p>Roblox has rules for monetising. Read the official <a href="https://create.roblox.com/docs/monetize">Monetize on Roblox page</a> before adding anything that costs Robux. Also read the publishing rules on the <a href="https://create.roblox.com/docs/production/publishing/publish-experiences-and-places">publishing page</a>.</p>
+      <h2>Something broke. What do I do?</h2>
+      <p>Open the Output window while testing, copy the error and send it to the AI. See <a href="/guides/roblox-ai-script-not-working/">Roblox AI script not working</a>.</p>
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/how-to-make-a-roblox-tycoon-with-ai/">How to make a Roblox tycoon game with AI (beginner steps)</a></li><li><a href="/guides/roblox-scripting-with-ai/">Roblox scripting with AI: how to get Luau scripts that work</a></li><li><a href="/guides/how-to-make-a-clicker-game-with-ai/">How to make a clicker or idle game with AI (beginner prompts)</a></li><li><a href="/guides/how-to-make-a-roblox-game-with-ai/">How to make a Roblox game with AI (vibe code Roblox)</a></li></ul>
+    </article>
+    <div class="center" style="margin-top:50px">
+      <div class="block"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
+    </div>
+  </main>
+  <footer class="small">
+    <div class="links">
+      <a href="/">Megacook</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/rage/">Rage button</a>
+      <a href="/guides/">Guides</a>
+      <a href="/chat/">Chat apps</a>
+      <a href="/fine-print/">Fine print</a>
+      <a href="https://github.com/megacook/megacook">GitHub</a>
+    </div>
+    <div>Free. MIT licence. No accounts, no tracking, no cookies.</div>
+    <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
+  </footer>
+</div>
+</body>
+</html>

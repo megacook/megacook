@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make a Roblox game for beginners (step by step) | Megacook</title>
+<meta name="description" content="How to make your own Roblox game as a beginner: install Roblox Studio, learn the Explorer, write Luau scripts, test with Play and publish. Plain steps, no coding needed.">
+<link rel="canonical" href="https://megacook.si/guides/how-to-make-a-roblox-game/">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Megacook">
+<meta property="og:title" content="How to make a Roblox game for beginners (step by step)">
+<meta property="og:description" content="How to make your own Roblox game as a beginner: install Roblox Studio, learn the Explorer, write Luau scripts, test with Play and publish. Plain steps, no coding needed.">
+<meta property="og:url" content="https://megacook.si/guides/how-to-make-a-roblox-game/">
+<meta property="og:image" content="https://megacook.si/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to make a Roblox game for beginners (step by step)", "description": "How to make your own Roblox game as a beginner: install Roblox Studio, learn the Explorer, write Luau scripts, test with Play and publish. Plain steps, no coding needed.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://megacook.si/guides/how-to-make-a-roblox-game/", "author": {"@type": "Organization", "name": "Megacook", "url": "https://megacook.si/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I make my own Roblox game?", "acceptedAnswer": {"@type": "Answer", "text": "Download Roblox Studio. The docs say it is free and works on Windows and Mac. Minimum is Windows 10 or macOS 10.14 and 3 GB of RAM ( Roblox Studio setup page ). Sign in with your Roblox account. Make a new place and add parts to build a small world. Add scripts to make things happen. Press Play to test. Publish when it works. Your first game should take one afternoon, not one month. Make one thing work, then add the next."}}, {"@type": "Question", "name": "What do I need to make a Roblox game?", "acceptedAnswer": {"@type": "Answer", "text": "A computer that runs Studio, a Roblox account, and time. Studio itself is free. You do not need to pay for anything to make and test a game. Some publishing options need extra things like an age check, covered below. The Roblox Studio setup page lists the exact requirements."}}, {"@type": "Question", "name": "What language do Roblox games use?", "acceptedAnswer": {"@type": "Answer", "text": "Roblox scripts use Luau . The docs describe it as \"a fast, small, safe, gradually typed embeddable scripting language derived from Lua 5.1\" ( Luau page ). You do not have to learn it first. You can ask an AI to write it and explain it. See Roblox scripting with AI ."}}, {"@type": "Question", "name": "Where do I put scripts?", "acceptedAnswer": {"@type": "Answer", "text": "The docs say scripts must go in the correct containers. ServerScriptService is for server scripts. StarterPlayerScripts is for general client scripts. ReplicatedStorage is for things shared by both. StarterGui is for scripts that manage the player's screen. Scripts can also live inside the part or model they control. Page: Roblox data model page ."}}, {"@type": "Question", "name": "How do I test my Roblox game?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a mode in the testing dropdown and click Play . Test (F5) starts the game with your avatar. Run (F8) starts it without your avatar. Stop (Shift+F5) ends it and resets things. Script errors and print() messages show in the Output window, which you can open from Studio's Window menu per the docs. Testing page: testing modes ."}}, {"@type": "Question", "name": "How do I publish my Roblox game?", "acceptedAnswer": {"@type": "Answer", "text": "The docs say: go to File > Publish , add a name, icon and thumbnail, pick a genre, write a description, and click Save ( publishing page ). Who can play it depends on your account. For example, the docs say releasing to ages 16+ needs an age check and an account at least 2 days old. Read the page before you publish. More in Is using AI allowed on Roblox ."}}, {"@type": "Question", "name": "Can I use AI to help me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, many beginners do. Read How to make a Roblox game with AI and Roblox AI script not working for what to do when it goes wrong."}}]}]}</script>
+</head>
+<body class="guide">
+<div class="hull">
+  <div class="top small">
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br><a href="/guides/">GUIDES</a> // UPDATED 2026-12-13</div>
+    <div class="barcode" aria-hidden="true"></div>
+  </div>
+  <nav class="nav small" aria-label="Site">
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+  </nav>
+  <main>
+    <article class="center plain article">
+      <h1 class="gh">How to make a Roblox game for beginners (step by step)</h1>
+      <p class="lede">To make a Roblox game, install the free Roblox Studio, build a place with parts, add Luau scripts in the right containers, test with Play, then publish with File &gt; Publish.</p>
+      <h2>How do I make my own Roblox game?</h2>
+      <ol><li>Download Roblox Studio. The docs say it is free and works on Windows and Mac. Minimum is Windows 10 or macOS 10.14 and 3 GB of RAM (<a href="https://create.roblox.com/docs/studio/setup">Roblox Studio setup page</a>).</li><li>Sign in with your Roblox account.</li><li>Make a new place and add parts to build a small world.</li><li>Add scripts to make things happen.</li><li>Press Play to test.</li><li>Publish when it works.</li></ol><p>Your first game should take one afternoon, not one month. Make one thing work, then add the next.</p>
+      <h2>What do I need to make a Roblox game?</h2>
+      <p>A computer that runs Studio, a Roblox account, and time. Studio itself is free. You do not need to pay for anything to make and test a game. Some publishing options need extra things like an age check, covered below. The <a href="https://create.roblox.com/docs/studio/setup">Roblox Studio setup page</a> lists the exact requirements.</p>
+      <h2>What language do Roblox games use?</h2>
+      <p>Roblox scripts use <b>Luau</b>. The docs describe it as "a fast, small, safe, gradually typed embeddable scripting language derived from Lua 5.1" (<a href="https://create.roblox.com/docs/luau">Luau page</a>). You do not have to learn it first. You can ask an AI to write it and explain it. See <a href="/guides/roblox-scripting-with-ai/">Roblox scripting with AI</a>.</p>
+      <h2>Where do I put scripts?</h2>
+      <p>The docs say scripts must go in the correct containers. <b>ServerScriptService</b> is for server scripts. <b>StarterPlayerScripts</b> is for general client scripts. <b>ReplicatedStorage</b> is for things shared by both. <b>StarterGui</b> is for scripts that manage the player's screen. Scripts can also live inside the part or model they control. Page: <a href="https://create.roblox.com/docs/projects/data-model">Roblox data model page</a>.</p>
+      <h2>How do I test my Roblox game?</h2>
+      <p>Choose a mode in the testing dropdown and click <b>Play</b>. <b>Test</b> (F5) starts the game with your avatar. <b>Run</b> (F8) starts it without your avatar. <b>Stop</b> (Shift+F5) ends it and resets things. Script errors and <code>print()</code> messages show in the Output window, which you can open from Studio's <b>Window</b> menu per the docs. Testing page: <a href="https://create.roblox.com/docs/studio/testing-modes">testing modes</a>.</p>
+      <h2>How do I publish my Roblox game?</h2>
+      <p>The docs say: go to <b>File &gt; Publish</b>, add a name, icon and thumbnail, pick a genre, write a description, and click <b>Save</b> (<a href="https://create.roblox.com/docs/production/publishing/publish-experiences-and-places">publishing page</a>). Who can play it depends on your account. For example, the docs say releasing to ages 16+ needs an age check and an account at least 2 days old. Read the page before you publish. More in <a href="/guides/is-vibe-coding-a-roblox-game-allowed/">Is using AI allowed on Roblox</a>.</p>
+      <h2>Can I use AI to help me?</h2>
+      <p>Yes, many beginners do. Read <a href="/guides/how-to-make-a-roblox-game-with-ai/">How to make a Roblox game with AI</a> and <a href="/guides/roblox-ai-script-not-working/">Roblox AI script not working</a> for what to do when it goes wrong.</p>
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/how-to-make-a-roblox-game-with-ai/">How to make a Roblox game with AI (vibe code Roblox)</a></li><li><a href="/guides/roblox-scripting-with-ai/">Roblox scripting with AI: how to get Luau scripts that work</a></li><li><a href="/guides/how-to-make-a-roblox-obby-with-ai/">How to make a Roblox obby with AI (beginner steps)</a></li><li><a href="/guides/vibe-coding-for-beginners/">Vibe coding for beginners: how to start (no experience)</a></li></ul>
+    </article>
+    <div class="center" style="margin-top:50px">
+      <div class="block"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
+    </div>
+  </main>
+  <footer class="small">
+    <div class="links">
+      <a href="/">Megacook</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/rage/">Rage button</a>
+      <a href="/guides/">Guides</a>
+      <a href="/chat/">Chat apps</a>
+      <a href="/fine-print/">Fine print</a>
+      <a href="https://github.com/megacook/megacook">GitHub</a>
+    </div>
+    <div>Free. MIT licence. No accounts, no tracking, no cookies.</div>
+    <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
+  </footer>
+</div>
+</body>
+</html>

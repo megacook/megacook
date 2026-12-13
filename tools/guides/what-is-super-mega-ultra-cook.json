@@ -1,0 +1,34 @@
+{
+ "slug": "what-is-super-mega-ultra-cook",
+ "title": "What is \"super mega ultra cook\"? Cook the fuck out of it",
+ "desc": "\"Super mega ultra cook\" and \"cook the fuck out of it\" are other ways to say megacook: build several different versions and keep the best. What they mean.",
+ "summary": "\"Super mega ultra cook\" and \"cook the fuck out of it\" are joke ways to say megacook: build several different versions of something, run each, and keep the best one.",
+ "category": "Slang",
+ "related": [
+  "what-is-megacook",
+  "what-does-megacook-5-versions-mean",
+  "what-does-let-it-cook-mean"
+ ],
+ "qa": [
+  [
+   "What does \"cook the fuck out of it\" mean?",
+   "<p>It means put full effort into a job. In AI coding, \"cooking\" is the AI working well. The long form is a loud way to say try hard. Megacook matches it, along with \"super mega ultra cook\".</p>"
+  ],
+  [
+   "What does the megacook command do?",
+   "<p>It builds several different versions, each in its own separate copy of the project, runs each one, keeps the best and removes the rest.</p>"
+  ],
+  [
+   "Does the extra shouting cook it harder?",
+   "<p>No. The words only trigger the command. The number of versions sets the effort.</p>"
+  ],
+  [
+   "How do I try it?",
+   "<p>Install the free <a href=\"/#get\">megacook skill</a>, then type \"megacook 3\" or any phrase above.</p>"
+  ],
+  [
+   "Where did the phrase come from?",
+   "<p>It spread through live-coding streams and social posts.</p>"
+  ]
+ ]
+}

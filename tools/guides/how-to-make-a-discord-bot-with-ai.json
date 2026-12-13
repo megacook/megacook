@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-make-a-discord-bot-with-ai",
+ "title": "How to make a Discord bot with AI (beginner steps, keep the token safe)",
+ "desc": "How to make a Discord bot with AI: create an application in the developer portal, get a bot token, never share it, install the bot and ask an AI to write the code.",
+ "summary": "To make a Discord bot with AI, create an app in Discord's developer portal, get a bot token and keep it secret, add the bot to a test server, then ask an AI to write the code.",
+ "related": [
+  "what-can-you-build-with-vibe-coding",
+  "vibe-coding-for-beginners",
+  "how-to-check-ai-code-works",
+  "what-is-megacook"
+ ],
+ "qa": [
+  [
+   "How do I make a Discord bot with AI?",
+   "<p>Per Discord's developer docs (<a href=\"https://docs.discord.com/developers/quick-start/getting-started\">Discord's getting started page</a>):</p><ol><li>Open the developer portal, press <b>Create App</b>, enter a name and press <b>Create</b>.</li><li>On the <b>Bot</b> page, under <b>Token</b>, use <b>Reset Token</b> to get a token. Copy it right away.</li><li>On the <b>Installation</b> page, set up the install link and the scopes and permissions the bot needs.</li><li>Open the install link and choose <b>Add to server</b> to add it to a test server.</li><li>Ask an AI to write the bot code. Discord's own tutorial uses JavaScript and Node.js.</li></ol><p>Follow the current page for the exact screens. They can change.</p>"
+  ],
+  [
+   "What is a bot token and why is it secret?",
+   "<p>Discord's docs say the token authorizes API requests and carries your app's permissions. Never commit it to version control, and store it somewhere safe such as a password manager. You cannot view it again later unless you regenerate it. Treat it like a password. Anyone with it can control your bot.</p>"
+  ],
+  [
+   "What if I pasted my token somewhere?",
+   "<p>Reset it. On the <b>Bot</b> page use <b>Reset Token</b> to make a new one. The old one stops working. Do not paste your token into an AI chat, a public repo, a screenshot or a Discord message. Put it in a <code>.env</code> file as Discord's tutorial shows, and tell your AI: <code>Never print, copy or commit my token. Read it from the .env file only.</code></p>"
+  ],
+  [
+   "What do I ask the AI to write?",
+   "<p>Start with one command:</p><p><code>Write a Discord bot in JavaScript for Node.js that replies \"pong\" when someone uses the /ping slash command. Read the token from a .env file. Explain each step to set it up and tell me how to run it.</code></p><p>Check the code against Discord's docs page for the library you use. Test in a private test server first.</p>"
+  ],
+  [
+   "How do I check the bot works?",
+   "<p>Run it, then use the command in your test server. If nothing happens, copy the error from your terminal and paste it to the AI, without the token. See <a href=\"/guides/how-to-check-ai-code-works/\">How to check AI code works without knowing how to code</a>.</p>"
+  ],
+  [
+   "Can megacook help with a Discord bot?",
+   "<p>megacook has not been tested on Discord bots. It works on files in a project folder, so it could work in principle on the bot's code. Keep the token out of the project files it works on. Do not give any tool your real token to test with. See <a href=\"/guides/what-is-megacook/\">What is megacook</a>.</p>"
+  ]
+ ],
+ "category": "Build"
+}

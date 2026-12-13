@@ -1,0 +1,17 @@
+{
+  "name": "megacook",
+  "version": "0.1.0",
+  "description": "Turns stream slang (megacook, swarm it, lock in, fired) into safe engineering: save points, isolated copies, sub-agents sized to your plan, real checks and a shift report.",
+  "author": {
+    "name": "megacook"
+  },
+  "homepage": "https://megacook.si",
+  "license": "MIT",
+  "keywords": [
+    "megacook",
+    "swarm",
+    "sub-agents",
+    "vibe-coding"
+  ],
+  "repository": "https://github.com/megacook/megacook"
+}

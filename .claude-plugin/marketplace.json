@@ -1,0 +1,12 @@
+{
+  "name": "megacook",
+  "description": "The megacook skill.",
+  "owner": { "name": "megacook" },
+  "plugins": [
+    {
+      "name": "megacook",
+      "source": "./",
+      "description": "Turns stream slang into safe engineering: save points, isolated copies, sub-agents sized to your plan, real checks and a shift report."
+    }
+  ]
+}

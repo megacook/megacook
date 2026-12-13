@@ -1,0 +1,35 @@
+{
+ "slug": "megacook-for-chatgpt",
+ "title": "How do I use megacook with ChatGPT? The chat prompt version",
+ "desc": "ChatGPT and other chat apps cannot install the megacook skill. Use the free megacook prompt instead, and learn what a chat app cannot do: run code, save points, swarm.",
+ "summary": "In a chat app like ChatGPT you cannot install the megacook skill, so you paste a megacook prompt instead. It asks for several versions and honest reporting, but the chat cannot run code, save points or swarm.",
+ "category": "Tools",
+ "related": [
+  "what-is-megacook",
+  "install",
+  "megacook-for-codex",
+  "best-vibe-coding-prompts"
+ ],
+ "qa": [
+  [
+   "How do I use megacook with ChatGPT?",
+   "<p>You paste a megacook prompt into the chat. The <a href=\"/chat/\">chat page</a> has one ready to copy. It asks the AI for several different versions of what you want and for a plain list of what it did and did not check.</p>"
+  ],
+  [
+   "Can I install the megacook skill in ChatGPT?",
+   "<p>Not in the chat app. The skill is for tools that edit files and run commands on your computer. For those, see <a href=\"/guides/megacook-for-codex/\">megacook for Codex</a> and the <a href=\"/guides/install/\">install guide</a>. We have not tested Codex ourselves; the only tested setup is Claude Code on a Mac.</p>"
+  ],
+  [
+   "What can a chat app not do?",
+   "<ul><li><b>Run code.</b> It can write code, but it cannot start your project and see if it works, so \"it works\" is a guess.</li><li><b>Make save points.</b> It has no git commit and tag to go back to.</li><li><b>Swarm.</b> It cannot start sub-agents in separate copies of your project.</li></ul><p>The prompt can still ask for versions and honest reporting. You do the running and checking yourself.</p>"
+  ],
+  [
+   "What should I ask a chat app for instead?",
+   "<ul><li><code>Give me 3 different versions of this, and say how they differ.</code></li><li><code>Tell me what you could not check.</code></li><li><code>List the steps I should run to test this myself.</code></li></ul><p>More in <a href=\"/guides/best-vibe-coding-prompts/\">Best vibe coding prompts</a>.</p>"
+  ],
+  [
+   "Is the megacook prompt for ChatGPT free?",
+   "<p>Yes. Megacook is free and MIT-licensed, with no account and no tracking. Your chat app's own plan and limits still apply.</p>"
+  ]
+ ]
+}

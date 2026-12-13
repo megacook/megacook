@@ -1,0 +1,39 @@
+{
+ "slug": "megacook-a-roblox-game",
+ "title": "Megacook Roblox: can you megacook a Roblox script or game?",
+ "desc": "What megacooking a Roblox feature would look like: several versions of one script, and what megacook cannot do there. Untested on Roblox, honest limits.",
+ "summary": "megacook has not been tested on Roblox projects. In theory you could ask for several versions of one Roblox script system as files, but you would still playtest in Studio yourself.",
+ "related": [
+  "what-is-megacook",
+  "how-to-megacook",
+  "claude-code-roblox",
+  "roblox-scripting-with-ai"
+ ],
+ "qa": [
+  [
+   "Can you megacook a Roblox game?",
+   "<p>Unknown. megacook has not been tested on Roblox projects. The only thing we tested was small browser games in Claude Code on a Mac (see <a href=\"/guides/how-to-make-a-browser-game-with-ai/\">How to make a browser game with AI</a>). Megacook builds several different versions of a project in separate copies, runs each and keeps the best. It needs files in a project folder. Roblox Studio keeps a game inside Studio, so you need a file-based setup such as Rojo (<a href=\"https://rojo.space/docs/v7/getting-started/installation/\">Rojo installation page</a>) for it to have anything to work on.</p>"
+  ],
+  [
+   "What would it look like?",
+   "<p>Idea, not a result: you have a Rojo project with a script folder. You type:</p><p><code>megacook 3 versions of the checkpoint system for my obby, each in a different style</code></p><p>Megacook would make three versions of the script files. Then you sync each one into Studio, press Play, and pick the one that works. That last part is you.</p>"
+  ],
+  [
+   "What can megacook not do on Roblox?",
+   "<ul><li>It cannot click around in Roblox Studio.</li><li>It cannot playtest inside Studio for you.</li><li>It cannot see Roblox's Output window unless you paste it.</li><li>It cannot judge how the game feels.</li></ul><p>It can run things that run outside Studio, but a Roblox script needs Roblox to run it. So \"it works\" can only come from you pressing Play.</p>"
+  ],
+  [
+   "Which parts of a Roblox project suit megacook?",
+   "<p>Self-contained systems that live in script files: a checkpoint system, a shop script, a leaderboard script, a spawner. Not good: building maps, positioning parts, or anything you do with the mouse in Studio. Those are not files.</p>"
+  ],
+  [
+   "What about the official Studio MCP server?",
+   "<p>Roblox's docs say its built-in server lets AI clients read scripts, run Luau and start and stop playtests (<a href=\"https://create.roblox.com/docs/studio/mcp\">Studio MCP server page</a>). We have not tried megacook with it. Do not assume it works. Read the docs warning about only connecting clients you trust.</p>"
+  ],
+  [
+   "How do I try it safely?",
+   "<p>Use a copy of a tiny project, with a save point you can go back to (<a href=\"/guides/how-to-undo-ai-code-changes/\">How to undo AI code changes and restore your project</a>). Install steps are in the <a href=\"/#get\">install box</a>. The install command comes from each tool's documentation for tools other than Claude Code, and has not been run by us. Tell us how it goes.</p>"
+  ]
+ ],
+ "category": "Build"
+}

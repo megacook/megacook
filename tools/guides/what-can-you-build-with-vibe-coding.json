@@ -1,0 +1,39 @@
+{
+ "slug": "what-can-you-build-with-vibe-coding",
+ "title": "What can you build with vibe coding? Beginner project ideas",
+ "desc": "What can you make with vibe coding? Realistic beginner projects: browser games, clickers, a Roblox obby, a Discord bot, a personal website. Start small and finish it.",
+ "summary": "With vibe coding you can build small, real things: a browser game, a clicker, a personal web page, a Roblox obby or a Discord bot. Start with something you can finish in one afternoon.",
+ "related": [
+  "vibe-coding-for-beginners",
+  "how-to-make-a-browser-game-with-ai",
+  "how-to-make-a-roblox-game-with-ai",
+  "what-is-vibe-coding"
+ ],
+ "qa": [
+  [
+   "What can you make with vibe coding?",
+   "<p>Small projects you can finish and test:</p><ul><li>A browser game like snake or pong: <a href=\"/guides/how-to-make-a-browser-game-with-ai/\">How to make a browser game with AI</a></li><li>A clicker or idle game: <a href=\"/guides/how-to-make-a-clicker-game-with-ai/\">How to make a clicker or idle game with AI</a></li><li>A Roblox obby: <a href=\"/guides/how-to-make-a-roblox-obby-with-ai/\">How to make a Roblox obby with AI</a></li><li>A Roblox tycoon: <a href=\"/guides/how-to-make-a-roblox-tycoon-with-ai/\">How to make a Roblox tycoon game with AI</a></li><li>A Roblox simulator: <a href=\"/guides/how-to-make-a-roblox-simulator-with-ai/\">How to make a Roblox simulator game with AI</a></li><li>A Discord bot: <a href=\"/guides/how-to-make-a-discord-bot-with-ai/\">How to make a Discord bot with AI</a></li><li>A one-page website about something you like</li></ul>"
+  ],
+  [
+   "What is a good first vibe coding project?",
+   "<p>A clicker game. It is one button and one number. You can see if it works in a minute, and you can add one feature at a time. See <a href=\"/guides/how-to-make-a-clicker-game-with-ai/\">How to make a clicker or idle game with AI</a>.</p>"
+  ],
+  [
+   "How big should my first project be?",
+   "<p>If you cannot describe it in two sentences, it is too big. \"A snake game in one HTML file\" is good. \"An MMO with pets, trading and a battle pass\" is not. Build the small version first, then add things.</p>"
+  ],
+  [
+   "Can I make a whole Roblox game with AI?",
+   "<p>You can make a small one, with you testing each part. Start with <a href=\"/guides/how-to-make-a-roblox-game-with-ai/\">How to make a Roblox game with AI</a>. Big games take far more than a prompt. Expect to test, fix and repeat.</p>"
+  ],
+  [
+   "What should I not build as a beginner?",
+   "<p>Anything that handles other people's passwords, money or private data. Anything you cannot test. If you are unsure, ask a trusted adult or keep it as a private project.</p>"
+  ],
+  [
+   "How do I know my project works?",
+   "<p>Run it, use it, try to break it, and ask the AI what it did not check. See <a href=\"/guides/how-to-check-ai-code-works/\">How to check AI code works without knowing how to code</a>.</p>"
+  ]
+ ],
+ "category": "Build"
+}

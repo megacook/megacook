@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-check-ai-code-works",
+ "title": "How to check AI code works without knowing how to code",
+ "desc": "How do you know AI code works? Make the AI run it, show proof, list what it did not check, and try it yourself. Plain prompts for non-coders.",
+ "summary": "To check AI code works without coding, make the AI run it and show the result, ask what it did not check, then use the thing yourself like a normal user. Never trust \"done\" with no proof.",
+ "category": "How to",
+ "related": [
+  "what-does-lock-in-mean",
+  "what-is-vibeslop",
+  "how-to-stop-ai-breaking-working-code",
+  "how-to-megacook"
+ ],
+ "qa": [
+  [
+   "How do I know if AI code works?",
+   "<p>Make it run. Type: <code>Run the project and show me what happened. Do not say it works unless you ran it just now.</code> An AI that only wrote code and never ran it is the main cause of <a href=\"/guides/what-is-vibeslop/\">vibeslop</a>.</p>"
+  ],
+  [
+   "How do I test AI code without knowing how to code?",
+   "<ol><li><code>Run it and tell me what you saw.</code></li><li><code>Write a few simple tests for the main things it should do, run them, and tell me which passed and failed.</code></li><li><code>Tell me what you did not check.</code></li><li>Then use it yourself. Click every button. Type something silly. Reload the page.</li></ol>"
+  ],
+  [
+   "What should I try myself?",
+   "<p>The main thing it is for, then the odd things: empty fields, very long text, clicking twice, going back, refreshing. If something breaks, tell the AI exactly what you did and what you saw.</p>"
+  ],
+  [
+   "What does a good report look like?",
+   "<p>It says what was run, what passed, what failed and what was not checked. A report that says only \"all good\" is not proof. Ask: <code>List exactly what you ran and what you did not.</code></p>"
+  ],
+  [
+   "Is there a one-word version?",
+   "<p>Yes. With the free <a href=\"/#get\">megacook skill</a>, type <code>lock in</code> (also <code>boot it and verify</code>). It runs and tests, then reports what was checked and what was not. A planted failing test was reported as failed in our test, in Claude Code on a Mac.</p>"
+  ]
+ ]
+}

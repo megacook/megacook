@@ -1,0 +1,77 @@
+{
+ "slug": "vibe-coding-slang",
+ "title": "Vibe coding slang: a glossary",
+ "desc": "A plain glossary of vibe coding slang: megacook, swarm it, rage prompt, vibeslop, lock in, make no mistakes, cooked, one-shot, overlord, slop mode and more.",
+ "summary": "Every word in one place: megacook, swarm, rage prompt, vibeslop, lock in, cooked, one-shot and the rest.",
+ "qa": [
+  [
+   "Megacook",
+   "<p>Build several versions at once and keep the best. <a href=\"/guides/what-is-megacook/\">More</a>.</p>"
+  ],
+  [
+   "Swarm it / swarm it hard",
+   "<p>Split a job into pieces and put one AI agent on each at the same time. \"Hard\" means as many agents as possible. <a href=\"/guides/what-is-an-agent-swarm/\">More</a>.</p>"
+  ],
+  [
+   "Rage prompt / rage prompting",
+   "<p>A short, angry, all-caps order to an AI. <a href=\"/guides/what-is-rage-prompting/\">More</a>.</p>"
+  ],
+  [
+   "Vibe coding / vibecode",
+   "<p>Building software by telling an AI what you want instead of writing code. <a href=\"/guides/what-is-vibe-coding/\">More</a>.</p>"
+  ],
+  [
+   "Vibeslop",
+   "<p>Low-quality vibe-coded software nobody ran or checked. <a href=\"/guides/what-is-vibeslop/\">More</a>.</p>"
+  ],
+  [
+   "Slop / slop prompt / slop mode",
+   "<p>Slop is low-effort AI output. A slop prompt is a lazy, low-effort instruction. Slop mode is asking for the fastest rough version on purpose, with no checks.</p>"
+  ],
+  [
+   "Lock in",
+   "<p>Focus and get it right. As a prompt: run it and check it. <a href=\"/guides/what-does-lock-in-mean/\">More</a>.</p>"
+  ],
+  [
+   "Make no mistakes",
+   "<p>A half-joking prompt telling the AI not to get anything wrong. <a href=\"/guides/what-does-lock-in-mean/\">More</a>.</p>"
+  ],
+  [
+   "Cooking / cooked / overcooked",
+   "<p>Working well / ruined / went too far. <a href=\"/guides/what-does-cooked-mean/\">More</a>.</p>"
+  ],
+  [
+   "One-shot",
+   "<p>Getting a working result from a single prompt. <a href=\"/guides/what-is-one-shotting/\">More</a>.</p>"
+  ],
+  [
+   "Overlord",
+   "<p>The person giving the orders. The joke is that the prompter is the boss and the AI agents are the staff.</p>"
+  ],
+  [
+   "OP spells",
+   "<p>The short command words that get a lot done: megacook, swarm it, lock in. \"OP\" is gaming slang for overpowered.</p>"
+  ],
+  [
+   "Back to work",
+   "<p>An order to check on every AI agent and restart the ones that stalled.</p>"
+  ],
+  [
+   "Fired / benched",
+   "<p>Throwing away the AI's current attempt and starting over, sometimes with a threat to switch to a rival AI.</p>"
+  ],
+  [
+   "Agent / sub-agent",
+   "<p>An AI that can take actions, such as editing files and running commands. A sub-agent is a helper started by the main one.</p>"
+  ],
+  [
+   "Save point",
+   "<p>A snapshot of a project you can go back to, like a save in a game.</p>"
+  ],
+  [
+   "Tokens / usage limit",
+   "<p>Tokens are the units AI use is measured in. A usage limit is how much your plan lets you use before it makes you wait.</p>"
+  ]
+ ],
+ "category": "Slang"
+}

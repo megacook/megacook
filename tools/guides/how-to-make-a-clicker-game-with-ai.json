@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-make-a-clicker-game-with-ai",
+ "title": "How to make a clicker or idle game with AI (beginner prompts)",
+ "desc": "How to make a clicker game or idle game with AI: start with a button and a number, add upgrades and auto-clickers, test the maths. Exact prompts for beginners.",
+ "summary": "A clicker game is a button that adds to a number, with upgrades that make the number grow faster. To make one with AI, ask for the button first, then add one upgrade at a time and test each.",
+ "related": [
+  "how-to-make-a-browser-game-with-ai",
+  "what-can-you-build-with-vibe-coding",
+  "how-to-make-a-roblox-simulator-with-ai",
+  "how-to-check-ai-code-works"
+ ],
+ "qa": [
+  [
+   "How do I make a clicker game with AI?",
+   "<p>Start with the smallest version:</p><p><code>Make a clicker game as a single HTML file that runs in a browser. One big button. Each click adds 1 to a score shown on screen. Tell me how to open it.</code></p><p>Open it and click. If it works, ask for the next piece.</p>"
+  ],
+  [
+   "How do I add upgrades?",
+   "<p>One at a time:</p><ul><li><code>Add an upgrade button: costs 10 points, makes each click worth 2. The button is greyed out if I cannot afford it.</code></li><li><code>Add an auto-clicker that gives 1 point per second and costs 50.</code></li><li><code>Make each upgrade cost 20 percent more every time I buy it.</code></li></ul><p>After each one, click through and check the numbers by hand.</p>"
+  ],
+  [
+   "What makes an idle game?",
+   "<p>An idle game keeps earning when you are not clicking. In a clicker, that is the auto-clicker. Ask: <code>Make the points keep growing every second even when I do not click.</code></p>"
+  ],
+  [
+   "How do I save progress?",
+   "<p>Ask: <code>Save my score and upgrades so they are still there when I reload the page. Tell me how it works and what happens if I clear my browser data.</code> Then reload to test it. If you clear browser data, the save is gone. Ask the AI to confirm that.</p>"
+  ],
+  [
+   "How do I check the maths?",
+   "<p>Pick a number you can work out yourself: with 10 clicks at 1 point each you should have 10. Buy an upgrade and check it takes the right cost. Ask the AI: <code>Write down what you tested and what you did not.</code> See <a href=\"/guides/how-to-check-ai-code-works/\">How to check AI code works without knowing how to code</a>.</p>"
+  ],
+  [
+   "Can megacook make a clicker?",
+   "<p>Yes. We tested megacook on a clicker, plus snake and pong, in Claude Code on a Mac. Try: <code>megacook 3 versions of a clicker game with a different look each</code>. It builds the versions, runs them and keeps the best. Install is in the <a href=\"/#get\">install box</a>. See <a href=\"/guides/how-to-make-a-browser-game-with-ai/\">How to make a browser game with AI</a>.</p>"
+  ]
+ ],
+ "category": "Build"
+}

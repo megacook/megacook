@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-undo-ai-code-changes",
+ "title": "How to undo AI code changes and restore your project",
+ "desc": "AI broke your code? How to go back to the working version: make a save point first, then ask the AI to restore it. Plain prompts, no git knowledge needed.",
+ "summary": "To undo AI code changes, go back to the last save point. If you made no save point, ask the AI to look at the project's history and restore the last working state. Make a save point before every big change from now on.",
+ "category": "How to",
+ "related": [
+  "what-is-a-save-point",
+  "how-to-stop-ai-breaking-working-code",
+  "what-does-cooked-mean",
+  "how-to-megacook"
+ ],
+ "qa": [
+  [
+   "How do I undo AI changes to my code?",
+   "<p>Type: <code>Go back to the last version that worked. Show me what you are going to undo first, and do not delete anything that is not in the project's history.</code></p><p>This works best if the project uses git, the standard version-history tool, and you or the AI saved a state earlier. See <a href=\"/guides/what-is-a-save-point/\">What is a save point</a>.</p>"
+  ],
+  [
+   "AI broke my code. How do I go back?",
+   "<ol><li>Stop asking for fixes. Each new fix adds more changes.</li><li>Type: <code>Show me the history of this project and what changed in the last few steps.</code></li><li>Type: <code>Restore the project to the last state that worked. Tell me which files that changes.</code></li><li>Type: <code>Run it and tell me if it works again.</code></li></ol>"
+  ],
+  [
+   "What if I never saved anything?",
+   "<p>If the project has no history, there may be nothing to go back to. Your tool's own documentation says whether it keeps undo steps. Do not guess. From now on, save first.</p>"
+  ],
+  [
+   "How do I make sure I can undo next time?",
+   "<p>Before any big request, type: <code>Save the current state of the project so I can go back to it, then continue.</code> Megacook does this automatically before every megacook or swarm. Get the <a href=\"/#get\">skill</a>.</p>"
+  ],
+  [
+   "Is there a command that does this in megacook?",
+   "<p>Yes. Type <code>fired</code> (also <code>you're fired</code>, <code>bench it</code> or <code>scrap it</code>). It says what will be thrown away, restores the last save point and tries a different approach. The thrown-away work stays in history. It was tested restoring a deliberately broken project identically, in Claude Code on a Mac.</p>"
+  ]
+ ]
+}

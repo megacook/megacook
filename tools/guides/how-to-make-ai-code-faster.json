@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-make-ai-code-faster",
+ "title": "How to make AI coding faster when your agent is too slow",
+ "desc": "AI agent too slow? How to make AI coding faster: cut the scope, not the checks. Smaller requests, a rough first version, and why more agents cost more.",
+ "summary": "To make AI coding faster, make each request smaller and cut features, not checks. Ask for a rough first version, then improve it. More agents can finish sooner but use your plan faster.",
+ "category": "How to",
+ "related": [
+  "how-to-run-multiple-ai-agents-at-once",
+  "what-is-vibeslop",
+  "how-to-check-ai-code-works",
+  "megacook-vs-swarm"
+ ],
+ "qa": [
+  [
+   "How do I make AI coding faster?",
+   "<p>Shrink the job. Type: <code>Do only the smallest useful version of this. Leave out [extras]. Tell me what you left out.</code> Cutting scope saves time without hiding bugs.</p>"
+  ],
+  [
+   "Why is my AI agent so slow?",
+   "<p>Usually the job is too big or too vague, or it keeps testing and retrying. Break it into steps and give clear limits. If it is stuck, see <a href=\"/guides/ai-stuck-in-a-loop/\">AI stuck in a loop fixing the same bug</a>.</p>"
+  ],
+  [
+   "Should I skip the checks to go faster?",
+   "<p>No. Skipping checks gives you <a href=\"/guides/what-is-vibeslop/\">vibeslop</a>. If you really want a rough version fast, say so and accept that nothing was checked.</p>"
+  ],
+  [
+   "Will more agents make it faster?",
+   "<p>Often, if the job splits into pieces that share no files. But more agents use your plan faster. Try two first. See <a href=\"/guides/how-to-run-multiple-ai-agents-at-once/\">parallel agents</a>.</p>"
+  ],
+  [
+   "What do the megacook speed commands do?",
+   "<p><code>faster</code> cuts scope, not checks, and says what was cut. <code>slop mode</code> gives the fastest rough version with no tests and tells you nothing was checked. <a href=\"/#get\">Get the skill</a>.</p>"
+  ]
+ ]
+}

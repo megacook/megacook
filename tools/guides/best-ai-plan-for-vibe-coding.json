@@ -1,0 +1,35 @@
+{
+ "slug": "best-ai-plan-for-vibe-coding",
+ "title": "Best AI plan for vibe coding: which subscription do you need?",
+ "desc": "Which AI subscription for vibe coding? Price tiers from Claude, ChatGPT, Copilot, Grok Build and Google at the time of writing, mapped to Broke, Mid and Loaded.",
+ "summary": "We do not recommend one provider. At the time of writing, plans run from about $8 to $200 a month. Megacook suggests Broke for plans up to about $30, Mid for about $100 and Loaded for about $200.",
+ "category": "Money",
+ "related": [
+  "how-many-ai-agents-can-i-run",
+  "why-do-i-hit-ai-usage-limits",
+  "how-much-does-megacook-cost",
+  "install"
+ ],
+ "qa": [
+  [
+   "What is the best AI plan for vibe coding?",
+   "<p>We do not recommend a provider. Which is best depends on the tool you like and how much you run at once. Here are the prices, checked on 13 Dec 2026. Prices change, so check each provider.</p><table class=\"plans\"><tr><th>Provider</th><th>Plan and price a month</th></tr><tr><td>Claude</td><td>Pro $20, Max $100, Ultra $200</td></tr><tr><td>ChatGPT</td><td>Plus $20, Pro from $100</td></tr><tr><td>GitHub Copilot</td><td>Pro $10, Pro+ $39, Max $100</td></tr><tr><td>Grok Build</td><td>Plus $8, Premium $30, Super $100, Ultra $200</td></tr><tr><td>Google</td><td>AI Pro $19.99, Ultra $99.99 or $199.99</td></tr></table>"
+  ],
+  [
+   "Which AI subscription for coding should I pick by size?",
+   "<table class=\"plans\"><tr><th>Megacook size</th><th>Roughly</th><th>Suggested</th></tr><tr><td>Broke</td><td>$0 to $30 a month</td><td>2 versions in a row, 1 to 2 agents</td></tr><tr><td>Mid</td><td>About $100 a month</td><td>3 versions, up to 4 agents</td></tr><tr><td>Loaded</td><td>About $200 a month</td><td>5 versions, up to 8 agents</td></tr></table><p>These are megacook's suggestions, not provider numbers.</p>"
+  ],
+  [
+   "Can I vibe code on a cheap plan?",
+   "<p>Yes. Use the Broke size: fewer versions, fewer agents. You will hit limits sooner if you run a lot. See <a href=\"/guides/why-do-i-hit-ai-usage-limits/\">why</a>.</p>"
+  ],
+  [
+   "Is there a tool to match my plan?",
+   "<p>Yes. The <a href=\"/calculator/\">calculator</a> maps your plan to Broke, Mid or Loaded.</p>"
+  ],
+  [
+   "Do I need a plan for megacook itself?",
+   "<p>No. Megacook is free. You pay only for the AI tool you run it in. See <a href=\"/guides/how-much-does-megacook-cost/\">how much megacook costs</a>.</p>"
+  ]
+ ]
+}

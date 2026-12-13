@@ -1,0 +1,34 @@
+{
+ "slug": "what-is-a-prompt-overlord",
+ "title": "What is a prompt overlord? Overlord prompt meaning",
+ "desc": "A prompt overlord is the joke name for the person giving orders to AI agents: you are the boss, the main AI is the manager and the sub-agents are staff.",
+ "summary": "A prompt overlord is the joke name for the person at the top: you type the orders, a main AI manages, and sub-agents do the work. \"Prompt like an overlord\" means give orders and expect results.",
+ "category": "Slang",
+ "related": [
+  "what-is-an-agent-swarm",
+  "what-is-a-slop-prompt",
+  "what-is-rage-prompting"
+ ],
+ "qa": [
+  [
+   "What is a prompt overlord?",
+   "<p>A prompt overlord is a person who gives orders to AI like a boss. It is a joke about the new job: you write the prompts, the AI does the typing.</p>"
+  ],
+  [
+   "What does \"prompt like an overlord\" mean?",
+   "<p>It means write short, firm orders and expect the AI to handle the details. The joke is the chain of command: you, then the main AI as manager, then sub-agents as staff.</p>"
+  ],
+  [
+   "Who are the staff?",
+   "<p>Sub-agents. They are helper AI sessions started by the main one. When you type <a href=\"/guides/what-is-an-agent-swarm/\">swarm it</a>, the main AI splits the job and hands a piece to each.</p>"
+  ],
+  [
+   "Does acting like an overlord get better results?",
+   "<p>No. Being rude or bossy does not make an AI smarter. The useful parts are asking for several versions, real checks and proof.</p>"
+  ],
+  [
+   "Does the AI talk back in character?",
+   "<p>No. With megacook the AI keeps its normal voice. No character act and no swearing back.</p>"
+  ]
+ ]
+}

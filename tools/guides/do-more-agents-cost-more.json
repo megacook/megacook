@@ -1,0 +1,35 @@
+{
+ "slug": "do-more-agents-cost-more",
+ "title": "Do sub-agents use more tokens? Do parallel agents cost more?",
+ "desc": "Do sub-agents use more tokens and do parallel agents cost more? Usually yes: each agent uses your plan like a separate session. Megacook cannot cap spend.",
+ "summary": "Usually yes. Each sub-agent is a separate AI session, so more agents use your plan faster. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation.",
+ "category": "Money",
+ "related": [
+  "how-many-ai-agents-can-i-run",
+  "why-do-i-hit-ai-usage-limits",
+  "what-is-an-agent-swarm",
+  "how-much-does-megacook-cost"
+ ],
+ "qa": [
+  [
+   "Do sub-agents use more tokens?",
+   "<p>Yes, generally. A sub-agent is a helper AI session started by the main one. It does its own reading and writing, which uses your plan. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation (Anthropic docs).</p>"
+  ],
+  [
+   "Do parallel agents cost more than one?",
+   "<p>Usually. Four agents at once use the plan about as fast as four separate sessions. More agents means the plan is used faster. We do not give exact figures; the provider sets them.</p>"
+  ],
+  [
+   "Do more versions cost more too?",
+   "<p>Yes. A 5-version megacook builds and runs five versions, so it uses more than a 2-version one. One 3-version megacook in our test cost about $7 at API list prices. That is one example, not an average.</p>"
+  ],
+  [
+   "Can megacook cap the cost?",
+   "<p>No. It cannot see usage or bills. It only keeps to the size you pick: Broke, Mid or Loaded. See <a href=\"/guides/how-many-ai-agents-can-i-run/\">how many agents</a>.</p>"
+  ],
+  [
+   "When is the extra cost worth it?",
+   "<p>When the job splits into separate pieces, or when you are not sure what good looks like and want several versions to compare. For one small file it is not. See <a href=\"/guides/what-is-an-agent-swarm/\">What does \"swarm it\" mean</a>.</p>"
+  ]
+ ]
+}

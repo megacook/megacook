@@ -1,0 +1,35 @@
+{
+ "slug": "best-vibe-coding-prompts",
+ "title": "Best vibe coding prompts: 12 prompts that actually help",
+ "desc": "The best vibe coding prompts to copy and paste: ask for several versions, ask the AI to run and check, ask what was not checked, ask for a save point first.",
+ "summary": "The best vibe coding prompts ask the AI for several versions, to run the thing and check it, to say what it did not check, and to make a save point first. Copy these.",
+ "category": "Prompts",
+ "related": [
+  "what-is-vibe-coding",
+  "what-is-vibeslop",
+  "megacook-prompt-examples",
+  "rage-prompt-examples"
+ ],
+ "qa": [
+  [
+   "What are the best prompts for vibe coding?",
+   "<p>Copy any of these:</p><ul><li><code>Make a save point before you change anything.</code></li><li><code>Give me 3 different versions of this and say how they differ.</code></li><li><code>Run it and show me it works. Do not say it works unless you ran it.</code></li><li><code>What did you not check?</code></li><li><code>List what you tested and what you did not.</code></li><li><code>Build the smallest version first, then add one feature at a time.</code></li><li><code>If the same fix fails three times, stop and tell me.</code></li><li><code>Do not touch files outside this project folder.</code></li><li><code>Explain what you changed in plain words, as if I am 15.</code></li><li><code>Run the tests and show me the failures, not a summary.</code></li><li><code>Before you start, tell me your plan in 5 lines.</code></li><li><code>Undo that and try a different approach.</code></li></ul>"
+  ],
+  [
+   "Why do these prompts help?",
+   "<p>They fix the usual causes of slop: the AI wrote code but never ran it, tried only one idea, and said \"done\" with no proof. See <a href=\"/guides/what-is-vibeslop/\">What is vibeslop</a>.</p>"
+  ],
+  [
+   "Do I need to be loud or rude?",
+   "<p>No. Being rude to an AI does not make it smarter. Loud prompts are fun, and they work if they contain the useful asks above. For the fun kind see <a href=\"/guides/rage-prompt-examples/\">Rage prompt examples</a>.</p>"
+  ],
+  [
+   "Can the skill do this for me?",
+   "<p>The free <a href=\"/#get\">megacook skill</a> turns these habits into short commands: <code>megacook 3</code>, <code>lock in</code>, <code>report</code>. They work as plain prompts anywhere, but the fixed steps only run with the skill installed.</p>"
+  ],
+  [
+   "What is the first prompt I should use?",
+   "<p>Ask for a save point. Then you can always go back. Everything else is easier after that.</p>"
+  ]
+ ]
+}

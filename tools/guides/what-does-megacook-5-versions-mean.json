@@ -1,0 +1,38 @@
+{
+ "slug": "what-does-megacook-5-versions-mean",
+ "title": "What does \"megacook 5 versions\" mean? Cook 5 versions prompt",
+ "desc": "\"Megacook 5 versions\" asks an AI to build five different versions of your project, run each, and keep the best. What it does, what it costs and when to use it.",
+ "summary": "\"Megacook 5 versions\" is a prompt that tells an AI coding tool to build five different versions of the same thing, run each, keep the best one and delete the rest.",
+ "category": "Slang",
+ "related": [
+  "what-is-megacook",
+  "what-is-super-mega-ultra-cook",
+  "what-is-an-agent-swarm"
+ ],
+ "qa": [
+  [
+   "What does \"megacook 5 versions\" mean?",
+   "<p>It means build five different takes on the job. Each runs in its own separate copy of the project. The AI runs each, keeps the best and removes the other four. \"Cook 5 versions\" means the same.</p>"
+  ],
+  [
+   "Why make five versions?",
+   "<p>AI output varies. The first try is often not the best. Comparing five lets you pick, instead of settling for one.</p>"
+  ],
+  [
+   "How much does it use?",
+   "<p>A lot more than one try. Megacook calls five versions its Loaded size, aimed at plans around $200 a month. These are suggestions, not provider numbers. One 3-version run in testing cost about $7 at API list prices. Megacook cannot see your usage or bills. Check the <a href=\"/calculator/\">calculator</a>.</p>"
+  ],
+  [
+   "Has it been tested?",
+   "<p>Yes. 2-, 3- and 5-version runs on small browser games, on 13 Dec 2026 in Claude Code on macOS. We have not tested other tools.</p>"
+  ],
+  [
+   "Is it safe for my project?",
+   "<p>It makes a save point first, stays inside the project folder and never rewrites git history.</p>"
+  ],
+  [
+   "How do I try it?",
+   "<p>See <a href=\"/#get\">install</a>, then type \"megacook 5\".</p>"
+  ]
+ ]
+}

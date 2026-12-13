@@ -1,0 +1,12 @@
+.DS_Store
+.claude/
+.megacook/
+__pycache__/
+.env
+.env.*
+# kept on the owner's machine, not published
+/MEGACOOK-BRIEF*.md
+/RESEARCH.md
+/LAUNCH.md
+/design/
+/tools/guides/FACTS.md

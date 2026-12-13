@@ -1,0 +1,34 @@
+{
+ "slug": "what-is-a-vibe-coder",
+ "title": "What is a vibe coder? Vibe coder meaning",
+ "desc": "A vibe coder is someone who builds software by describing it to an AI instead of writing the code by hand. What the word means and what vibe coders do.",
+ "summary": "A vibe coder is a person who builds software by telling an AI what they want in plain words, rather than writing the code themselves.",
+ "category": "Slang",
+ "related": [
+  "what-is-vibe-coding",
+  "vibe-coding-vs-programming",
+  "what-is-vibeslop"
+ ],
+ "qa": [
+  [
+   "What is a vibe coder?",
+   "<p>A vibe coder describes what they want to an AI, looks at the result and asks for changes. They may not read the code. The word comes from \"vibe coding\", a term that spread in early 2025.</p>"
+  ],
+  [
+   "Do vibe coders need to know how to code?",
+   "<p>Not to start. But knowing how to check the result helps a lot. Ask the AI to run things and show what it tested.</p>"
+  ],
+  [
+   "Which tools do vibe coders use?",
+   "<p>AI coding tools such as Claude Code, Codex, Grok Build (formerly Cursor), Antigravity and GitHub Copilot.</p>"
+  ],
+  [
+   "Is \"vibe coder\" an insult?",
+   "<p>It depends on who says it. Some use it proudly. Others mean someone who ships <a href=\"/guides/what-is-vibeslop/\">vibeslop</a>.</p>"
+  ],
+  [
+   "How can a vibe coder get better results?",
+   "<p>Ask for several versions, ask for real checks and ask what was not tested. The free <a href=\"/#get\">megacook skill</a> adds these as commands.</p>"
+  ]
+ ]
+}

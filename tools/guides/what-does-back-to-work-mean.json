@@ -1,0 +1,30 @@
+{
+ "slug": "what-does-back-to-work-mean",
+ "title": "What does \"back to work\" mean? Why is nobody working?",
+ "desc": "\"Back to work\" is a prompt that checks on stalled AI agents and restarts them. What it means, what \"why is nobody working\" does and when to use it.",
+ "summary": "\"Back to work\" is a prompt you type when your AI agents seem to have stopped. It lists each task as done, running, stalled or failed, and restarts the stalled ones.",
+ "category": "Slang",
+ "related": [
+  "what-is-an-agent-swarm",
+  "what-does-let-it-cook-mean",
+  "what-is-megacook"
+ ],
+ "qa": [
+  [
+   "What does \"back to work\" mean in an AI prompt?",
+   "<p>It is a status check and a nudge. The AI lists every task as done, running, stalled or failed, then restarts the ones that stalled. It is the joke of the boss walking in and finding nobody working.</p>"
+  ],
+  [
+   "What does \"why is nobody working\" do?",
+   "<p>The same thing. Megacook treats \"back to work\", \"status\" and \"why is nobody working\" as one command.</p>"
+  ],
+  [
+   "When should I use it?",
+   "<p>When an <a href=\"/guides/what-is-an-agent-swarm/\">agent swarm</a> has gone quiet, or when you cannot tell if the AI is still <a href=\"/guides/what-does-let-it-cook-mean/\">cooking</a>.</p>"
+  ],
+  [
+   "Does it hide failures?",
+   "<p>No. Failed tasks are listed as failed, not left out.</p>"
+  ]
+ ]
+}

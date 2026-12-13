@@ -1,0 +1,43 @@
+{
+ "slug": "how-to-make-a-roblox-game",
+ "title": "How to make a Roblox game for beginners (step by step)",
+ "desc": "How to make your own Roblox game as a beginner: install Roblox Studio, learn the Explorer, write Luau scripts, test with Play and publish. Plain steps, no coding needed.",
+ "summary": "To make a Roblox game, install the free Roblox Studio, build a place with parts, add Luau scripts in the right containers, test with Play, then publish with File > Publish.",
+ "related": [
+  "how-to-make-a-roblox-game-with-ai",
+  "roblox-scripting-with-ai",
+  "how-to-make-a-roblox-obby-with-ai",
+  "vibe-coding-for-beginners"
+ ],
+ "qa": [
+  [
+   "How do I make my own Roblox game?",
+   "<ol><li>Download Roblox Studio. The docs say it is free and works on Windows and Mac. Minimum is Windows 10 or macOS 10.14 and 3 GB of RAM (<a href=\"https://create.roblox.com/docs/studio/setup\">Roblox Studio setup page</a>).</li><li>Sign in with your Roblox account.</li><li>Make a new place and add parts to build a small world.</li><li>Add scripts to make things happen.</li><li>Press Play to test.</li><li>Publish when it works.</li></ol><p>Your first game should take one afternoon, not one month. Make one thing work, then add the next.</p>"
+  ],
+  [
+   "What do I need to make a Roblox game?",
+   "<p>A computer that runs Studio, a Roblox account, and time. Studio itself is free. You do not need to pay for anything to make and test a game. Some publishing options need extra things like an age check, covered below. The <a href=\"https://create.roblox.com/docs/studio/setup\">Roblox Studio setup page</a> lists the exact requirements.</p>"
+  ],
+  [
+   "What language do Roblox games use?",
+   "<p>Roblox scripts use <b>Luau</b>. The docs describe it as \"a fast, small, safe, gradually typed embeddable scripting language derived from Lua 5.1\" (<a href=\"https://create.roblox.com/docs/luau\">Luau page</a>). You do not have to learn it first. You can ask an AI to write it and explain it. See <a href=\"/guides/roblox-scripting-with-ai/\">Roblox scripting with AI</a>.</p>"
+  ],
+  [
+   "Where do I put scripts?",
+   "<p>The docs say scripts must go in the correct containers. <b>ServerScriptService</b> is for server scripts. <b>StarterPlayerScripts</b> is for general client scripts. <b>ReplicatedStorage</b> is for things shared by both. <b>StarterGui</b> is for scripts that manage the player's screen. Scripts can also live inside the part or model they control. Page: <a href=\"https://create.roblox.com/docs/projects/data-model\">Roblox data model page</a>.</p>"
+  ],
+  [
+   "How do I test my Roblox game?",
+   "<p>Choose a mode in the testing dropdown and click <b>Play</b>. <b>Test</b> (F5) starts the game with your avatar. <b>Run</b> (F8) starts it without your avatar. <b>Stop</b> (Shift+F5) ends it and resets things. Script errors and <code>print()</code> messages show in the Output window, which you can open from Studio's <b>Window</b> menu per the docs. Testing page: <a href=\"https://create.roblox.com/docs/studio/testing-modes\">testing modes</a>.</p>"
+  ],
+  [
+   "How do I publish my Roblox game?",
+   "<p>The docs say: go to <b>File &gt; Publish</b>, add a name, icon and thumbnail, pick a genre, write a description, and click <b>Save</b> (<a href=\"https://create.roblox.com/docs/production/publishing/publish-experiences-and-places\">publishing page</a>). Who can play it depends on your account. For example, the docs say releasing to ages 16+ needs an age check and an account at least 2 days old. Read the page before you publish. More in <a href=\"/guides/is-vibe-coding-a-roblox-game-allowed/\">Is using AI allowed on Roblox</a>.</p>"
+  ],
+  [
+   "Can I use AI to help me?",
+   "<p>Yes, many beginners do. Read <a href=\"/guides/how-to-make-a-roblox-game-with-ai/\">How to make a Roblox game with AI</a> and <a href=\"/guides/roblox-ai-script-not-working/\">Roblox AI script not working</a> for what to do when it goes wrong.</p>"
+  ]
+ ],
+ "category": "Build"
+}

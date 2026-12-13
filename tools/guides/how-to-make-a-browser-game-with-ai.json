@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-make-a-browser-game-with-ai",
+ "title": "How to make a browser game with AI (no coding needed)",
+ "desc": "How to make a browser game with AI and no coding: ask for one small game like snake or pong, run it in your browser, test it, and ask for changes. Beginner prompts.",
+ "summary": "To make a browser game with AI, ask an AI coding tool for a tiny game that runs in a web page, open it in your browser, play it, and ask for one change at a time.",
+ "related": [
+  "how-to-make-a-clicker-game-with-ai",
+  "what-can-you-build-with-vibe-coding",
+  "vibe-coding-for-beginners",
+  "what-is-megacook"
+ ],
+ "qa": [
+  [
+   "How do I make a browser game with AI?",
+   "<ol><li>Pick one tiny game: snake, pong or a clicker.</li><li>Open an AI coding tool that can make files on your computer (for example Claude Code, Codex or Grok Build).</li><li>Type the prompt below.</li><li>Open the game in your web browser and play it.</li><li>Tell the AI what felt wrong, one thing at a time.</li></ol><p><code>Make a snake game that runs in a web browser as a single HTML file. Arrow keys to move, score on screen, game over when you hit the wall or yourself, and press space to restart. Tell me how to open it.</code></p>"
+  ],
+  [
+   "Do I need to know how to code?",
+   "<p>No. That is the point of vibe coding: you describe, the AI writes. You do need to play your game and describe what is wrong. See <a href=\"/guides/what-is-vibe-coding/\">What is vibe coding</a> and <a href=\"/guides/vibe-coding-for-beginners/\">Vibe coding for beginners</a>.</p>"
+  ],
+  [
+   "Which games are easy to start with?",
+   "<ul><li><b>Snake</b>: one thing moves, one thing to eat.</li><li><b>Pong</b>: two paddles and a ball.</li><li><b>A clicker</b>: a button and a number. See <a href=\"/guides/how-to-make-a-clicker-game-with-ai/\">How to make a clicker or idle game with AI</a>.</li></ul><p>Add features after the first version works.</p>"
+  ],
+  [
+   "How do I check it actually works?",
+   "<p>Play it for two minutes. Try to break it: press keys at the wrong time, restart many times. Then ask: <code>Run it and tell me what you checked and what you did not check.</code> See <a href=\"/guides/how-to-check-ai-code-works/\">How to check AI code works without knowing how to code</a>.</p>"
+  ],
+  [
+   "Can megacook make browser games?",
+   "<p>Yes, this is what we tested. On 13 Dec 2026, in Claude Code on a Mac, we ran 2-, 3- and 5-version megacooks of small browser games: snake, pong and a clicker. Megacook builds several different versions, runs each, keeps the best and removes the rest. Try: <code>megacook 3 versions of a snake game</code>. Install: <a href=\"/#get\">install box</a>. Megacook is free. We did not test it in other tools.</p>"
+  ],
+  [
+   "How do I share my game?",
+   "<p>Your game is a file on your computer. To let others play it you need to put it online. Ask the AI: <code>What are the simple ways to put this single HTML file online for free? Do not do anything without asking me.</code> Check what it suggests before you use any account.</p>"
+  ]
+ ],
+ "category": "Build"
+}

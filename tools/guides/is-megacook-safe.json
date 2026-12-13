@@ -1,0 +1,39 @@
+{
+ "slug": "is-megacook-safe",
+ "title": "Is megacook safe? Does megacook delete files?",
+ "desc": "Is megacook safe? Its safety rules: save point first, never deletes git history, stays in your project folder, never copies secrets. When they apply.",
+ "summary": "Megacook is built to be careful: once a megacook command word has switched it on, it makes a save point first, never rewrites git history, stays inside the project folder and asks before destructive commands. It is not a guarantee.",
+ "category": "Megacook",
+ "related": [
+  "what-is-megacook",
+  "what-is-a-save-point",
+  "what-is-a-git-worktree",
+  "what-is-an-agent-skill"
+ ],
+ "qa": [
+  [
+   "Is megacook safe?",
+   "<p>Megacook is a free, MIT-licensed skill with no account and no tracking. Its safety rules only apply once a megacook command word, such as <code>megacook</code>, <code>swarm it</code> or <code>lock in</code>, has switched the skill on. It is plain text you can read before installing. It cannot guarantee your AI tool will always obey it.</p>"
+  ],
+  [
+   "Does megacook delete files?",
+   "<p>Not without asking. It runs no destructive commands without asking you first. Versions that lose a megacook are removed, but they live in separate copies in a hidden <code>.megacook</code> folder, not in your main files. Work thrown away by <code>fired</code> stays in git history.</p>"
+  ],
+  [
+   "What are the safety rules?",
+   "<ul><li>Makes a save point (a git commit and tag) before every megacook or swarm.</li><li>Never rewrites or deletes git history.</li><li>Stays inside the project folder.</li><li>Never prints or copies secrets.</li><li>No destructive commands without asking.</li><li>Each version or agent works in its own copy, a git worktree.</li><li>Stops if the same fix fails three times.</li><li>Never says it works or is done unless it ran it this session.</li></ul>"
+  ],
+  [
+   "What if I do not use a megacook command word?",
+   "<p>Then the skill is not switched on and these rules are not in force. Your AI tool behaves as it normally does.</p>"
+  ],
+  [
+   "Does megacook cap my spending?",
+   "<p>No. It cannot see usage or bills. More versions and agents use your plan faster. Check your own plan limits.</p>"
+  ],
+  [
+   "How can I check for myself?",
+   "<p>Open the source at github.com/megacook/megacook and read the instructions. Install steps are on <a href=\"/guides/install/\">How to install megacook</a>. We tested it in Claude Code on a Mac only.</p>"
+  ]
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "how-many-ai-agents-can-i-run",
+ "title": "How many AI agents can I run at once?",
+ "desc": "How many AI agents can you run at once? No provider publishes one number. Megacook suggests 1-2 agents on Broke, up to 4 on Mid and up to 8 on Loaded plans.",
+ "summary": "No single number fits everyone. Megacook suggests 1 to 2 agents at once on small plans, up to 4 on plans around $100 a month and up to 8 on plans around $200. These are suggestions, not provider limits.",
+ "category": "Money",
+ "related": [
+  "why-do-i-hit-ai-usage-limits",
+  "do-more-agents-cost-more",
+  "what-is-an-agent-swarm",
+  "best-ai-plan-for-vibe-coding"
+ ],
+ "qa": [
+  [
+   "How many AI agents can I run at once?",
+   "<p>It depends on your plan and the tool. Megacook's suggested sizes:</p><table class=\"plans\"><tr><th>Size</th><th>Versions</th><th>Agents at once</th></tr><tr><td>Broke</td><td>2, one after another</td><td>1 to 2</td></tr><tr><td>Mid</td><td>3</td><td>up to 4</td></tr><tr><td>Loaded</td><td>5</td><td>up to 8</td></tr></table><p>These are megacook's suggestions, not numbers from any provider. Switch with \"switch to mid\" or similar. The <a href=\"/calculator/\">calculator</a> matches a plan to a size.</p><p>Providers do not give one simple number we can quote, so check your tool's own documentation for hard limits.</p>"
+  ],
+  [
+   "Which size should I pick?",
+   "<p>Roughly: plans around $0 to $30 a month suit Broke, around $100 suit Mid, around $200 suit Loaded. The <a href=\"/calculator/\">calculator</a> does the matching.</p>"
+  ],
+  [
+   "What happens if I run too many?",
+   "<p>You use your plan up faster. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation (Anthropic docs). More agents means the plan is used faster. See <a href=\"/guides/why-do-i-hit-ai-usage-limits/\">why you hit usage limits</a>.</p>"
+  ],
+  [
+   "Can megacook stop me going over?",
+   "<p>No. Megacook cannot see your usage or your bill and cannot cap it. It only keeps agent counts to the size you set.</p>"
+  ],
+  [
+   "How do I run agents at once?",
+   "<p>Type <code>swarm it</code> with the free <a href=\"/#get\">megacook skill</a>. It starts one sub-agent per piece, each in its own copy of the project. See <a href=\"/guides/what-is-an-agent-swarm/\">What does \"swarm it\" mean</a>.</p>"
+  ]
+ ]
+}

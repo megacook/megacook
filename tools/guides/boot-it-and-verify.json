@@ -1,0 +1,34 @@
+{
+ "slug": "boot-it-and-verify",
+ "title": "\"Boot it and verify\" prompt: make AI prove it works",
+ "desc": "\"Boot it and verify\" is a prompt that makes an AI run your project and check it works, not just claim it does. What it asks for and how to use it.",
+ "summary": "\"Boot it and verify\" is a prompt telling an AI to actually start the project and check it works, instead of saying it does. \"Verify it empirically\" means the same: test by running it.",
+ "category": "Slang",
+ "related": [
+  "what-does-lock-in-mean",
+  "stop-telling-me-it-works",
+  "what-is-ai-slop"
+ ],
+ "qa": [
+  [
+   "What does \"boot it and verify\" mean?",
+   "<p>\"Boot\" means start the app, site or game. \"Verify\" means check that it does what it should. Together they ask the AI to run it and look, not guess from the code.</p>"
+  ],
+  [
+   "What does \"verify it empirically\" mean?",
+   "<p>\"Empirically\" means by trying it. Run it, click it, read the result. It is the opposite of \"it should work\".</p>"
+  ],
+  [
+   "What happens in megacook?",
+   "<p>It is another trigger for <a href=\"/guides/what-does-lock-in-mean/\">lock in</a>. The AI runs and tests the work, then reports what was checked and what was not.</p>"
+  ],
+  [
+   "Why is this needed?",
+   "<p>AI tools often write code and report done without running it. That is how <a href=\"/guides/what-is-vibeslop/\">vibeslop</a> happens.</p>"
+  ],
+  [
+   "How do I use it?",
+   "<p>Add it to the end of any request. Install the <a href=\"/#get\">megacook skill</a> to get it as a command.</p>"
+  ]
+ ]
+}

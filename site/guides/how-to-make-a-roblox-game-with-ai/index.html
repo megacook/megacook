@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make a Roblox game with AI (vibe code Roblox) | Megacook</title>
+<meta name="description" content="How to vibe code a Roblox game: use Roblox Studio plus an AI to write Luau scripts, test with Play, fix errors, and publish. Beginner steps and exact prompts.">
+<link rel="canonical" href="https://megacook.si/guides/how-to-make-a-roblox-game-with-ai/">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Megacook">
+<meta property="og:title" content="How to make a Roblox game with AI (vibe code Roblox)">
+<meta property="og:description" content="How to vibe code a Roblox game: use Roblox Studio plus an AI to write Luau scripts, test with Play, fix errors, and publish. Beginner steps and exact prompts.">
+<meta property="og:url" content="https://megacook.si/guides/how-to-make-a-roblox-game-with-ai/">
+<meta property="og:image" content="https://megacook.si/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to make a Roblox game with AI (vibe code Roblox)", "description": "How to vibe code a Roblox game: use Roblox Studio plus an AI to write Luau scripts, test with Play, fix errors, and publish. Beginner steps and exact prompts.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://megacook.si/guides/how-to-make-a-roblox-game-with-ai/", "author": {"@type": "Organization", "name": "Megacook", "url": "https://megacook.si/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I make a Roblox game with AI?", "acceptedAnswer": {"@type": "Answer", "text": "You build the game in Roblox Studio and use an AI to write the code. The steps: Install Roblox Studio. The docs call it \"a free application available on Windows and Mac\" ( Roblox Studio setup page ). Make a new place and look at the Explorer to see where things go. Ask an AI for one small thing at a time. Roblox scripts are written in Luau. Put each script in the right container (see the next question). Test it, then paste any error back to the AI. Start tiny: one part that changes colour when you touch it. Then add one thing at a time."}}, {"@type": "Question", "name": "What is vibe coding a Roblox game?", "acceptedAnswer": {"@type": "Answer", "text": "It means you describe the game to an AI in plain words and let it write the scripts. You still have to run the game and check it. If you never press Play, you are shipping guesses. See What is vibe coding and How to check AI code works without knowing how to code ."}}, {"@type": "Question", "name": "What should I type to the AI?", "acceptedAnswer": {"@type": "Answer", "text": "Be specific about three things: what you want, which kind of script, and where it will go. Try: I am making a Roblox game in Roblox Studio. Write a Luau Script that makes a Part named KillBrick reset any player who touches it. Tell me exactly where to put the script in the Explorer and what to name the part. Explain it in simple words. Then ask for the next small piece. Do not ask for a whole game in one go."}}, {"@type": "Question", "name": "Where do the scripts go in Roblox Studio?", "acceptedAnswer": {"@type": "Answer", "text": "Scripts only work in the right container. Per the Roblox docs: ServerScriptService holds server scripts that are never sent to players. StarterPlayerScripts holds general scripts for the client. ReplicatedStorage holds things both server and client can use, like ModuleScripts. StarterGui is for scripts that manage the player's screen. Scripts can also sit inside the part or model they control. If you are not sure, ask the AI: Which container should this script go in, and should it be a Script, a LocalScript or a ModuleScript? Docs: Roblox data model page ."}}, {"@type": "Question", "name": "How do I test and publish it?", "acceptedAnswer": {"@type": "Answer", "text": "In Studio, pick a mode in the testing dropdown and click Play . Per the docs, Test (F5) puts your avatar in the game, Run (F8) starts it without your avatar, and Stop ends it. To publish, the docs say go to File > Publish and fill in the details ( publishing page ). Publishing to older and younger audiences has account rules, covered in Is using AI allowed on Roblox ."}}, {"@type": "Question", "name": "Does Roblox have its own AI, and can I use Claude or ChatGPT instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes to both. Roblox has Assistant inside Studio. Its docs say it can answer questions, explain selected code, and create and modify objects and scripts, and that generated scripts \"may not work perfectly\" and may need follow-up prompts ( Assistant for Studio page ). Roblox Studio also has a built-in Roblox Studio MCP server that lets outside AI clients work with an open Studio session ( Studio MCP server page ). Details in Claude Code and Roblox Studio ."}}, {"@type": "Question", "name": "Can megacook help with a Roblox game?", "acceptedAnswer": {"@type": "Answer", "text": "Only a little, and only in some setups. megacook has not been tested on Roblox projects. It works on files in a project folder, so it needs a file-based setup such as Rojo. It cannot click around in Roblox Studio or playtest inside Studio. See Megacook Roblox . For what megacook is, see What is megacook ."}}]}]}</script>
+</head>
+<body class="guide">
+<div class="hull">
+  <div class="top small">
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br><a href="/guides/">GUIDES</a> // UPDATED 2026-12-13</div>
+    <div class="barcode" aria-hidden="true"></div>
+  </div>
+  <nav class="nav small" aria-label="Site">
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+  </nav>
+  <main>
+    <article class="center plain article">
+      <h1 class="gh">How to make a Roblox game with AI (vibe code Roblox)</h1>
+      <p class="lede">You make a Roblox game with AI by building in the free Roblox Studio, asking an AI to write the Luau scripts, putting them in the right place, pressing Play to test, and pasting any error back to the AI.</p>
+      <h2>How do I make a Roblox game with AI?</h2>
+      <p>You build the game in Roblox Studio and use an AI to write the code. The steps:</p><ol><li>Install Roblox Studio. The docs call it "a free application available on Windows and Mac" (<a href="https://create.roblox.com/docs/studio/setup">Roblox Studio setup page</a>).</li><li>Make a new place and look at the Explorer to see where things go.</li><li>Ask an AI for one small thing at a time. Roblox scripts are written in Luau.</li><li>Put each script in the right container (see the next question).</li><li>Test it, then paste any error back to the AI.</li></ol><p>Start tiny: one part that changes colour when you touch it. Then add one thing at a time.</p>
+      <h2>What is vibe coding a Roblox game?</h2>
+      <p>It means you describe the game to an AI in plain words and let it write the scripts. You still have to run the game and check it. If you never press Play, you are shipping guesses. See <a href="/guides/what-is-vibe-coding/">What is vibe coding</a> and <a href="/guides/how-to-check-ai-code-works/">How to check AI code works without knowing how to code</a>.</p>
+      <h2>What should I type to the AI?</h2>
+      <p>Be specific about three things: what you want, which kind of script, and where it will go. Try:</p><p><code>I am making a Roblox game in Roblox Studio. Write a Luau Script that makes a Part named KillBrick reset any player who touches it. Tell me exactly where to put the script in the Explorer and what to name the part. Explain it in simple words.</code></p><p>Then ask for the next small piece. Do not ask for a whole game in one go.</p>
+      <h2>Where do the scripts go in Roblox Studio?</h2>
+      <p>Scripts only work in the right container. Per the Roblox docs: <b>ServerScriptService</b> holds server scripts that are never sent to players. <b>StarterPlayerScripts</b> holds general scripts for the client. <b>ReplicatedStorage</b> holds things both server and client can use, like ModuleScripts. <b>StarterGui</b> is for scripts that manage the player's screen. Scripts can also sit inside the part or model they control.</p><p>If you are not sure, ask the AI: <code>Which container should this script go in, and should it be a Script, a LocalScript or a ModuleScript?</code> Docs: <a href="https://create.roblox.com/docs/projects/data-model">Roblox data model page</a>.</p>
+      <h2>How do I test and publish it?</h2>
+      <p>In Studio, pick a mode in the testing dropdown and click <b>Play</b>. Per the docs, <b>Test</b> (F5) puts your avatar in the game, <b>Run</b> (F8) starts it without your avatar, and <b>Stop</b> ends it. To publish, the docs say go to <b>File &gt; Publish</b> and fill in the details (<a href="https://create.roblox.com/docs/production/publishing/publish-experiences-and-places">publishing page</a>). Publishing to older and younger audiences has account rules, covered in <a href="/guides/is-vibe-coding-a-roblox-game-allowed/">Is using AI allowed on Roblox</a>.</p>
+      <h2>Does Roblox have its own AI, and can I use Claude or ChatGPT instead?</h2>
+      <p>Yes to both. Roblox has <b>Assistant</b> inside Studio. Its docs say it can answer questions, explain selected code, and create and modify objects and scripts, and that generated scripts "may not work perfectly" and may need follow-up prompts (<a href="https://create.roblox.com/docs/assistant/guide">Assistant for Studio page</a>). Roblox Studio also has a built-in <b>Roblox Studio MCP server</b> that lets outside AI clients work with an open Studio session (<a href="https://create.roblox.com/docs/studio/mcp">Studio MCP server page</a>). Details in <a href="/guides/claude-code-roblox/">Claude Code and Roblox Studio</a>.</p>
+      <h2>Can megacook help with a Roblox game?</h2>
+      <p>Only a little, and only in some setups. megacook has not been tested on Roblox projects. It works on files in a project folder, so it needs a file-based setup such as Rojo. It cannot click around in Roblox Studio or playtest inside Studio. See <a href="/guides/megacook-a-roblox-game/">Megacook Roblox</a>. For what megacook is, see <a href="/guides/what-is-megacook/">What is megacook</a>.</p>
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/how-to-make-a-roblox-game/">How to make a Roblox game for beginners (step by step)</a></li><li><a href="/guides/roblox-scripting-with-ai/">Roblox scripting with AI: how to get Luau scripts that work</a></li><li><a href="/guides/roblox-ai-script-not-working/">Roblox AI script not working? How to fix it step by step</a></li><li><a href="/guides/claude-code-roblox/">Claude Code and Roblox Studio: how to use AI tools with Roblox</a></li></ul>
+    </article>
+    <div class="center" style="margin-top:50px">
+      <div class="block"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
+    </div>
+  </main>
+  <footer class="small">
+    <div class="links">
+      <a href="/">Megacook</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/rage/">Rage button</a>
+      <a href="/guides/">Guides</a>
+      <a href="/chat/">Chat apps</a>
+      <a href="/fine-print/">Fine print</a>
+      <a href="https://github.com/megacook/megacook">GitHub</a>
+    </div>
+    <div>Free. MIT licence. No accounts, no tracking, no cookies.</div>
+    <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
+  </footer>
+</div>
+</body>
+</html>

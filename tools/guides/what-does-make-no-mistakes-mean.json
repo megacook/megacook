@@ -1,0 +1,34 @@
+{
+ "slug": "what-does-make-no-mistakes-mean",
+ "title": "What does \"make no mistakes\" mean? The AI prompt meme",
+ "desc": "\"Make no mistakes\" is a meme prompt people tack onto AI requests as if it guarantees perfect work. What the joke means and what actually reduces mistakes.",
+ "summary": "\"Make no mistakes\" is a joke prompt: a line added to the end of an AI request as if saying it would stop the AI getting anything wrong. It does not, but checking the work does.",
+ "category": "Slang",
+ "related": [
+  "what-does-lock-in-mean",
+  "boot-it-and-verify",
+  "what-is-ai-slop"
+ ],
+ "qa": [
+  [
+   "What is the \"make no mistakes\" prompt meme?",
+   "<p>It is the joke of ending a prompt with \"make no mistakes\", like the AI would otherwise make them on purpose. People post it to poke fun at lazy prompting. The idea is that a magic phrase can replace real checking.</p>"
+  ],
+  [
+   "Does telling an AI to make no mistakes work?",
+   "<p>Not by itself. The AI has no switch for mistakes. What helps is making it run the code, test it, and tell you what it did not check.</p>"
+  ],
+  [
+   "What does megacook do with \"make no mistakes\"?",
+   "<p>It treats the phrase as a command, the same as <a href=\"/guides/what-does-lock-in-mean/\">lock in</a>. The AI runs and tests the work, then reports what was checked and what was not. It will not say \"works\" or \"done\" unless it ran the thing in that session.</p>"
+  ],
+  [
+   "What should I say instead?",
+   "<p>Say what to check. For example: \"run it, click through the main parts, and list what you did not test\". That gives the AI a job it can actually do.</p>"
+  ],
+  [
+   "Where can I try it?",
+   "<p>Install the free <a href=\"/#get\">megacook skill</a>, then type \"make no mistakes\" at the end of a request.</p>"
+  ]
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-stop-ai-breaking-working-code",
+ "title": "How to stop AI breaking working code or changing things",
+ "desc": "AI keeps breaking working code or changing things you did not ask for? Prompts that limit what it touches, plus save points and checks that catch damage.",
+ "summary": "To stop AI breaking working code, make a save point first, tell it exactly which files or features it may change, and make it run the project afterwards. If it breaks something, go back and ask again with tighter limits.",
+ "category": "How to",
+ "related": [
+  "what-is-a-save-point",
+  "how-to-undo-ai-code-changes",
+  "how-to-check-ai-code-works",
+  "what-does-lock-in-mean"
+ ],
+ "qa": [
+  [
+   "How do I stop AI breaking my working code?",
+   "<ol><li>Save first: <code>Save the current state so I can go back.</code></li><li>Limit it: <code>Only change [file or feature]. Do not touch anything else.</code></li><li>Check it: <code>Run the project and confirm the things that worked before still work.</code></li></ol><p>Small, specific requests break less than big vague ones.</p>"
+  ],
+  [
+   "Why does AI change things I did not ask for?",
+   "<p>It tries to be helpful and tidies things nearby, or it fixes one problem by editing something else. A clear limit in the prompt reduces this. It does not remove it, so always check.</p>"
+  ],
+  [
+   "What prompt keeps the AI inside its lane?",
+   "<p><code>Make only this one change: [change]. Do not rename, reorganise or tidy anything else. When done, list every file you touched.</code></p><p>The list of touched files is the useful part. If it names a file you did not expect, ask why.</p>"
+  ],
+  [
+   "How do I find out what it changed?",
+   "<p>Type: <code>Show me exactly what changed since the last save point.</code> If anything is wrong, <code>Undo the unrelated changes and keep only the one I asked for.</code></p>"
+  ],
+  [
+   "How does megacook help?",
+   "<p>Megacook makes a save point before every run, works in separate copies so your main project is not touched until a version wins, and never says it works unless it ran it this session. Type <code>lock in</code> to run and test and get a report of what was checked and what was not. <a href=\"/#get\">Get it free</a>.</p>"
+  ]
+ ]
+}

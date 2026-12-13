@@ -1,0 +1,34 @@
+{
+ "slug": "vibe-coding-vs-programming",
+ "title": "Vibe coding vs coding: is vibe coding real programming?",
+ "desc": "Vibe coding means describing software to an AI. Traditional coding means writing it yourself. How they differ, where they overlap and what vibe coding misses.",
+ "summary": "Vibe coding is building software by describing it to an AI. Traditional programming is writing and understanding the code yourself. Both make software; they differ in who writes the code and who checks it.",
+ "category": "Slang",
+ "related": [
+  "what-is-vibe-coding",
+  "what-is-a-vibe-coder",
+  "what-is-vibeslop"
+ ],
+ "qa": [
+  [
+   "What is the difference between vibe coding and coding?",
+   "<table class=\"plans\"><tr><th></th><th>Vibe coding</th><th>Coding by hand</th></tr><tr><td>Who writes code</td><td>The AI</td><td>You</td></tr><tr><td>You give</td><td>Plain-word instructions</td><td>Exact code</td></tr><tr><td>Main risk</td><td>Nobody checks it</td><td>Slow to build</td></tr></table>"
+  ],
+  [
+   "Is vibe coding real programming?",
+   "<p>It makes real software, so in that sense yes. People disagree on whether it counts as programming if you do not understand the code. The honest answer is that the result still needs checking either way.</p>"
+  ],
+  [
+   "Can you mix them?",
+   "<p>Yes. Many people use an AI for the bulk and then read or test the important parts.</p>"
+  ],
+  [
+   "What does vibe coding miss?",
+   "<p>Checking. If nobody runs the result, you get <a href=\"/guides/what-is-vibeslop/\">vibeslop</a>. Ask the AI to run and report what it checked.</p>"
+  ],
+  [
+   "Where do I start?",
+   "<p>Read <a href=\"/guides/what-is-vibe-coding/\">What is vibe coding</a>, then use the <a href=\"/guides/install/\">install guide</a> for an AI coding tool.</p>"
+  ]
+ ]
+}

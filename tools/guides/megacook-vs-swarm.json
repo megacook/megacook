@@ -1,0 +1,35 @@
+{
+ "slug": "megacook-vs-swarm",
+ "title": "Megacook vs swarm: the difference between megacook and swarm it",
+ "desc": "Megacook builds several versions and keeps one. Swarm it splits one job into pieces built at once. How the two commands differ and which to use.",
+ "summary": "Megacook builds several different versions of one thing and keeps the best. Swarm it splits one big job into separate pieces, builds them at the same time, and joins them together.",
+ "category": "Megacook",
+ "related": [
+  "what-is-an-agent-swarm",
+  "how-to-megacook",
+  "what-is-megacook",
+  "how-to-make-ai-code-faster"
+ ],
+ "qa": [
+  [
+   "What is the difference between megacook and swarm it?",
+   "<table class=\"plans\"><tr><th></th><th>megacook</th><th>swarm it</th></tr><tr><td>You get</td><td>One winner out of several tries</td><td>One thing, built in pieces</td></tr><tr><td>Pieces share files?</td><td>Each version is a full copy</td><td>No, pieces share no files</td></tr><tr><td>Use it when</td><td>You are not sure what good looks like</td><td>The job is big and splits cleanly</td></tr><tr><td>Example</td><td>\"megacook 3 versions of the main menu\"</td><td>\"swarm it: about page, shop page, contact page\"</td></tr></table>"
+  ],
+  [
+   "How does megacook work?",
+   "<p>It builds several different versions, each in its own separate copy of the project, runs each, keeps the best and removes the rest. See <a href=\"/guides/how-to-megacook/\">How to megacook</a>.</p>"
+  ],
+  [
+   "How does swarm it work?",
+   "<p>It splits the job into pieces that share no files, starts one sub-agent per piece at once, and merges only pieces that ran. See <a href=\"/guides/what-is-an-agent-swarm/\">agent swarm</a>.</p>"
+  ],
+  [
+   "Can I use both?",
+   "<p>Yes. Megacook a design first to find what you like, then swarm it to build the whole thing in pieces.</p>"
+  ],
+  [
+   "Which uses more of my plan?",
+   "<p>Both use it faster than a single try. Megacook suggests Broke, Mid and Loaded sizes. These are suggestions, not provider numbers. Use the <a href=\"/calculator/\">calculator</a>.</p>"
+  ]
+ ]
+}

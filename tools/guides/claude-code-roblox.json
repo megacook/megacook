@@ -1,0 +1,43 @@
+{
+ "slug": "claude-code-roblox",
+ "title": "Claude Code and Roblox Studio: how to use AI tools with Roblox",
+ "desc": "How to use Claude Code, Cursor or another AI coding tool with Roblox: the official Roblox Studio MCP server, or files on disk with Rojo. Setup outline and prompts.",
+ "summary": "There are two official-docs routes: connect an AI client to Roblox Studio through its built-in Roblox Studio MCP server, or keep scripts as files with Rojo and let the AI edit them. Check each tool's docs for exact steps.",
+ "related": [
+  "roblox-scripting-with-ai",
+  "megacook-a-roblox-game",
+  "how-to-make-a-roblox-game-with-ai",
+  "roblox-ai-script-not-working"
+ ],
+ "qa": [
+  [
+   "Can I use Claude Code with Roblox Studio?",
+   "<p>Yes, there are two routes.</p><ol><li><b>Official Studio MCP server.</b> Roblox's docs say the <b>Roblox Studio MCP server</b> is built into Studio and lets AI clients \"work directly with your open Studio session\". Quick connect lists Claude Code, Claude Desktop, Cursor, Codex CLI, Gemini CLI, Antigravity and Visual Studio Code (<a href=\"https://create.roblox.com/docs/studio/mcp\">Studio MCP server page</a>).</li><li><b>Files on disk with Rojo.</b> Your scripts are normal files, your AI tool edits them, and Rojo syncs them into Studio (<a href=\"https://rojo.space/docs/v7/getting-started/installation/\">Rojo installation page</a>).</li></ol>"
+  ],
+  [
+   "How does the official Studio MCP server work?",
+   "<p>Per the docs: in Studio open <b>Assistant</b>, click the <b>...</b> menu, choose <b>Manage MCP Servers</b> and turn on <b>Enable Studio as MCP server</b>. Then connect your client by quick connect (Assistant Settings, MCP Servers), a JSON entry named <code>Roblox_Studio</code> in your client's <code>mcp.json</code>, or a CLI command. Restart your client and check for a green indicator in Studio. The docs list tools to read scripts, edit scripts, run Luau, start and stop playtests and read console output. Follow the <a href=\"https://create.roblox.com/docs/studio/mcp\">Studio MCP server page</a> for the exact commands for your system.</p><p>Warning from the docs: clients can read and modify any place you can open, not just the open one, so only connect clients you trust.</p>"
+  ],
+  [
+   "How does Rojo work?",
+   "<p>Rojo is a project tool that lets you build a game's scripts as files so you can use Git and editors like Visual Studio Code. Per its docs: install the server (the recommended way is Rokit, with <code>rokit add rojo-rbx/rojo</code> then <code>rokit install</code>), install the Studio plugin (for example <code>rojo plugin install</code>), run <code>rojo init my-new-game</code> to make a project, run <code>rojo serve</code> in the project folder, then in Studio click the <b>Rojo</b> toolbar button and press <b>Connect</b>. Edits to the files then sync into Studio (<a href=\"https://rojo.space/docs/v7/getting-started/installation/\">Rojo installation page</a>, <a href=\"https://rojo.space/docs/v7/getting-started/new-game/\">Rojo new game page</a>).</p><p>Rojo has a separate plugin for each major version. Make sure you get the Rojo 7 plugin if you follow the v7 docs.</p>"
+  ],
+  [
+   "What do I type to the AI?",
+   "<p>Start with the setup, then small jobs:</p><p><code>This is a Roblox project that uses Rojo. Look at the project files and explain the folder layout in simple words. Do not change anything yet.</code></p><p><code>Add a Luau script that gives every player a Coins leaderstat. Put it in the right folder for a server script, following Rojo's file naming rules, and tell me what to look for when I press Play in Studio.</code></p><p>Per Rojo's docs, files ending in <code>.server.lua</code> become Scripts and <code>.client.lua</code> become LocalScripts, so the AI can place files by name.</p>"
+  ],
+  [
+   "What can the AI not do?",
+   "<p>With the Rojo route, the AI edits files but cannot press Play in Studio for you. You test and read the Output window, then paste errors back. With the MCP route, the docs say tools can start and stop playtests and read console output, but check what your client really did. Either way, you decide what ships. See <a href=\"/guides/how-to-check-ai-code-works/\">How to check AI code works without knowing how to code</a>.</p>"
+  ],
+  [
+   "Does this work with Cursor and Grok Build?",
+   "<p>Cursor is on the quick-connect list in the Roblox docs. Cursor is now called Grok Build. Rojo works with any editor because it works on files. Always follow each tool's own docs for setup.</p>"
+  ],
+  [
+   "Where does megacook fit in?",
+   "<p>megacook has not been tested on Roblox projects. It works on files in a project folder, so it needs a file-based setup such as Rojo. It cannot click around in Roblox Studio or playtest inside Studio. If you have tried it, tell us what happened. See <a href=\"/guides/megacook-a-roblox-game/\">Megacook Roblox</a>.</p>"
+  ]
+ ],
+ "category": "Build"
+}

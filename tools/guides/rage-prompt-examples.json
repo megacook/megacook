@@ -1,0 +1,35 @@
+{
+ "slug": "rage-prompt-examples",
+ "title": "Rage prompt examples: the best rage prompts to copy and paste",
+ "desc": "Rage prompt examples you can copy: clean and sweary rage prompts for AI coding tools. They work as plain prompts, and the megacook words add fixed steps with the skill.",
+ "summary": "A rage prompt is a loud, angry-sounding prompt to an AI. Here are copy-paste rage prompt examples, clean and sweary. They work anywhere as plain prompts, but being rude does not make the AI smarter.",
+ "category": "Prompts",
+ "related": [
+  "what-is-rage-prompting",
+  "rage-prompt-generator",
+  "what-does-lock-in-mean",
+  "what-does-cooked-mean"
+ ],
+ "qa": [
+  [
+   "What are some rage prompt examples?",
+   "<p>Copy any of these:</p><ul><li><code>Fix the login button. It does nothing. Actually run it this time.</code></li><li><code>I told you three times. The menu is broken. Boot it and verify.</code></li><li><code>cook the fuck out of it, then show me what you checked</code></li><li><code>Stop telling me it works. Run it and prove it.</code></li><li><code>LOCK IN. Fix the score bug and tell me what you did not test.</code></li><li><code>This is slop. Give me 3 different versions and keep the best one.</code></li><li><code>swarm the fuck out of it: home page, about page, contact page</code></li><li><code>Make no mistakes. Run the tests and show me the failures.</code></li><li><code>Why is nobody working? Status, now.</code></li><li><code>Scrap it. Go back to the last save point and try something different.</code></li><li><code>Be honest. What did you not check?</code></li><li><code>Faster. Cut scope, not checks, and tell me what you cut.</code></li></ul><p>Need one made for your exact request? Use the <a href=\"/rage/\">rage prompt generator</a>.</p>"
+  ],
+  [
+   "Do rage prompts work better than polite ones?",
+   "<p>No. Being rude to an AI does not make it smarter. What helps is in the prompt itself: asking for several versions, asking it to run the thing, and asking what it did not check. A rage prompt is only useful if it contains those.</p>"
+  ],
+  [
+   "What is a rage prompt?",
+   "<p>A rage prompt (also written rageprompt) is a prompt written like you are shouting at the AI. See <a href=\"/guides/what-is-rage-prompting/\">What is rage prompting</a>.</p>"
+  ],
+  [
+   "Do the megacook words work in every tool?",
+   "<p>Only with the skill installed. Words like \"cook the fuck out of it\", \"swarm it\" and \"lock in\" trigger fixed steps once the megacook skill is loaded. Without it, they are just angry plain prompts. Typos, caps and swearing still match.</p><p>They work as plain prompts in any AI tool or chat app. The megacook words only trigger fixed steps (save point, separate copies, running things, a report) when the <a href=\"/#get\">megacook skill</a> is installed. Being rude to an AI does not make it smarter. The useful part is asking for several versions, real checks and proof.</p>"
+  ],
+  [
+   "Where can I make my own rage prompt?",
+   "<p>Use the <a href=\"/rage/\">rage prompt generator</a>. You type a request, pick how angry, and copy the result.</p>"
+  ]
+ ]
+}

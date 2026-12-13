@@ -1,0 +1,35 @@
+{
+ "slug": "swarm-prompt-examples",
+ "title": "Swarm it prompt examples: prompts for AI agent swarms",
+ "desc": "Swarm it prompt examples to copy and paste: how to word a job so an AI coding tool splits it across sub-agents. Clean and sweary prompts that work as plain text.",
+ "summary": "A swarm it prompt tells an AI coding tool to split a job into separate pieces and run one sub-agent on each at once. Here are copy-paste examples, clean and sweary, that name the pieces.",
+ "category": "Prompts",
+ "related": [
+  "what-is-an-agent-swarm",
+  "megacook-prompt-examples",
+  "how-many-ai-agents-can-i-run",
+  "do-more-agents-cost-more"
+ ],
+ "qa": [
+  [
+   "What are some swarm it prompt examples?",
+   "<p>Copy any of these:</p><ul><li><code>swarm it: about page, shop page, contact page</code></li><li><code>swarm it: one agent for the menu, one for the score, one for the sounds</code></li><li><code>swarm it hard: build the five level files</code></li><li><code>swarm the fuck out of it: home, pricing, FAQ and footer</code></li><li><code>spawn a ton of agents, one per page, no shared files</code></li><li><code>bang: three pages, three agents, merge only what runs</code></li><li><code>swarm it, then lock in</code></li><li><code>swarm it, then report</code></li><li><code>swarm it, and make a save point first</code></li><li><code>swarm it: write the tests, the docs and the settings page</code></li><li><code>back to work (to check on a swarm)</code></li><li><code>fired (to throw away a bad swarm and restore the last save point)</code></li></ul>"
+  ],
+  [
+   "How should I word a swarm prompt?",
+   "<p>Name the pieces, and make sure they do not need to change the same files. Agents editing the same file at once overwrite each other. Good: one page per agent. Bad: five agents all changing one file. See <a href=\"/guides/what-is-an-agent-swarm/\">What does \"swarm it\" mean</a>.</p>"
+  ],
+  [
+   "Do swarm prompts work without the skill?",
+   "<p>As plain prompts they ask the tool to use helpers, if the tool can. The fixed steps (pieces that share no files, a separate copy per agent, merging only pieces that ran) happen with the <a href=\"/#get\">skill installed</a>.</p><p>They work as plain prompts in any AI tool or chat app. The megacook words only trigger fixed steps (save point, separate copies, running things, a report) when the <a href=\"/#get\">megacook skill</a> is installed. Being rude to an AI does not make it smarter. The useful part is asking for several versions, real checks and proof.</p>"
+  ],
+  [
+   "Does swarming cost more?",
+   "<p>Yes, usually. Every agent uses your plan about like a separate session. See <a href=\"/guides/do-more-agents-cost-more/\">Do sub-agents use more tokens</a>.</p>"
+  ],
+  [
+   "Can I get a swarm prompt written for me?",
+   "<p>Use the <a href=\"/rage/\">rage prompt generator</a> and put \"swarm it\" in your request.</p>"
+  ]
+ ]
+}

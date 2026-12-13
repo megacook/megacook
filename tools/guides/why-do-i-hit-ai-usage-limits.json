@@ -1,0 +1,35 @@
+{
+ "slug": "why-do-i-hit-ai-usage-limits",
+ "title": "Why do I keep hitting AI usage limits so fast?",
+ "desc": "Why you hit Claude Code and other AI usage limits fast: more agents and more versions use your plan faster. Megacook cannot see or cap usage. What helps.",
+ "summary": "You hit usage limits fast mostly because you are asking for more work: more agents, more versions and more retries each use the plan. Megacook cannot see or cap your usage.",
+ "category": "Money",
+ "related": [
+  "how-many-ai-agents-can-i-run",
+  "do-more-agents-cost-more",
+  "best-ai-plan-for-vibe-coding",
+  "how-much-does-megacook-cost"
+ ],
+ "qa": [
+  [
+   "Why do I keep hitting usage limits?",
+   "<p>Each request uses part of your plan. Long chats, many retries, several versions and several agents all add up. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation (Anthropic docs), so a swarm uses the plan faster than one chat.</p>"
+  ],
+  [
+   "Why is Claude Code hitting its usage limit fast?",
+   "<p>If you used sub-agents or asked for several versions, that is the likely cause. More agents means the plan is used faster. We do not publish limit numbers because the provider decides them; check Anthropic's documentation.</p>"
+  ],
+  [
+   "Does megacook make this worse?",
+   "<p>It can, because megacook and swarm do more work on purpose: several versions, several agents. Pick a smaller size such as Broke if your plan is small. Megacook cannot see your usage and cannot cap it.</p>"
+  ],
+  [
+   "What can I do about it?",
+   "<ul><li>Use fewer versions: <code>megacook 2</code> instead of 5.</li><li>Switch to the Broke size.</li><li>Start a fresh chat for a new job.</li><li>Use <code>faster</code>, which cuts scope, not checks.</li><li>Move to a bigger plan. See <a href=\"/guides/best-ai-plan-for-vibe-coding/\">plan tiers</a>.</li></ul>"
+  ],
+  [
+   "Does swearing at the AI use more?",
+   "<p>Swearing does not make the AI smarter, and it does not change what the plan counts. The work you ask for is what uses the plan.</p>"
+  ]
+ ]
+}

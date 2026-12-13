@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Megacook: megacook your vibecode. A free skill for AI coding tools</title>
+<meta name="description" content="Megacook is a free skill for Claude Code, Codex, Grok Build (Cursor), Antigravity and Copilot. Yell megacook or swarm it: it makes a save point, cooks several versions with a swarm sized to your plan, and checks the work before it says done.">
+<link rel="canonical" href="https://megacook.si/">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Megacook">
+<meta property="og:title" content="MEGACOOK YOUR VIBECODE.">
+<meta property="og:description" content="A free skill for AI coding tools. Yell megacook or swarm it. Save point first, swarm sized to your plan, work checked before it says done.">
+<meta property="og:url" content="https://megacook.si/">
+<meta property="og:image" content="https://megacook.si/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.className = 'js';</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Megacook",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "macOS, Linux, Windows",
+  "description": "A free Agent Skill for AI coding tools. It adds short commands such as megacook and swarm it that build several versions in parallel, each in its own copy of the project, after making a save point, and that check the work before reporting it done.",
+  "url": "https://megacook.si/",
+  "license": "https://opensource.org/license/mit",
+  "codeRepository": "https://github.com/megacook/megacook",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+</head>
+<body>
+<div class="hull">
+  <div class="top small">
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br>UNIT MC-0.1.0 // CLASS: OVERLORD</div>
+    <div class="barcode" aria-hidden="true"></div>
+  </div>
+  <nav class="nav small" aria-label="Site">
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+  </nav>
+  <div class="reg" aria-hidden="true"></div>
+  <div class="side small" aria-hidden="true">SWARM UNIT // FREE // NO ACCOUNT // MIT // MEGACOOK.SI</div>
+
+  <main>
+    <h1><span>Megacook</span> <span class="out">your vibecode.</span></h1>
+    <div class="stripes" aria-hidden="true"></div>
+
+    <div class="center" id="get">
+      <div class="console">
+        <div class="tabs" role="tablist" aria-label="Pick your tool">
+          <span class="get small">Get the skill</span>
+          <button class="tab" role="tab" aria-selected="true" data-tool="claude">Claude Code</button>
+          <button class="tab" role="tab" aria-selected="false" data-tool="codex">Codex</button>
+          <button class="tab" role="tab" aria-selected="false" data-tool="grok">Grok Build</button>
+          <button class="tab" role="tab" aria-selected="false" data-tool="antigravity">Antigravity</button>
+          <button class="tab" role="tab" aria-selected="false" data-tool="copilot">Copilot</button>
+          <button class="tab" role="tab" aria-selected="false" data-tool="more">More</button>
+        </div>
+        <button class="cmd" type="button" id="copy">
+          <span><span class="p" aria-hidden="true">&gt;</span> <span id="cmd">/plugin install megacook --marketplace megacook/megacook</span></span>
+          <span class="go" id="go">Copy install command</span>
+        </button>
+        <ul class="nojs-cmds">
+          <li><b>Claude Code</b>/plugin install megacook --marketplace megacook/megacook</li>
+          <li><b>Codex</b>npx skills add megacook/megacook -g -a codex</li>
+          <li><b>Grok Build (was Cursor)</b>npx skills add megacook/megacook -g -a grok -a cursor</li>
+          <li><b>Antigravity (replaced Gemini CLI)</b>npx skills add megacook/megacook -g -a antigravity</li>
+          <li><b>GitHub Copilot</b>gh skill install megacook/megacook megacook --scope user</li>
+          <li><b>Anything else</b>npx skills add megacook/megacook -g</li>
+        </ul>
+      </div>
+      <p class="free small"><span id="where">Paste it into Claude Code.</span> $0 // no account // MIT</p>
+      <p class="vh" role="status" aria-live="polite" id="say"></p>
+    </div>
+
+    <div class="row">
+      <div>
+        <p class="lede">A free skill for AI coding tools. Install it, then yell <b>megacook</b> or <b>swarm it</b>. It makes a save point, spawns a swarm sized to the plan you can afford, and checks the work before it says done.</p>
+        <div class="spells" role="group" aria-label="Try a spell. This plays an example, it does not run anything.">
+          <button class="spell" aria-pressed="true" data-spell="megacook">megacook</button>
+          <button class="spell" aria-pressed="false" data-spell="swarm">swarm it</button>
+          <button class="spell" aria-pressed="false" data-spell="swarmhard">swarm it hard</button>
+          <button class="spell" aria-pressed="false" data-spell="lockin">lock in</button>
+          <button class="spell" aria-pressed="false" data-spell="nomistakes">make no mistakes</button>
+          <button class="spell" aria-pressed="false" data-spell="backtowork">back to work</button>
+        </div>
+      </div>
+      <div>
+        <div class="display">
+          <div class="dtitle small"><span>What it looks like</span><span>Example. Not live.</span></div>
+<pre class="log" id="log" aria-live="off"><span class="u">&gt; MEGACOOK THE FUCK OUT OF IT</span>
+Save point made. Cooking 3 versions,
+each in its own copy.
+<span class="d">...</span>
+All 3 ran. Kept the best one.
+10 checks passed, 0 failed, 2 not run.</pre>
+        </div>
+        <div class="labels">
+          <div class="warn solid"><h3>Warning</h3>A swarm eats your plan faster. Megacook sizes it to your tier. It cannot cap your bill.</div>
+          <div class="warn"><h3>Notice</h3>Save point before every megacook and swarm. Nothing gets lost.</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="band" id="spells">
+      <header><h2>OP spells</h2><span class="small">Typos, caps and<br>swearing all count</span></header>
+      <ul class="spell-list">
+        <li><span class="big">megacook</span><span class="also">cook 5 versions // megacook it // cook the fuck out of it // super mega ultra cook</span>
+          <p>Builds several different versions of what you asked for, each in its own copy of the project. Runs every one, keeps the best, bins the rest. Add a number to pick how many.</p></li>
+        <li><span class="big">swarm it</span><span class="also">swarm it hard // swarm the fuck out of it // bang // spawn a ton of agents</span>
+          <p>Splits the job into pieces that don't share files and puts one agent on each, all at once. Only pieces that actually ran get merged in.</p></li>
+        <li><span class="big">lock in</span><span class="also">make no mistakes // boot it and verify // stop telling me it works</span>
+          <p>Runs it, tests it, and tells you what was checked and what was not. No more "it works" with nothing behind it.</p></li>
+        <li><span class="big">back to work</span><span class="also">status // why is nobody working // get everybody back to work</span>
+          <p>Lists every task as done, running, stalled or failed, then restarts the stalled ones.</p></li>
+        <li><span class="big">faster</span><span class="also">quicker // speed // hurry up</span>
+          <p>Cuts the job down to the smallest version that works, and says what it cut. It does not skip the checks.</p></li>
+        <li><span class="big">slop mode</span><span class="also">just make it // fast and dirty</span>
+          <p>Fastest rough version, no testing. It tells you at the end that nothing was checked.</p></li>
+        <li><span class="big">fired</span><span class="also">you're fired // bench it // scrap it // start over</span>
+          <p>Throws the current attempt away, puts the project back to the last save point, and tries a different approach.</p></li>
+        <li><span class="big">report</span><span class="also">receipt // shift report // summary</span>
+          <p>Prints what just happened: versions built, kept and binned, agents used, checks passed, failed and not run, and how long it took.</p></li>
+      </ul>
+      <p class="fine" style="margin-top:14px">The skill keeps the AI's normal voice. It takes the orders; it does not put on an act or swear back.</p>
+    </section>
+
+
+    <section class="band" id="guides">
+      <header><h2>Learn</h2><span class="small">New to vibe coding?<br>Start here</span></header>
+      <ul class="spell-list">
+        <li><a class="big" href="/guides/vibe-coding-for-beginners/">Vibe coding for beginners</a><p>How to start building with AI when you have never written code.</p></li>
+        <li><a class="big" href="/guides/how-to-make-a-roblox-game-with-ai/">Make a Roblox game with AI</a><p>Your own obby, tycoon or simulator, step by step, with the prompts to paste.</p></li>
+        <li><a class="big" href="/guides/vibe-coding-slang/">The slang</a><p>Megacook, swarm it, lock in, cooked, one-shot, vibeslop: every word in one glossary.</p></li>
+        <li><a class="big" href="/guides/what-is-megacook/">What is megacook?</a><p>Several versions at once, keep the best. Where the word came from and how to do it.</p></li>
+        <li><a class="big" href="/guides/what-is-rage-prompting/">What is rage prompting?</a><p>Short, angry, all-caps orders. Whether they work and how to write one.</p></li>
+        <li><a class="big" href="/guides/what-is-vibeslop/">What is vibeslop?</a><p>Vibe-coded software nobody ran or checked, and how not to ship it.</p></li>
+        <li><a class="big" href="/guides/">All guides</a><p>Fixes, prompts, tools and what it all costs.</p></li>
+      </ul>
+    </section>
+
+    <!-- Email capture. Switched off until a provider is chosen: remove "hidden" and set the form action. -->
+    <section class="band email" id="email" hidden>
+      <header><h2>New spells</h2><span class="small">Optional</span></header>
+      <form action="" method="post">
+        <label class="vh" for="em">Email</label>
+        <input id="em" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <button class="btn inv" type="submit">Tell me</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="small">
+    <div class="links">
+      <a href="/">Megacook</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/rage/">Rage button</a>
+      <a href="/guides/">Guides</a>
+      <a href="/chat/">Chat apps</a>
+      <a href="/fine-print/">Fine print</a>
+      <a href="https://github.com/megacook/megacook">GitHub</a>
+    </div>
+    <div>Free. MIT licence. No accounts, no tracking, no cookies.</div>
+    <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
+  </footer>
+</div>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

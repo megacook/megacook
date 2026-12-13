@@ -1,0 +1,34 @@
+{
+ "slug": "youre-fired-ai-prompt",
+ "title": "\"You're fired\" AI prompt: what firing your AI does",
+ "desc": "Telling an AI \"you're fired\" or \"bench it\" is a meme about swapping to a rival AI. What the megacook fired command actually does to your project.",
+ "summary": "\"You're fired\" is a prompt meme: threatening to swap to a rival AI when yours does badly. In megacook, the <code>fired</code> command throws away the attempt and tries a different approach.",
+ "category": "Slang",
+ "related": [
+  "what-is-megacook",
+  "what-does-overcooked-mean",
+  "what-is-rage-prompting"
+ ],
+ "qa": [
+  [
+   "What does \"you're fired\" mean as an AI prompt?",
+   "<p>It is a joke order, as if the AI were a worker who can be sacked. People type it when the AI keeps failing. The meme is that you will move to a rival AI.</p>"
+  ],
+  [
+   "What does the megacook fired command do?",
+   "<p>It says what is being thrown away, restores the last save point and tries a different approach. The thrown-away work stays in git history. Megacook also accepts \"you're fired\", \"bench it\" and \"scrap it\".</p>"
+  ],
+  [
+   "Does it really switch to another AI?",
+   "<p>No. It does not change AI tools. It restarts the work with a different method inside the same tool.</p>"
+  ],
+  [
+   "Does threatening the AI help?",
+   "<p>No. Being rude does not make it smarter. What helps is going back to a clean state and trying a different way.</p>"
+  ],
+  [
+   "Has it been tested?",
+   "<p>Yes, once, on 13 Dec 2026 in Claude Code on macOS: it restored a deliberately broken project identically. See <a href=\"/#get\">install</a>.</p>"
+  ]
+ ]
+}

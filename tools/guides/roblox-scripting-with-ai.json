@@ -1,0 +1,39 @@
+{
+ "slug": "roblox-scripting-with-ai",
+ "title": "Roblox scripting with AI: how to get Luau scripts that work",
+ "desc": "How to use AI to write Roblox Luau scripts: exact prompts, where to put the script, Script vs LocalScript vs ModuleScript, and how to test it. Beginner friendly.",
+ "summary": "To get a Roblox script from AI that works, tell it what you want, which kind of script it is and where it goes, then test with Play and paste any Output error back.",
+ "related": [
+  "roblox-ai-script-not-working",
+  "how-to-make-a-roblox-game-with-ai",
+  "claude-code-roblox",
+  "how-to-check-ai-code-works"
+ ],
+ "qa": [
+  [
+   "How do I get an AI to write a Roblox script?",
+   "<p>Give it the full picture. A good prompt names the thing, the behaviour, and where it lives:</p><p><code>Write a Luau Script for Roblox Studio. It goes in ServerScriptService. When a player joins, give them a leaderstat called Coins that starts at 0. Add comments explaining each line, and tell me how to test it.</code></p><p>Copy the result into a new Script in the container you named. Then press Play.</p>"
+  ],
+  [
+   "What is Luau and do I need to learn it?",
+   "<p>Luau is the scripting language of Roblox Studio. The docs call it \"a fast, small, safe, gradually typed embeddable scripting language derived from Lua 5.1\" (<a href=\"https://create.roblox.com/docs/luau\">Luau page</a>). You can start without knowing it. Ask the AI to explain each line so you learn as you go: <code>Explain this script line by line like I am 12.</code></p>"
+  ],
+  [
+   "Which kind of script do I ask for?",
+   "<p>Roblox has Scripts, LocalScripts and ModuleScripts. Where a script sits decides how it behaves. Per the docs, server scripts go in <b>ServerScriptService</b>, general client scripts go in <b>StarterPlayerScripts</b>, and shared ModuleScripts go in <b>ReplicatedStorage</b>. Rather than guess, ask: <code>For this feature, should I use a Script, LocalScript or ModuleScript, and which container does each go in? Give me a list.</code></p>"
+  ],
+  [
+   "Can I use Roblox's own AI instead?",
+   "<p>Yes. Studio has <b>Assistant</b>. Open it with the Assistant button on the right of the mezzanine bar. Its docs say it can explain selected code, and create and modify objects and scripts. They also warn that generated scripts \"may not work perfectly\" and may need manual edits or follow-up prompts (<a href=\"https://create.roblox.com/docs/assistant/guide\">Assistant for Studio page</a>). Treat any AI script, from any tool, as a first draft.</p>"
+  ],
+  [
+   "How do I check the script actually works?",
+   "<ol><li>Click <b>Play</b> in Studio.</li><li>Do the thing the script is meant to do.</li><li>Open the Output window (Window menu, per the docs) and look for errors.</li><li>If something breaks, copy the error and send it back. See <a href=\"/guides/roblox-ai-script-not-working/\">Roblox AI script not working</a>.</li></ol><p>You can also ask the AI to add <code>print()</code> lines so you can see what runs. The docs say <code>print()</code> output appears in Output.</p>"
+  ],
+  [
+   "Is a \"Roblox script generator\" safe to use?",
+   "<p>Be careful with websites that promise free scripts. Never paste a script you do not understand into your game, and never type your Roblox password or security cookie anywhere. Ask an AI chat or Studio's Assistant to write code, then ask it to explain it. If it uses things you did not ask for, remove them.</p>"
+  ]
+ ],
+ "category": "Build"
+}

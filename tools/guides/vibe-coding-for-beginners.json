@@ -1,0 +1,39 @@
+{
+ "slug": "vibe-coding-for-beginners",
+ "title": "Vibe coding for beginners: how to start (no experience)",
+ "desc": "Vibe coding for beginners: how to start building with an AI coding tool when you have never coded. Pick a tool, write a first prompt, save, run and repeat.",
+ "summary": "To start vibe coding, install an AI coding tool, describe one small thing you want in plain words, let the AI build and run it, then ask for one change at a time. Save before each change.",
+ "category": "How to",
+ "related": [
+  "what-is-vibe-coding",
+  "how-to-vibe-code-a-game",
+  "how-to-vibe-code-a-website",
+  "what-is-a-save-point"
+ ],
+ "qa": [
+  [
+   "How do I start vibe coding as a beginner?",
+   "<ol><li>Pick an AI coding tool, such as Claude Code, Codex, Grok Build, Antigravity or GitHub Copilot. Follow that tool's own documentation to install it.</li><li>Make an empty folder for your project and open the tool in it.</li><li>Type your first prompt: <code>Make a simple [thing]. Keep it very small. Run it and tell me how to open it.</code></li><li>Look at it. Ask for one change at a time.</li></ol>"
+  ],
+  [
+   "What should my first project be?",
+   "<p>Something tiny with a clear result: a one-page site, a clicker game, a to-do list. Small things finish. Big ideas usually end in a mess. See <a href=\"/guides/how-to-vibe-code-a-game/\">game</a> or <a href=\"/guides/how-to-vibe-code-a-website/\">website</a>.</p>"
+  ],
+  [
+   "What are the good habits?",
+   "<ul><li>Save before each change: <code>Save the current state so I can go back.</code></li><li>One change per prompt.</li><li>Make it run the thing: <code>Run it and show me.</code></li><li>Ask what it did not check.</li></ul>"
+  ],
+  [
+   "What is vibe coding?",
+   "<p>Building software by describing it to an AI instead of writing the code yourself. The term spread in early 2025. Full explainer: <a href=\"/guides/what-is-vibe-coding/\">What is vibe coding</a>.</p>"
+  ],
+  [
+   "Do I need to pay?",
+   "<p>Some tools have free or entry plans. Prices change, so check the <a href=\"/calculator/\">calculator</a> for what we found at the time of writing. Heavy use needs a bigger plan.</p>"
+  ],
+  [
+   "What is the next step after the basics?",
+   "<p>Ask for several versions and keep the best, which is <a href=\"/guides/how-to-megacook/\">megacook</a>. The free <a href=\"/#get\">skill</a> makes it one word.</p>"
+  ]
+ ]
+}

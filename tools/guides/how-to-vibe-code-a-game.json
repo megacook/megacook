@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-vibe-code-a-game",
+ "title": "How to vibe code a game: make a game with AI, no coding",
+ "desc": "How to vibe code a game with an AI coding tool and no coding skill: start tiny, ask for several versions, test it by playing, then add one feature at a time.",
+ "summary": "To vibe code a game, describe one very simple game to your AI coding tool, ask it to run it, play it, then add one feature at a time. Save before each change and ask for several versions of the first one.",
+ "category": "How to",
+ "related": [
+  "vibe-coding-for-beginners",
+  "how-to-get-ai-to-build-multiple-versions",
+  "how-to-megacook",
+  "what-is-a-save-point"
+ ],
+ "qa": [
+  [
+   "How do I make a game with AI with no coding?",
+   "<ol><li>Open your AI coding tool in an empty folder.</li><li>Type: <code>Make a very simple game that runs in my web browser: [describe it, e.g. click the falling stars to score points]. Keep it small. Run it and tell me how to open it.</code></li><li>Play it for two minutes.</li><li>Tell it what felt wrong, one thing at a time.</li></ol>"
+  ],
+  [
+   "What game should I start with?",
+   "<p>One mechanic only: a clicker, a dodge game, a memory match. A plain browser game is a good start. We tested megacook on small browser games.</p>"
+  ],
+  [
+   "How do I make the game better?",
+   "<p>Ask for one change at a time: <code>Add a score counter.</code> then <code>Make it get faster over time.</code> Save before each: <code>Save the current state so I can go back.</code></p>"
+  ],
+  [
+   "Can AI make several games or versions to choose from?",
+   "<p>Yes. Type: <code>Build 3 genuinely different versions of this game, run each, and tell me which is most fun and why.</code> That is a <a href=\"/guides/how-to-megacook/\">megacook</a>. In our testing, 2-, 3- and 5-version megacooks of small browser games worked in Claude Code on a Mac. One 3-version megacook cost about $7 at API list prices.</p>"
+  ],
+  [
+   "How do I know the game works?",
+   "<p>Play it. Click everything, lose on purpose, reload. Then ask: <code>What did you not test?</code> More in <a href=\"/guides/how-to-check-ai-code-works/\">How to check AI code works without knowing how to code</a>.</p>"
+  ]
+ ]
+}

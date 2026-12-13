@@ -1,0 +1,38 @@
+{
+ "slug": "what-is-ai-slop",
+ "title": "What is AI slop? Meaning of slop in AI",
+ "desc": "AI slop is low-quality text, images or code made by AI in bulk with little care or checking. What slop means, why it happens and how to avoid making it.",
+ "summary": "AI slop is low-quality text, images, video or code that an AI made quickly and in bulk, with nobody checking it. In coding, slop is software that looks finished but does not really work.",
+ "category": "Slang",
+ "related": [
+  "what-is-vibeslop",
+  "what-is-a-slop-prompt",
+  "what-is-vibe-coding"
+ ],
+ "qa": [
+  [
+   "What is AI slop?",
+   "<p>AI slop is low-quality content made by an AI with little effort or checking. It is the pile of generic, samey, sometimes wrong stuff that fills feeds and websites. The word also covers code: an app that looks done but breaks when you use it.</p>"
+  ],
+  [
+   "What does slop mean in general?",
+   "<p>\"Slop\" is an old word for sloppy, messy or low-value stuff. People now use it for anything mass-produced and careless. \"AI\" in front says where it came from.</p>"
+  ],
+  [
+   "What does slop mean in AI coding?",
+   "<p>It means code or an app an AI wrote that nobody ran, tested or read. The usual signs are buttons that do nothing, features that break on the second click, and a generic look. When it comes from <a href=\"/guides/what-is-vibe-coding/\">vibe coding</a> it is called <a href=\"/guides/what-is-vibeslop/\">vibeslop</a>.</p>"
+  ],
+  [
+   "Is all AI-made work slop?",
+   "<p>No. AI output is slop when it is shipped without being checked. The same AI can make good work if it runs the thing, tries several versions and shows proof.</p>"
+  ],
+  [
+   "How do I stop my AI making slop?",
+   "<ol><li>Ask it to run the thing and say what it checked.</li><li>Ask for several different versions and keep the best.</li><li>Ask what was not checked.</li></ol><p>The free <a href=\"/#get\">megacook skill</a> turns those into short commands. Being rude to the AI does not make it smarter. Asking for checks does.</p>"
+  ],
+  [
+   "Can I ask for slop on purpose?",
+   "<p>Yes. Sometimes you only want a rough first draft fast. Megacook has a command called slop mode for that. It builds the quickest version, runs no tests, and says at the end that nothing was checked.</p>"
+  ]
+ ]
+}

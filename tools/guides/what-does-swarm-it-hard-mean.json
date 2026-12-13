@@ -1,0 +1,34 @@
+{
+ "slug": "what-does-swarm-it-hard-mean",
+ "title": "What does \"swarm it hard\" mean? Spawn a ton of agents",
+ "desc": "\"Swarm it hard\" and \"swarm the fuck out of it\" mean use as many AI agents as possible at once. What the prompt does, its limits and when it is a bad idea.",
+ "summary": "\"Swarm it hard\" means split the job up and run as many AI agents at once as you can. \"Swarm the fuck out of it\" and \"spawn a ton of agents\" mean the same.",
+ "category": "Slang",
+ "related": [
+  "what-is-an-agent-swarm",
+  "what-does-back-to-work-mean",
+  "what-is-megacook"
+ ],
+ "qa": [
+  [
+   "What does \"swarm it hard\" mean?",
+   "<p>It is an order to split a job into pieces and put one sub-agent on each, all running at once. \"Hard\" means use lots. In megacook it matches the same command as \"swarm it\", \"bang\" and \"spawn a ton of agents\". The strong wording is a quote, not a requirement.</p>"
+  ],
+  [
+   "Does \"swarm the fuck out of it\" do more?",
+   "<p>It does not add power. Swearing still matches the command, that is all. Size is set separately, with Broke, Mid or Loaded.</p>"
+  ],
+  [
+   "Is more agents always better?",
+   "<p>No. More agents use your plan faster. Sub-agent requests in Claude Code count toward the same usage limits as the main chat. Pieces that need the same files also clash. See <a href=\"/guides/what-is-an-agent-swarm/\">agent swarm</a>.</p>"
+  ],
+  [
+   "How does megacook keep a swarm safe?",
+   "<p>It makes a save point first, gives each agent its own copy of the project, and merges only pieces that ran.</p>"
+  ],
+  [
+   "How many agents can I use?",
+   "<p>Megacook suggests up to 2 on Broke, 4 on Mid and 8 on Loaded. Those are its own suggestions. Check your plan with the <a href=\"/calculator/\">calculator</a>.</p>"
+  ]
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-make-a-roblox-obby-with-ai",
+ "title": "How to make a Roblox obby with AI (beginner steps)",
+ "desc": "How to make an obby on Roblox with AI: build stages with parts, add kill bricks and checkpoints with AI-written Luau scripts, test with Play and publish.",
+ "summary": "An obby is an obstacle course. To make one with AI, build the stages from parts in Roblox Studio, ask an AI for small scripts like kill bricks and checkpoints, and playtest every stage.",
+ "related": [
+  "how-to-make-a-roblox-game-with-ai",
+  "roblox-scripting-with-ai",
+  "roblox-ai-script-not-working",
+  "how-to-make-a-roblox-tycoon-with-ai"
+ ],
+ "qa": [
+  [
+   "How do I make an obby on Roblox?",
+   "<ol><li>Open Roblox Studio (<a href=\"https://create.roblox.com/docs/studio/setup\">Roblox Studio setup page</a>).</li><li>Build the first stage out of Parts. Keep it short and easy.</li><li>Add one scripted obstacle, like a brick that resets the player.</li><li>Add a checkpoint so players do not start over.</li><li>Press Play and try to finish the stage yourself.</li><li>Copy the stage, make the next one a bit harder.</li></ol><p>Ten short stages you tested beat fifty you never ran.</p>"
+  ],
+  [
+   "What should I ask the AI for in an obby?",
+   "<p>Ask for one mechanic per prompt. Examples:</p><ul><li><code>Write a Luau Script for Roblox Studio that makes a Part named KillBrick reset any player who touches it. Say exactly where it goes.</code></li><li><code>Write a script that makes a Part named MovingPlatform slide back and forth between two points. Explain how to set the two points.</code></li><li><code>Write a script for checkpoints: when a player touches a Part in a folder named Checkpoints, their respawn moves there.</code></li></ul><p>Roblox's docs mention SpawnLocation as where the Test mode puts your avatar, so ask the AI how checkpoints should work with it rather than assuming.</p>"
+  ],
+  [
+   "How do I test an obby properly?",
+   "<p>Click <b>Play</b> (Test mode, F5) and run the whole course. Per the docs, Test puts your avatar at a SpawnLocation. Check: can you reach every stage, does each hazard work, can you fall into a spot you cannot leave, does a checkpoint remember you. Fix one thing at a time. If a script errors, see <a href=\"/guides/roblox-ai-script-not-working/\">Roblox AI script not working</a>.</p>"
+  ],
+  [
+   "What are good obby ideas for a first game?",
+   "<p>Keep it small: a lava stage, a jumping-platform stage, a moving-platform stage, a narrow-bridge stage and a finish line. Ask the AI: <code>Suggest 5 simple obby stage ideas I can build with basic Parts, with no custom art.</code></p>"
+  ],
+  [
+   "How do I publish my obby?",
+   "<p>Use <b>File &gt; Publish</b> in Studio, add a name, icon and thumbnail, pick a genre, add a description and click <b>Save</b> (<a href=\"https://create.roblox.com/docs/production/publishing/publish-experiences-and-places\">publishing page</a>). Who can play it depends on your account and age checks. Read <a href=\"/guides/is-vibe-coding-a-roblox-game-allowed/\">Is using AI allowed on Roblox</a> and the page above first.</p>"
+  ],
+  [
+   "Can megacook build an obby?",
+   "<p>megacook has not been tested on Roblox projects. Megacook works on files in a project folder, so you would need a file-based setup such as Rojo. It cannot click in Studio or playtest inside Studio, so you would still press Play yourself. Idea: ask for several versions of one script, like three checkpoint systems. See <a href=\"/guides/megacook-a-roblox-game/\">Megacook Roblox</a>.</p>"
+  ]
+ ],
+ "category": "Build"
+}

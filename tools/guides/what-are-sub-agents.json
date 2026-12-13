@@ -1,0 +1,35 @@
+{
+ "slug": "what-are-sub-agents",
+ "title": "What are sub-agents in AI? Subagents explained simply",
+ "desc": "Sub-agents are helper AI sessions started by the main AI to do part of a job. What they are, why they exist, and why they use your plan faster.",
+ "summary": "Sub-agents are helper AI sessions started by the main AI to do one part of a job. The main AI acts as manager and the sub-agents do the work, often at the same time.",
+ "category": "How to",
+ "related": [
+  "what-is-an-agent-swarm",
+  "how-to-run-multiple-ai-agents-at-once",
+  "what-is-a-git-worktree",
+  "what-is-an-agent-skill"
+ ],
+ "qa": [
+  [
+   "What are sub-agents in AI?",
+   "<p>Helper AI sessions that the main one starts. The joke version: you are the overlord, the main AI is the manager, the sub-agents are the staff. Each takes one piece of the job and reports back.</p>"
+  ],
+  [
+   "How do I use sub-agents without coding?",
+   "<p>Just ask. Type: <code>Use a separate sub-agent for each of these tasks: [task 1], [task 2], [task 3]. Run them at the same time and report what each one did.</code></p>"
+  ],
+  [
+   "Do sub-agents cost more?",
+   "<p>They use your plan faster. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation (Anthropic docs). More agents means the plan is used up faster. See the <a href=\"/calculator/\">calculator</a>.</p>"
+  ],
+  [
+   "What goes wrong with sub-agents?",
+   "<p>Two agents changing the same file overwrite each other. Fix it by splitting work so no files are shared, and by giving each its own copy, a <a href=\"/guides/what-is-a-git-worktree/\">git worktree</a>.</p>"
+  ],
+  [
+   "How does megacook use sub-agents?",
+   "<p>Type <code>swarm it</code>: it splits the job into pieces that share no files, starts one sub-agent per piece and merges only pieces that ran. See <a href=\"/guides/what-is-an-agent-swarm/\">agent swarm</a> and <a href=\"/#get\">get the skill</a>.</p>"
+  ]
+ ]
+}

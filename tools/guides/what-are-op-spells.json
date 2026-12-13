@@ -1,0 +1,30 @@
+{
+ "slug": "what-are-op-spells",
+ "title": "What are OP spells? Overpowered AI prompt commands",
+ "desc": "OP spells are short command words like \"swarm it\" or \"lock in\" that tell an AI coding tool to do a big job in a set way. The full megacook list.",
+ "summary": "OP spells are short, overpowered command words you type to an AI coding tool, like \"swarm it\" or \"lock in\", that trigger a whole routine instead of one small action.",
+ "category": "Slang",
+ "related": [
+  "what-is-megacook",
+  "what-is-an-agent-swarm",
+  "what-does-lock-in-mean"
+ ],
+ "qa": [
+  [
+   "What are OP spells?",
+   "<p>OP means overpowered. An OP spell is a short phrase that sets off a big routine. In megacook the spells are command words typed into your AI coding tool.</p>"
+  ],
+  [
+   "What are the megacook spells?",
+   "<table class=\"plans\"><tr><th>Spell</th><th>What it does</th></tr><tr><td>megacook [N]</td><td>Builds several different versions, keeps the best</td></tr><tr><td>swarm it</td><td>Splits the job across sub-agents at once</td></tr><tr><td>lock in</td><td>Runs and tests, reports what was checked</td></tr><tr><td>back to work</td><td>Lists tasks, restarts stalled ones</td></tr><tr><td>faster</td><td>Cuts scope, not checks</td></tr><tr><td>slop mode</td><td>Fastest rough version, no tests</td></tr><tr><td>fired</td><td>Throws away the attempt and tries a new approach</td></tr><tr><td>report</td><td>Prints a receipt of what was built and checked</td></tr></table>"
+  ],
+  [
+   "Do I have to type them exactly?",
+   "<p>No. Typos, capital letters and swearing still match. Type <code>spells</code> to see the list.</p>"
+  ],
+  [
+   "Are they real magic?",
+   "<p>No. They are trigger words for an Agent Skill, a small folder of instructions the tool loads. The skill is free and MIT-licensed. Install it from <a href=\"/#get\">the install box</a>.</p>"
+  ]
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "how-much-does-megacook-cost",
+ "title": "Is megacook free? What does megacook cost?",
+ "desc": "Megacook is free: an MIT-licensed skill with no paid version, no account and no tracking. You pay only for your AI tool's usage. One 3-version test cost about $7.",
+ "summary": "Megacook is free. It is an MIT-licensed skill with no paid version, no account and no tracking. What costs money is the AI usage it triggers in your own plan or API.",
+ "category": "Money",
+ "related": [
+  "best-ai-plan-for-vibe-coding",
+  "why-do-i-hit-ai-usage-limits",
+  "do-more-agents-cost-more",
+  "what-is-megacook"
+ ],
+ "qa": [
+  [
+   "Is megacook free?",
+   "<p>Yes. It is free and MIT-licensed. There is no paid version, no account and no tracking. The code is at github.com/megacook/megacook. Install it from the <a href=\"/#get\">install box</a>.</p>"
+  ],
+  [
+   "Then what does megacook cost?",
+   "<p>The skill costs nothing. The AI work it asks for uses your plan or API credit. Several versions and several agents use more than one request would.</p>"
+  ],
+  [
+   "How much did a megacook cost in your test?",
+   "<p>One 3-version megacook of a small browser game cost about $7 at API list prices. That is one measured example, in Claude Code on a Mac on 13 Dec 2026. It is not an average. Your cost will differ.</p>"
+  ],
+  [
+   "Does megacook save money or cap my spend?",
+   "<p>No. It cannot see your usage or your bills and cannot cap them. Pick a smaller size if you want to run less. See <a href=\"/guides/best-ai-plan-for-vibe-coding/\">plan tiers</a>.</p>"
+  ],
+  [
+   "How do I estimate my own cost?",
+   "<p>Use the <a href=\"/calculator/\">calculator</a> to match your plan to a size, and check your provider's own usage page.</p>"
+  ]
+ ]
+}

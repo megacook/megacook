@@ -1,0 +1,40 @@
+{
+  "tools": [
+    {
+      "id": "claude",
+      "name": "Claude Code",
+      "cmd": "/plugin install megacook --marketplace megacook/megacook",
+      "where": "Paste it into Claude Code."
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "cmd": "npx skills add megacook/megacook -g -a codex",
+      "where": "Run it in your terminal."
+    },
+    {
+      "id": "grok",
+      "name": "Grok Build (was Cursor)",
+      "cmd": "npx skills add megacook/megacook -g -a grok -a cursor",
+      "where": "Run it in your terminal."
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity (replaced Gemini CLI)",
+      "cmd": "npx skills add megacook/megacook -g -a antigravity",
+      "where": "Run it in your terminal."
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "cmd": "gh skill install megacook/megacook megacook --scope user",
+      "where": "Run it in your terminal."
+    },
+    {
+      "id": "more",
+      "name": "Anything else",
+      "cmd": "npx skills add megacook/megacook -g",
+      "where": "Run it in your terminal. It asks which tools to install for."
+    }
+  ]
+}

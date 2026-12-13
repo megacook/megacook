@@ -1,0 +1,39 @@
+{
+ "slug": "is-vibe-coding-a-roblox-game-allowed",
+ "title": "Is using AI allowed on Roblox? Can you make Roblox games with AI?",
+ "desc": "Is using AI allowed on Roblox? What Roblox's official pages say about AI-made games, AI inside games, and publishing rules. Links to the official pages.",
+ "summary": "Roblox's official docs describe its own AI tools for creators and set rules for games that use generative AI inside the game. They do not say AI-written scripts are banned, but check the official pages before you publish.",
+ "related": [
+  "how-to-make-a-roblox-game-with-ai",
+  "claude-code-roblox",
+  "roblox-scripting-with-ai",
+  "how-to-make-a-roblox-game"
+ ],
+ "qa": [
+  [
+   "Can you use AI to make Roblox games?",
+   "<p>Roblox itself offers AI tools for creators. Its docs describe <b>Assistant for Studio</b> as \"an AI helper that helps you build games faster\" (<a href=\"https://create.roblox.com/docs/assistant/guide\">Assistant for Studio page</a>), and a built-in <b>Roblox Studio MCP server</b> for connecting AI clients (<a href=\"https://create.roblox.com/docs/studio/mcp\">Studio MCP server page</a>). The generative AI page covers rules for games that use AI inside the game, and does not mention creators using AI tools to write scripts (<a href=\"https://create.roblox.com/docs/generative-AI\">Games with Generative AI page</a>). We did not find an official page that bans AI-written scripts. This is not legal advice. Read the pages and the Community Standards yourself.</p>"
+  ],
+  [
+   "What rules apply if my game uses AI inside it?",
+   "<p>Per the <a href=\"https://create.roblox.com/docs/generative-AI\">Games with Generative AI page</a>: all content, including AI-created content, must follow Roblox's Community Standards. For third-party tools, the docs say you are responsible for content delivered to users, even if it is AI-generated. Games where player actions trigger a model response must say so in the Content Ratings Questionnaire. Users must see a notice that they are talking to AI. Games built around continuous chatbot-style conversation, or that use cross-session memory, are \"Extended\" interactions and must carry a Restricted rating.</p>"
+  ],
+  [
+   "What are the rules for publishing a Roblox game?",
+   "<p>The <a href=\"https://create.roblox.com/docs/production/publishing/publish-experiences-and-places\">publishing page</a> says: releasing to ages 16+ and Trusted Friends needs an account in good standing that is at least 2 days old and an age check. Releasing to all ages needs more: age verification, two-step verification, a Plus or Premium subscription for 2 months or a one-time refundable 1,000 Robux fee per game, and passing the Kids and Select evaluation. Rules change, so read the live page.</p>"
+  ],
+  [
+   "Are there rules for earning Robux?",
+   "<p>Yes. Roblox has rules for monetisation and the Developer Exchange. They are on the official <a href=\"https://create.roblox.com/docs/monetize\">Monetize on Roblox page</a> and linked pages. Read them before you add anything that charges Robux. We are not summarising them here because they have details and change.</p>"
+  ],
+  [
+   "Does Roblox have rules about copying code or assets?",
+   "<p>We did not confirm this from an official page for this guide, so we are not stating rules. Read Roblox's Terms of Use and Community Standards. Do not publish AI-made scripts or assets you cannot explain or that you think came from someone else's work.</p>"
+  ],
+  [
+   "What if the rules are unclear?",
+   "<p>Use the official pages above and Roblox's Terms of Use. If you are under 18, ask a parent or guardian before you publish or try to earn money. Do not rely on a video, a forum post or an AI chat for rules. Official pages only.</p>"
+  ]
+ ],
+ "category": "Build"
+}

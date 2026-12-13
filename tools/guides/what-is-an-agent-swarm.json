@@ -1,0 +1,29 @@
+{
+ "slug": "what-is-an-agent-swarm",
+ "title": "What does \"swarm it\" mean? AI agent swarms explained",
+ "desc": "To swarm a job is to split it into pieces and put a separate AI agent on each piece at the same time. What an agent swarm is, when it helps and what it costs.",
+ "summary": "To swarm a job is to split it into pieces and put a separate AI agent on each piece at the same time. \"Swarm it hard\" means use as many agents as you can.",
+ "qa": [
+  [
+   "What does swarm it mean?",
+   "<p>\"Swarm it\" is an order to an AI coding tool: split this job into separate pieces, start one AI agent per piece, run them all at once, and join the results. The helpers are called sub-agents; the group is the swarm.</p>"
+  ],
+  [
+   "What is the difference between swarm and megacook?",
+   "<table class=\"plans\"><tr><th></th><th>megacook</th><th>swarm it</th></tr><tr><td>You get</td><td>One winner out of several tries</td><td>One thing, built in pieces</td></tr><tr><td>Use it when</td><td>You are not sure what good looks like</td><td>The job is big and splits cleanly</td></tr><tr><td>Example</td><td>\"megacook 3 versions of the main menu\"</td><td>\"swarm it: about page, shop page, contact page\"</td></tr></table>"
+  ],
+  [
+   "How many agents should be in a swarm?",
+   "<p>Every agent uses your AI plan about as fast as a separate session. Megacook's suggested sizes:</p><table class=\"plans\"><tr><th>Size</th><th>Agents at once</th><th>Roughly</th></tr><tr><td>Broke</td><td>1 to 2</td><td>Free and entry plans</td></tr><tr><td>Mid</td><td>up to 4</td><td>Plans around $100 a month</td></tr><tr><td>Loaded</td><td>up to 8</td><td>Top plans, around $200 a month</td></tr></table><p>These are megacook's suggestions, not provider numbers. The <a href=\"/calculator/\">calculator</a> matches your plan to a size.</p>"
+  ],
+  [
+   "When does swarming not help?",
+   "<p>When the job is one small file, or when every piece needs to change the same files. Agents editing the same file at once overwrite each other.</p>"
+  ],
+  [
+   "How do I swarm safely?",
+   "<p>Give each agent its own copy of the project, only merge pieces that actually ran, and make a save point first. The <a href=\"/#get\">megacook skill</a> does all three when you type \"swarm it\".</p>"
+  ]
+ ],
+ "category": "Slang"
+}

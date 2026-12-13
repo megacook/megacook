@@ -1,0 +1,39 @@
+{
+ "slug": "roblox-ai-script-not-working",
+ "title": "Roblox AI script not working? How to fix it step by step",
+ "desc": "AI Roblox script not working? Read the Output window error, paste it back to the AI, check the script is in the right place, and test one thing at a time.",
+ "summary": "When an AI-written Roblox script does not work, press Play, open the Output window, copy the error, and paste it to the AI together with the script and where you put it.",
+ "related": [
+  "roblox-scripting-with-ai",
+  "how-to-make-a-roblox-game-with-ai",
+  "how-to-check-ai-code-works",
+  "how-to-undo-ai-code-changes"
+ ],
+ "qa": [
+  [
+   "Why is my AI Roblox script not working?",
+   "<p>The common reasons for beginners:</p><ul><li>The script is in the wrong container, or is the wrong kind of script.</li><li>A part, folder or name in the script does not match what is in your Explorer.</li><li>The AI wrote code that has an error.</li><li>You did not press Play and read the Output window.</li></ul><p>Roblox's own docs say Assistant-generated scripts \"may not work perfectly\" and may need follow-up prompts, so this is normal (<a href=\"https://create.roblox.com/docs/assistant/guide\">Assistant for Studio page</a>).</p>"
+  ],
+  [
+   "How do I see the error?",
+   "<ol><li>Open the Output window. The docs say to use Studio's <b>Window</b> menu or the toolbar on the <b>Script</b> tab.</li><li>Press <b>Play</b> and do the thing that fails.</li><li>Look for error messages. The docs say Output shows \"errors captured from running scripts\", plus <code>print()</code> and <code>warn()</code> messages.</li><li>Copy the full message text.</li></ol><p>Docs: <a href=\"https://create.roblox.com/docs/studio/output\">Output window page</a>.</p>"
+  ],
+  [
+   "What do I paste back to the AI?",
+   "<p>Paste three things: the error text, the whole script, and where the script is.</p><p><code>My Roblox script gives this error in the Output window: [paste error]. Here is the script: [paste script]. It is a [Script/LocalScript/ModuleScript] in [container]. My Explorer has these names: [list the parts]. Explain what is wrong in simple words, then give me the fixed script.</code></p>"
+  ],
+  [
+   "How do I check the script is in the right place?",
+   "<p>Ask the AI directly:</p><p><code>Where must this script go in Roblox Studio, and what kind of script must it be? Which objects does it expect to find, and what must they be named?</code></p><p>Then compare to your Explorer. The docs say server scripts go in ServerScriptService, client scripts in StarterPlayerScripts, and shared ModuleScripts in ReplicatedStorage.</p>"
+  ],
+  [
+   "There is no error but nothing happens. What now?",
+   "<p>Ask the AI to add <code>print()</code> lines at each step: <code>Add print statements so I can see in the Output window which parts of this script run.</code> The docs say <code>print()</code> output appears in Output. If a line never prints, the script never got that far or never ran at all.</p>"
+  ],
+  [
+   "How do I stop the AI from making it worse?",
+   "<p>Fix one error at a time. If it fails the same way three times, stop and start the feature again from scratch with a smaller prompt. Keep a copy of the last version that worked. See <a href=\"/guides/how-to-undo-ai-code-changes/\">How to undo AI code changes and restore your project</a> if you use files, and <a href=\"/guides/how-to-check-ai-code-works/\">How to check AI code works without knowing how to code</a>.</p>"
+  ]
+ ],
+ "category": "Build"
+}

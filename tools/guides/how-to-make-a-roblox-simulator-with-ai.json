@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-make-a-roblox-simulator-with-ai",
+ "title": "How to make a Roblox simulator game with AI (beginner steps)",
+ "desc": "How to make a simulator game on Roblox with AI: plan the click-collect-upgrade loop, get Luau scripts from AI, add pets or zones later, and test with Play.",
+ "summary": "A simulator game has a simple loop: do an action, collect a number, spend it to get stronger. To make one with AI, build that loop first in Roblox Studio and test it before adding pets or zones.",
+ "related": [
+  "how-to-make-a-roblox-tycoon-with-ai",
+  "roblox-scripting-with-ai",
+  "how-to-make-a-clicker-game-with-ai",
+  "how-to-make-a-roblox-game-with-ai"
+ ],
+ "qa": [
+  [
+   "How do I make a simulator game on Roblox?",
+   "<ol><li>Write the loop in one line: <i>click a thing, get coins, buy a bigger tool.</i></li><li>In Roblox Studio (<a href=\"https://create.roblox.com/docs/studio/setup\">Roblox Studio setup page</a>) make one object players can interact with.</li><li>Ask an AI for a script that adds coins when it is used.</li><li>Show coins on screen.</li><li>Add one upgrade that makes each action give more.</li><li>Test with Play. Then add zones, pets or ranks, one at a time.</li></ol>"
+  ],
+  [
+   "What should I ask the AI for?",
+   "<ul><li><code>Write a Luau Script for Roblox Studio. When a player clicks a Part named Rock with a ClickDetector, add 1 to a Coins leaderstat. Say where the script goes and what to name things.</code></li><li><code>Add an upgrade: if the player has 50 Coins, let them spend 50 to make each click give 2.</code></li><li><code>Explain every line like I am 12.</code></li></ul><p>Ask for one change at a time.</p>"
+  ],
+  [
+   "Where do the scripts go and what runs where?",
+   "<p>The docs say server scripts go in <b>ServerScriptService</b> and client scripts in <b>StarterPlayerScripts</b>. Keep the coin counting on the server. Ask: <code>Which parts of this should be server-side so players cannot cheat? Tell me which container each file goes in.</code></p>"
+  ],
+  [
+   "How do I add pets, zones or ranks?",
+   "<p>After the first loop works. Ask for one at a time: <code>Add a second zone that unlocks when the player reaches 500 Coins.</code> Test, then move on. Every new system is a new place for bugs, so do not stack five at once.</p>"
+  ],
+  [
+   "Can I earn Robux from a simulator?",
+   "<p>Roblox has rules for monetising. Read the official <a href=\"https://create.roblox.com/docs/monetize\">Monetize on Roblox page</a> before adding anything that costs Robux. Also read the publishing rules on the <a href=\"https://create.roblox.com/docs/production/publishing/publish-experiences-and-places\">publishing page</a>.</p>"
+  ],
+  [
+   "Something broke. What do I do?",
+   "<p>Open the Output window while testing, copy the error and send it to the AI. See <a href=\"/guides/roblox-ai-script-not-working/\">Roblox AI script not working</a>.</p>"
+  ]
+ ],
+ "category": "Build"
+}

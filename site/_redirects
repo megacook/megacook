@@ -1,0 +1,4 @@
+# Cloudflare Pages / Netlify format. Old or mistyped paths.
+/rage.html  /rage/  301
+/guide      /guides/  301
+/install    /guides/install/  301

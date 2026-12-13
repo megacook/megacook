@@ -1,0 +1,29 @@
+{
+ "slug": "what-is-vibe-coding",
+ "title": "What is vibe coding? Vibecode explained",
+ "desc": "Vibe coding means building software by telling an AI what you want in plain words instead of writing the code yourself. What it is and where it goes wrong.",
+ "summary": "Vibe coding is building software by describing what you want to an AI in plain words and letting it write the code. To vibecode something is to make it that way.",
+ "qa": [
+  [
+   "What is vibe coding?",
+   "<p>Vibe coding is making software by talking to an AI rather than writing code. You say what you want, the AI writes it, you look at the result and say what to change. The term spread in early 2025.</p>"
+  ],
+  [
+   "What does vibecode mean?",
+   "<p>As a verb, to build something by vibe coding (\"I vibecoded a game last night\"). As a noun, the project or code that came out of it.</p>"
+  ],
+  [
+   "Which tools do people vibe code with?",
+   "<p>AI coding tools that can edit files and run commands, such as Claude Code, Codex, Grok Build (formerly Cursor), Antigravity and GitHub Copilot. Chat apps can write code too, but cannot run it for you.</p>"
+  ],
+  [
+   "Do I need to know how to code?",
+   "<p>No, and that is the point. The catch is that you cannot easily tell whether the code is good, so you depend on the AI checking its own work.</p>"
+  ],
+  [
+   "Where does vibe coding go wrong?",
+   "<p>The AI says it works when it never ran it, a change breaks something that used to work with no way back, or the result is generic <a href=\"/guides/what-is-vibeslop/\">vibeslop</a>. Save points, several versions and real checks fix most of it, which is what the <a href=\"/#get\">megacook skill</a> adds.</p>"
+  ]
+ ],
+ "category": "Slang"
+}

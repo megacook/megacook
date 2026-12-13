@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-make-a-roblox-tycoon-with-ai",
+ "title": "How to make a Roblox tycoon game with AI (beginner steps)",
+ "desc": "How to make a tycoon game on Roblox with AI: plan the money loop, build droppers and buttons in Studio, get Luau scripts from AI, test each step with Play.",
+ "summary": "A tycoon is a game where you earn money and spend it on upgrades that earn more. To make one with AI, plan the money loop first, then build and test one piece at a time in Roblox Studio.",
+ "related": [
+  "how-to-make-a-roblox-simulator-with-ai",
+  "how-to-make-a-roblox-game-with-ai",
+  "roblox-scripting-with-ai",
+  "megacook-a-roblox-game"
+ ],
+ "qa": [
+  [
+   "How do I make a tycoon game on Roblox?",
+   "<ol><li>Write the loop in one sentence: <i>collect money, buy a bigger machine, earn more.</i></li><li>In Roblox Studio (<a href=\"https://create.roblox.com/docs/studio/setup\">Roblox Studio setup page</a>) build one dropper, one conveyor and one collector from Parts.</li><li>Ask the AI for a script that adds money when something is collected.</li><li>Show the money on screen.</li><li>Add one buy button that unlocks the next machine.</li><li>Test with Play after each step.</li></ol>"
+  ],
+  [
+   "What should I ask the AI for?",
+   "<p>One system per prompt. Examples:</p><ul><li><code>Write a Luau Script for Roblox Studio. A Part named Dropper makes a small Part every 2 seconds. Tell me where the script goes and what the parts need to be named.</code></li><li><code>Write a Script that gives each player a Cash leaderstat and adds 5 when they touch the part named Collector.</code></li><li><code>Write a buy button script: when a player touches a Part named BuyButton and has enough Cash, subtract the cost and make a model named Upgrade1 appear.</code></li></ul>"
+  ],
+  [
+   "Where do the scripts go?",
+   "<p>Per the Roblox docs, server scripts go in <b>ServerScriptService</b>, and scripts can also sit inside the part or model they control. Money and buying should be decided by the server, not the player's screen, so ask: <code>Which parts of this should run on the server and which on the client? Explain why.</code> Docs: <a href=\"https://create.roblox.com/docs/projects/data-model\">data model</a>.</p>"
+  ],
+  [
+   "Can I save a player's money between visits?",
+   "<p>That is a bigger step. Get the game working first. Then ask the AI: <code>How do I save a player's Cash so it is still there when they come back? Use the method in the official Roblox docs and tell me which docs page you used.</code> Check the answer against the official docs at <a href=\"https://create.roblox.com/docs\">create.roblox.com/docs</a>. Test by leaving and rejoining.</p>"
+  ],
+  [
+   "Can I earn Robux from a tycoon?",
+   "<p>Roblox has rules for charging and earning. Read the official <a href=\"https://create.roblox.com/docs/monetize\">Monetize on Roblox page</a> before you add anything that costs Robux. Do not build paid features first. Make the game fun and working.</p>"
+  ],
+  [
+   "How do I find what is broken?",
+   "<p>Press <b>Play</b>, open the Output window and look for errors, then paste them to the AI. See <a href=\"/guides/roblox-ai-script-not-working/\">Roblox AI script not working</a>. Test one change at a time so you know what broke it.</p>"
+  ]
+ ],
+ "category": "Build"
+}

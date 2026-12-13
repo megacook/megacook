@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-vibe-code-a-website",
+ "title": "How to vibe code a website: build a website with AI prompts",
+ "desc": "How to vibe code a website with AI prompts and no coding: describe the page, run it, change one thing at a time, and check it on a phone. Plain steps.",
+ "summary": "To vibe code a website, tell your AI coding tool who the site is for and what pages it needs, ask it to run it so you can see it, then change one thing at a time. Save before each change.",
+ "category": "How to",
+ "related": [
+  "vibe-coding-for-beginners",
+  "what-is-an-agent-swarm",
+  "how-to-check-ai-code-works",
+  "what-is-vibeslop"
+ ],
+ "qa": [
+  [
+   "How do I build a website with AI prompts?",
+   "<ol><li>Open your AI coding tool in an empty folder.</li><li>Type: <code>Make a simple one-page website for [who it is for and what it does]. Include [sections]. Run it and tell me how to see it.</code></li><li>Look at it. Fix one thing at a time: <code>Make the heading bigger.</code></li><li>Save before each change.</li></ol>"
+  ],
+  [
+   "What should I tell the AI first?",
+   "<p>Who the site is for, what they should do on it, and the words you want on it. Real text beats placeholder text. A prompt with a clear goal avoids generic <a href=\"/guides/what-is-vibeslop/\">vibeslop</a>.</p>"
+  ],
+  [
+   "How do I get a better design?",
+   "<p>Ask for several: <code>Make 3 different designs of the home page. Describe each in a sentence, run them and let me choose.</code> See <a href=\"/guides/how-to-get-ai-to-build-multiple-versions/\">multiple versions</a>.</p>"
+  ],
+  [
+   "How do I build several pages at once?",
+   "<p>Pages that share no files can be built in parallel: <code>Build the about page, shop page and contact page at the same time with one sub-agent each.</code> That is a <a href=\"/guides/what-is-an-agent-swarm/\">swarm</a>. We tested a 3-agent swarm building three pages in Claude Code on a Mac.</p>"
+  ],
+  [
+   "How do I check the website works?",
+   "<p>Open every link and button, try it on a phone, and ask: <code>Run it, list what you checked and what you did not.</code> Putting it on the internet is a separate step. Check your tool's documentation for that.</p>"
+  ]
+ ]
+}

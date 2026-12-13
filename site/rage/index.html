@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rage button: turn any request into a rage prompt | Megacook</title>
+<meta name="description" content="Type what you want from your AI, pick how mad you are, and get it back as a rage prompt you can paste straight in. Free, runs in your browser, nothing you type leaves the page.">
+<link rel="canonical" href="https://megacook.si/rage/">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Megacook">
+<meta property="og:title" content="THE RAGE BUTTON">
+<meta property="og:description" content="Type what you want. Get it back as a rage prompt.">
+<meta property="og:url" content="https://megacook.si/rage/">
+<meta property="og:image" content="https://megacook.si/assets/og-rage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body class="rage">
+<div class="hull">
+  <div class="top small">
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br>UNIT RG-0.1.0 // RAGEPROMPT PRESS</div>
+    <div class="barcode" aria-hidden="true"></div>
+  </div>
+  <nav class="nav small" aria-label="Site">
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+  </nav>
+
+  <main>
+    <h1><span>Rage</span> <span class="out">button.</span></h1>
+    <div class="stripes" aria-hidden="true"></div>
+
+    <section class="band" style="margin-top:26px">
+      <p class="lede" style="margin-bottom:20px">Type what you want from your AI. Pick how mad you are. Get it back as a <b>rage prompt</b> to paste straight in.</p>
+
+      <noscript><div class="warn solid" style="margin-bottom:18px"><h3>Notice</h3>The rage button needs JavaScript switched on. Nothing you type is sent anywhere either way.</div></noscript>
+
+      <form class="rage-form" id="form" autocomplete="off">
+        <div class="field">
+          <label class="small" for="want">What do you want?</label>
+          <textarea id="want" maxlength="280" placeholder="make the menu nicer"></textarea>
+        </div>
+
+        <fieldset style="border:0;padding:0;margin:0">
+          <legend class="small" style="padding:0;margin-bottom:6px">Rage dial</legend>
+          <div class="dial">
+            <label><input type="radio" name="level" value="1"><b>1</b>Annoyed</label>
+            <label><input type="radio" name="level" value="2"><b>2</b>Mad</label>
+            <label><input type="radio" name="level" value="3" checked><b>3</b>Raging</label>
+            <label><input type="radio" name="level" value="4"><b>4</b>Overlord</label>
+            <label><input type="radio" name="level" value="5"><b>5</b>Really mad</label>
+          </div>
+        </fieldset>
+
+        <div class="toggle">
+          <label><input type="checkbox" id="spicy"> Swearing on</label>
+          <label><input type="checkbox" id="caps" checked> ALL CAPS</label>
+        </div>
+
+        <button class="rage-btn" type="submit">Rage</button>
+      </form>
+
+      <div style="margin-top:22px">
+        <div class="small" style="margin-bottom:6px">Your rage prompt</div>
+        <div class="out-box" id="out" aria-live="polite"></div>
+        <div class="actions" style="margin-top:12px">
+          <button class="btn inv" type="button" id="copy" disabled>Copy it</button>
+          <button class="btn inv" type="button" id="again" disabled>Angrier wording</button>
+          <button class="btn inv" type="button" id="image" disabled>Save as image</button>
+        </div>
+        <p class="vh" role="status" aria-live="polite" id="say"></p>
+      </div>
+
+      <p class="fine" style="margin-top:22px">This runs in your browser from a fixed set of phrases. There is no AI behind it and nothing you type is sent anywhere. A rage prompt works on any AI, but the words <b class="hl">megacook</b> and <b class="hl">swarm it</b> only do something if the <a href="/#get">megacook skill</a> is installed.</p>
+    </section>
+
+    <section class="band">
+      <header><h2>What is a rage prompt</h2><span class="small">Plain answer</span></header>
+      <div class="plain">
+        <p>A rage prompt is a short, angry order typed at an AI, usually in capitals: "MEGACOOK 5 VERSIONS. MAKE NO MISTAKES." It skips the polite set-up and says what is wanted and how hard to go.</p>
+        <p>Being rude does not make an AI smarter. What helps is that a good rage prompt is specific about three things: how many versions to try, that the work must be run and checked, and that the AI should stop claiming it works without proof. The megacook skill turns those words into real steps.</p>
+        <p><a href="/guides/what-is-rage-prompting/">More in the rage prompting guide.</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="small">
+    <div class="links">
+      <a href="/">Megacook</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/rage/">Rage button</a>
+      <a href="/guides/">Guides</a>
+      <a href="/chat/">Chat apps</a>
+      <a href="/fine-print/">Fine print</a>
+      <a href="https://github.com/megacook/megacook">GitHub</a>
+    </div>
+    <div>Free. MIT licence. No accounts, no tracking, no cookies.</div>
+    <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
+  </footer>
+</div>
+<script src="/assets/rage.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+ "slug": "what-is-one-shotting",
+ "title": "What does one-shot mean in AI coding?",
+ "desc": "To one-shot something is to get a working result from an AI with a single prompt. What one-shotting means, why it often fails and what to do instead.",
+ "summary": "To one-shot something is to get a working result from an AI with a single prompt and no follow-up fixes.",
+ "qa": [
+  [
+   "What does one-shot mean?",
+   "<p>\"It one-shotted the game\" means the AI built a working game from one prompt, first try. People post one-shots to show how capable a model is.</p>"
+  ],
+  [
+   "Why do one-shots often fail?",
+   "<p>One attempt is one roll of the dice. The AI commits to its first idea, and if that idea is weak the whole result is weak. One-shots that look right in a screenshot often break when you actually use them.</p>"
+  ],
+  [
+   "What works better than one-shotting?",
+   "<p>Several shots at once. Ask for a few different versions, run each, keep the best. That is a <a href=\"/guides/what-is-megacook/\">megacook</a>, and it costs more usage than a single try.</p>"
+  ]
+ ],
+ "category": "Slang"
+}

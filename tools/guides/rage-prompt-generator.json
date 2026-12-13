@@ -1,0 +1,35 @@
+{
+ "slug": "rage-prompt-generator",
+ "title": "Rage prompt generator: make a rage prompt for any request",
+ "desc": "A free rage prompt generator: type your request, pick the rage dial from 1 to 5, swearing and caps on or off, then copy the prompt or save it as an image.",
+ "summary": "The rage prompt generator on megacook.si turns your request into a rage prompt. You pick rage 1 to 5, swearing on or off and caps on or off, then copy it or save it as an image.",
+ "category": "Prompts",
+ "related": [
+  "what-is-rage-prompting",
+  "rage-prompt-examples",
+  "what-is-megacook",
+  "best-vibe-coding-prompts"
+ ],
+ "qa": [
+  [
+   "What is the rage prompt generator?",
+   "<p>It is a page at <a href=\"/rage/\">/rage/</a>. You type what you want built or fixed and it wraps it in an angry-sounding prompt you can paste into any AI tool.</p>"
+  ],
+  [
+   "How do I use it?",
+   "<ol><li>Type your request.</li><li>Pick the rage dial, 1 to 5.</li><li>Turn swearing on or off.</li><li>Turn caps on or off.</li><li>Copy the prompt, or save it as an image.</li></ol>"
+  ],
+  [
+   "Is there AI behind it?",
+   "<p>No. It runs in your browser and builds the prompt from fixed phrases. Nothing you type is sent anywhere.</p>"
+  ],
+  [
+   "Does a ruder prompt get better results?",
+   "<p>No. Being rude to an AI does not make it smarter. The useful part is asking for several versions, real checks and proof. See <a href=\"/guides/best-vibe-coding-prompts/\">Best vibe coding prompts</a>.</p>"
+  ],
+  [
+   "What do the prompts do in my AI tool?",
+   "<p>They work as plain prompts anywhere. The megacook words in them only trigger fixed steps with the <a href=\"/#get\">megacook skill</a> installed. For samples, see <a href=\"/guides/rage-prompt-examples/\">Rage prompt examples</a>.</p>"
+  ]
+ ]
+}

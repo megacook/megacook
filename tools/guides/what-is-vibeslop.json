@@ -1,0 +1,29 @@
+{
+ "slug": "what-is-vibeslop",
+ "title": "What is vibeslop? Vibe-coded slop explained",
+ "desc": "Vibeslop is low-quality software made by vibe coding: built fast with AI, never properly run or checked. What the word means and how to avoid shipping it.",
+ "summary": "Vibeslop is low-quality software produced by vibe coding: something an AI built quickly that nobody ran, tested or understood before putting it out.",
+ "qa": [
+  [
+   "What does vibeslop mean?",
+   "<p>Vibeslop is \"vibe coding\" plus \"slop\". It means an app, site or game made by prompting an AI that looks finished but is not: buttons that do nothing, features that break on the second click, the same generic look as every other AI-made project.</p>"
+  ],
+  [
+   "Is all vibe coding vibeslop?",
+   "<p>No. Vibe coding is a way of building. Vibeslop is what you get when the result is never run or checked. The difference is whether anyone, human or AI, actually tested it.</p>"
+  ],
+  [
+   "Why does AI produce slop?",
+   "<p>Mostly for three reasons: the AI wrote code but never ran it, it tried one idea instead of several, and it reported \"done\" without evidence.</p>"
+  ],
+  [
+   "How do I avoid shipping vibeslop?",
+   "<ol><li><b>Make it run the thing.</b> \"Boot it and verify.\"</li><li><b>Ask for more than one version</b> and keep the best. That is a <a href=\"/guides/what-is-megacook/\">megacook</a>.</li><li><b>Ask what was not checked.</b></li></ol><p>The free <a href=\"/#get\">megacook skill</a> builds those three habits into short commands.</p>"
+  ],
+  [
+   "What is slop mode?",
+   "<p>A megacook command for when you want slop on purpose: the fastest rough version with no testing. It tells you at the end that nothing was checked.</p>"
+  ]
+ ],
+ "category": "Slang"
+}

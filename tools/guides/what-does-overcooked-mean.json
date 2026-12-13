@@ -1,0 +1,34 @@
+{
+ "slug": "what-does-overcooked-mean",
+ "title": "What does overcooked mean in AI coding?",
+ "desc": "Overcooked means the AI did too much: it changed extra files, added features nobody asked for or kept going past the goal. What it means and how to stop it.",
+ "summary": "Overcooked means the AI did too much. It went past what you asked, adding features, rewriting files or fixing things that were not broken, and left a bigger mess to review.",
+ "category": "Slang",
+ "related": [
+  "what-does-let-it-cook-mean",
+  "what-does-cooked-mean",
+  "what-is-megacook"
+ ],
+ "qa": [
+  [
+   "What does overcooked mean in AI coding?",
+   "<p>Overcooked means the AI overdid the job. You asked for a small change and it rewrote half the project. The word comes from cooking food too long.</p>"
+  ],
+  [
+   "Why does an AI overcook?",
+   "<p>It tries to be helpful and fills gaps with its own ideas. A vague prompt gives it more room to wander. The longer it runs without a check, the further it drifts.</p>"
+  ],
+  [
+   "How do I stop it?",
+   "<ul><li>Say exactly what to change and what to leave alone.</li><li>Make a save point before it starts.</li><li>Use <code>faster</code>, which cuts scope but not checks and says what was cut.</li></ul>"
+  ],
+  [
+   "What if it is already overcooked?",
+   "<p>Use <a href=\"/guides/youre-fired-ai-prompt/\">fired</a>. It says what is being thrown away, goes back to the last save point and tries a different approach. The old work stays in history.</p>"
+  ],
+  [
+   "Is overcooked the same as cooked?",
+   "<p>No. \"Cooked\" means doomed. \"Overcooked\" means too much work. See <a href=\"/guides/what-does-cooked-mean/\">What do cooking, cooked and \"let it cook\" mean in AI coding</a>.</p>"
+  ]
+ ]
+}

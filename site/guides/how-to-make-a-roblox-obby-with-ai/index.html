@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make a Roblox obby with AI (beginner steps) | Megacook</title>
+<meta name="description" content="How to make an obby on Roblox with AI: build stages with parts, add kill bricks and checkpoints with AI-written Luau scripts, test with Play and publish.">
+<link rel="canonical" href="https://megacook.si/guides/how-to-make-a-roblox-obby-with-ai/">
+<meta name="theme-color" content="#ff5400">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Megacook">
+<meta property="og:title" content="How to make a Roblox obby with AI (beginner steps)">
+<meta property="og:description" content="How to make an obby on Roblox with AI: build stages with parts, add kill bricks and checkpoints with AI-written Luau scripts, test with Play and publish.">
+<meta property="og:url" content="https://megacook.si/guides/how-to-make-a-roblox-obby-with-ai/">
+<meta property="og:image" content="https://megacook.si/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to make a Roblox obby with AI (beginner steps)", "description": "How to make an obby on Roblox with AI: build stages with parts, add kill bricks and checkpoints with AI-written Luau scripts, test with Play and publish.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://megacook.si/guides/how-to-make-a-roblox-obby-with-ai/", "author": {"@type": "Organization", "name": "Megacook", "url": "https://megacook.si/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I make an obby on Roblox?", "acceptedAnswer": {"@type": "Answer", "text": "Open Roblox Studio ( Roblox Studio setup page ). Build the first stage out of Parts. Keep it short and easy. Add one scripted obstacle, like a brick that resets the player. Add a checkpoint so players do not start over. Press Play and try to finish the stage yourself. Copy the stage, make the next one a bit harder. Ten short stages you tested beat fifty you never ran."}}, {"@type": "Question", "name": "What should I ask the AI for in an obby?", "acceptedAnswer": {"@type": "Answer", "text": "Ask for one mechanic per prompt. Examples: Write a Luau Script for Roblox Studio that makes a Part named KillBrick reset any player who touches it. Say exactly where it goes. Write a script that makes a Part named MovingPlatform slide back and forth between two points. Explain how to set the two points. Write a script for checkpoints: when a player touches a Part in a folder named Checkpoints, their respawn moves there. Roblox's docs mention SpawnLocation as where the Test mode puts your avatar, so ask the AI how checkpoints should work with it rather than assuming."}}, {"@type": "Question", "name": "How do I test an obby properly?", "acceptedAnswer": {"@type": "Answer", "text": "Click Play (Test mode, F5) and run the whole course. Per the docs, Test puts your avatar at a SpawnLocation. Check: can you reach every stage, does each hazard work, can you fall into a spot you cannot leave, does a checkpoint remember you. Fix one thing at a time. If a script errors, see Roblox AI script not working ."}}, {"@type": "Question", "name": "What are good obby ideas for a first game?", "acceptedAnswer": {"@type": "Answer", "text": "Keep it small: a lava stage, a jumping-platform stage, a moving-platform stage, a narrow-bridge stage and a finish line. Ask the AI: Suggest 5 simple obby stage ideas I can build with basic Parts, with no custom art."}}, {"@type": "Question", "name": "How do I publish my obby?", "acceptedAnswer": {"@type": "Answer", "text": "Use File > Publish in Studio, add a name, icon and thumbnail, pick a genre, add a description and click Save ( publishing page ). Who can play it depends on your account and age checks. Read Is using AI allowed on Roblox and the page above first."}}, {"@type": "Question", "name": "Can megacook build an obby?", "acceptedAnswer": {"@type": "Answer", "text": "megacook has not been tested on Roblox projects. Megacook works on files in a project folder, so you would need a file-based setup such as Rojo. It cannot click in Studio or playtest inside Studio, so you would still press Play yourself. Idea: ask for several versions of one script, like three checkpoint systems. See Megacook Roblox ."}}]}]}</script>
+</head>
+<body class="guide">
+<div class="hull">
+  <div class="top small">
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br><a href="/guides/">GUIDES</a> // UPDATED 2026-12-13</div>
+    <div class="barcode" aria-hidden="true"></div>
+  </div>
+  <nav class="nav small" aria-label="Site">
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+  </nav>
+  <main>
+    <article class="center plain article">
+      <h1 class="gh">How to make a Roblox obby with AI (beginner steps)</h1>
+      <p class="lede">An obby is an obstacle course. To make one with AI, build the stages from parts in Roblox Studio, ask an AI for small scripts like kill bricks and checkpoints, and playtest every stage.</p>
+      <h2>How do I make an obby on Roblox?</h2>
+      <ol><li>Open Roblox Studio (<a href="https://create.roblox.com/docs/studio/setup">Roblox Studio setup page</a>).</li><li>Build the first stage out of Parts. Keep it short and easy.</li><li>Add one scripted obstacle, like a brick that resets the player.</li><li>Add a checkpoint so players do not start over.</li><li>Press Play and try to finish the stage yourself.</li><li>Copy the stage, make the next one a bit harder.</li></ol><p>Ten short stages you tested beat fifty you never ran.</p>
+      <h2>What should I ask the AI for in an obby?</h2>
+      <p>Ask for one mechanic per prompt. Examples:</p><ul><li><code>Write a Luau Script for Roblox Studio that makes a Part named KillBrick reset any player who touches it. Say exactly where it goes.</code></li><li><code>Write a script that makes a Part named MovingPlatform slide back and forth between two points. Explain how to set the two points.</code></li><li><code>Write a script for checkpoints: when a player touches a Part in a folder named Checkpoints, their respawn moves there.</code></li></ul><p>Roblox's docs mention SpawnLocation as where the Test mode puts your avatar, so ask the AI how checkpoints should work with it rather than assuming.</p>
+      <h2>How do I test an obby properly?</h2>
+      <p>Click <b>Play</b> (Test mode, F5) and run the whole course. Per the docs, Test puts your avatar at a SpawnLocation. Check: can you reach every stage, does each hazard work, can you fall into a spot you cannot leave, does a checkpoint remember you. Fix one thing at a time. If a script errors, see <a href="/guides/roblox-ai-script-not-working/">Roblox AI script not working</a>.</p>
+      <h2>What are good obby ideas for a first game?</h2>
+      <p>Keep it small: a lava stage, a jumping-platform stage, a moving-platform stage, a narrow-bridge stage and a finish line. Ask the AI: <code>Suggest 5 simple obby stage ideas I can build with basic Parts, with no custom art.</code></p>
+      <h2>How do I publish my obby?</h2>
+      <p>Use <b>File &gt; Publish</b> in Studio, add a name, icon and thumbnail, pick a genre, add a description and click <b>Save</b> (<a href="https://create.roblox.com/docs/production/publishing/publish-experiences-and-places">publishing page</a>). Who can play it depends on your account and age checks. Read <a href="/guides/is-vibe-coding-a-roblox-game-allowed/">Is using AI allowed on Roblox</a> and the page above first.</p>
+      <h2>Can megacook build an obby?</h2>
+      <p>megacook has not been tested on Roblox projects. Megacook works on files in a project folder, so you would need a file-based setup such as Rojo. It cannot click in Studio or playtest inside Studio, so you would still press Play yourself. Idea: ask for several versions of one script, like three checkpoint systems. See <a href="/guides/megacook-a-roblox-game/">Megacook Roblox</a>.</p>
+      <h2>Related guides</h2>
+      <ul><li><a href="/guides/how-to-make-a-roblox-game-with-ai/">How to make a Roblox game with AI (vibe code Roblox)</a></li><li><a href="/guides/roblox-scripting-with-ai/">Roblox scripting with AI: how to get Luau scripts that work</a></li><li><a href="/guides/roblox-ai-script-not-working/">Roblox AI script not working? How to fix it step by step</a></li><li><a href="/guides/how-to-make-a-roblox-tycoon-with-ai/">How to make a Roblox tycoon game with AI (beginner steps)</a></li></ul>
+    </article>
+    <div class="center" style="margin-top:50px">
+      <div class="block"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
+    </div>
+  </main>
+  <footer class="small">
+    <div class="links">
+      <a href="/">Megacook</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/rage/">Rage button</a>
+      <a href="/guides/">Guides</a>
+      <a href="/chat/">Chat apps</a>
+      <a href="/fine-print/">Fine print</a>
+      <a href="https://github.com/megacook/megacook">GitHub</a>
+    </div>
+    <div>Free. MIT licence. No accounts, no tracking, no cookies.</div>
+    <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
+  </footer>
+</div>
+</body>
+</html>

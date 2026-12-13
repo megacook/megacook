@@ -1,0 +1,35 @@
+{
+ "slug": "ai-stuck-in-a-loop",
+ "title": "AI stuck in a loop fixing the same bug? How to break out",
+ "desc": "AI keeps making the same mistake or fixing the same bug over and over? How to break the loop: stop, go back, change the approach. Plain prompts.",
+ "summary": "When AI is stuck in a loop on the same bug, stop asking it to try again. Go back to the last working state, then ask for a different approach or several versions. Repeating the same request gets the same result.",
+ "category": "How to",
+ "related": [
+  "how-to-undo-ai-code-changes",
+  "how-to-get-ai-to-build-multiple-versions",
+  "what-is-a-save-point",
+  "what-does-cooked-mean"
+ ],
+ "qa": [
+  [
+   "Why is my AI stuck in a loop fixing the same bug?",
+   "<p>Each failed fix leaves more changes behind, and the AI keeps building on its own wrong idea. The pile gets harder to read with every try. Rule of thumb: if the same fix has failed three times, stop. Megacook stops at three too.</p>"
+  ],
+  [
+   "How do I stop AI making the same mistake?",
+   "<ol><li>Stop. Do not send another \"still broken\".</li><li>Type: <code>Go back to the last state that worked.</code></li><li>Type: <code>The last 3 attempts failed. Do not try that approach again. Explain in plain words what you think the cause is, then give me 2 different ways to fix it.</code></li><li>Pick one and ask it to run it and show proof.</li></ol>"
+  ],
+  [
+   "What if it still does not work?",
+   "<p>Describe what you see, not what you want. Give the exact error text or say what you clicked and what happened. Then try: <code>Build 3 different versions of this feature and run each.</code> A fresh try often works where a patch does not. See <a href=\"/guides/how-to-get-ai-to-build-multiple-versions/\">multiple versions</a>.</p>"
+  ],
+  [
+   "Does shouting at the AI help?",
+   "<p>No. Being rude does not make an AI smarter. The useful part of rage prompting is asking for several versions, real checks and proof. See <a href=\"/guides/what-is-rage-prompting/\">rage prompting</a>.</p>"
+  ],
+  [
+   "How does megacook handle loops?",
+   "<p>It stops if the same fix fails three times and says so. Type <code>fired</code> to restore the last save point and try a different approach. <a href=\"/#get\">Get the skill</a>.</p>"
+  ]
+ ]
+}

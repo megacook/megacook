@@ -1,0 +1,33 @@
+{
+ "slug": "install",
+ "title": "How to install megacook",
+ "desc": "The install command for megacook in Claude Code, Codex, Grok Build, Antigravity and GitHub Copilot, how to check it loaded, and how to remove it.",
+ "summary": "Copy the command for your tool, run it once, then type \"spells\" in your AI coding tool to check megacook loaded.",
+ "qa": [
+  [
+   "How do I install megacook?",
+   "<p>Pick your tool and run its command once.</p>{{CMDS}}"
+  ],
+  [
+   "How do I check it worked?",
+   "<p>Open your AI coding tool in any project and type <code>spells</code>. If megacook is loaded it lists its commands. If nothing happens, restart the tool and try again.</p>"
+  ],
+  [
+   "What does it ask me the first time?",
+   "<p>Which plan you are on: Broke, Mid or Loaded. That sets how many versions and agents it starts. If you ignore the question it uses Broke, the smallest. Change it any time with <code>switch to mid</code> or <code>switch to loaded</code>.</p>"
+  ],
+  [
+   "Which of these has been tested?",
+   "<p>The Claude Code install was tested from a local copy on a Mac. Copilot's command comes from GitHub's documentation. The rest use npx skills, a third-party open-source installer that needs Node.js. We have not run any of them. Details are in <a href=\"https://github.com/megacook/megacook/blob/main/TESTING.md\">TESTING.md</a>.</p>"
+  ],
+  [
+   "How do I remove it?",
+   "<p>In Claude Code, run <code>/plugin uninstall megacook</code>. In other tools, delete the <code>megacook</code> folder from your skills folder. Megacook also leaves a hidden <code>.megacook</code> folder in each project it was used in; you can delete that too.</p>"
+  ],
+  [
+   "I only use a chat app. Can I still use it?",
+   "<p>Partly. Paste the <a href=\"/chat/\">chat block</a> into your chat app's custom instructions. You get the command words and the honesty rules, but a chat app cannot run code, make save points or start a swarm.</p>"
+  ]
+ ],
+ "category": "Megacook"
+}

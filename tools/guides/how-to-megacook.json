@@ -1,0 +1,39 @@
+{
+ "slug": "how-to-megacook",
+ "title": "How to megacook: the megacook prompt explained",
+ "desc": "How to megacook: ask your AI coding tool for several different versions of one thing, run each, and keep the best. Exact prompt wording and steps.",
+ "summary": "To megacook, ask your AI coding tool to build several different versions of the same thing, run each one, keep the best and delete the rest. You can type the prompt by hand or use the free megacook skill.",
+ "category": "How to",
+ "related": [
+  "what-is-megacook",
+  "how-to-get-ai-to-build-multiple-versions",
+  "what-is-a-save-point",
+  "megacook-vs-swarm"
+ ],
+ "qa": [
+  [
+   "How do I megacook?",
+   "<p>Megacook means: ask for several different versions, run them all, keep the best. Type this into your AI coding tool:</p><p><code>Build 3 genuinely different versions of [what you want]. Run each one. Tell me which is best and why, keep that one and remove the others.</code></p><p>Or install the free <a href=\"/#get\">megacook skill</a> and type <code>megacook 3</code>.</p>"
+  ],
+  [
+   "What is the megacook prompt?",
+   "<p>The megacook prompt is any request that asks for several different tries instead of one. The short form is <code>megacook 3</code>. Variants like <code>cook 3 versions</code>, <code>cook the fuck out of it</code> and <code>super mega ultra cook</code> also work once the skill is installed. Typos and caps still match.</p>"
+  ],
+  [
+   "How do I megacook step by step, with no skill installed?",
+   "<ol><li>Type: <code>Before you change anything, save the current state of the project so I can go back.</code></li><li>Type: <code>Build 3 different versions of [thing]. Make them different in approach, not just in colour. Keep each one separate from the others.</code></li><li>Type: <code>Run each version and tell me what happened. Do not say it works unless you ran it.</code></li><li>Type: <code>Keep the best one, say why, and remove the other two.</code></li></ol><p>That is the whole idea. The skill just does it with one word.</p>"
+  ],
+  [
+   "What does the megacook skill do that the plain prompt does not?",
+   "<p>It builds each version in its own separate copy of the project, runs each, keeps the best and removes the rest. It makes a <a href=\"/guides/what-is-a-save-point/\">save point</a> first. It stops if the same fix fails three times. Rules are in <a href=\"/guides/is-megacook-safe/\">Is megacook safe</a>.</p>"
+  ],
+  [
+   "How many versions should I ask for?",
+   "<p>Megacook suggests 2 versions one after another for Broke, 3 for Mid and 5 for Loaded. These are megacook's suggestions, not numbers from any AI company. More versions use your plan faster. The <a href=\"/calculator/\">calculator</a> matches a size to your plan.</p>"
+  ],
+  [
+   "Does megacook work in any AI coding tool?",
+   "<p>It was tested in Claude Code on a Mac. For other tools the install commands come from the installers' documentation and have not been run by us. See <a href=\"/guides/install/\">How to install megacook</a>.</p>"
+  ]
+ ]
+}

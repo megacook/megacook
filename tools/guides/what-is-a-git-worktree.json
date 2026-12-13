@@ -1,0 +1,35 @@
+{
+ "slug": "what-is-a-git-worktree",
+ "title": "Git worktree explained simply: worktrees for AI agents",
+ "desc": "A git worktree is a second working copy of the same project in another folder, so two AI agents can work at once without overwriting each other.",
+ "summary": "A git worktree is a second working copy of the same project in a different folder. Each AI agent gets its own, so they cannot overwrite each other, and the work shares one history.",
+ "category": "How to",
+ "related": [
+  "what-are-sub-agents",
+  "what-is-an-agent-swarm",
+  "what-is-a-save-point",
+  "how-to-run-multiple-ai-agents-at-once"
+ ],
+ "qa": [
+  [
+   "What is a git worktree?",
+   "<p>Git is the standard version-history tool. A worktree is another working copy of the same project, in another folder, linked to the same history. You can have several at once.</p>"
+  ],
+  [
+   "Why do AI agents use worktrees?",
+   "<p>Two agents in one folder can edit the same file and wreck each other's work. Give each its own copy and they cannot. Good changes can be joined back in afterwards.</p>"
+  ],
+  [
+   "Do I need to learn git commands?",
+   "<p>No. Type: <code>Give each agent its own separate git worktree so they cannot overwrite each other.</code> The AI does the commands.</p>"
+  ],
+  [
+   "Does megacook use worktrees?",
+   "<p>Yes. Each version or agent works in its own worktree inside a hidden <code>.megacook</code> folder in your project. Megacook also never rewrites or deletes git history. See <a href=\"/guides/is-megacook-safe/\">Is megacook safe</a>.</p>"
+  ],
+  [
+   "Where else do worktrees help?",
+   "<p>Anywhere you want to try something without risking the working version. See <a href=\"/guides/how-to-get-ai-to-build-multiple-versions/\">multiple versions</a>.</p>"
+  ]
+ ]
+}
