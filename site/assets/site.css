@@ -217,6 +217,8 @@ footer .links a { padding: 4px 0; }
 section.band.first { margin-top: 30px; }
 @media (min-width: 1180px) {
   .nav { position: absolute; top: 24px; left: 50%; transform: translateX(-50%); margin: 0; gap: 0 26px; }
+}
+@media (min-width: 960px) {
   .sub h1 { font-size: min(13vw, 190px); }
   section.band.first { margin-top: 44px; }
 }
