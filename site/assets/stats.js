@@ -1,13 +1,16 @@
-/* Visit counting with Google Analytics. Nothing is loaded from Google, and no cookie is set, until the visitor says yes. */
+/* Visit counting with Google Analytics. No ads. Anyone can switch it off on the fine print page. */
 (function () {
   'use strict';
-  var ID = 'G-XM2XTJWEH9', KEY = 'mc-stats', bar = null;
+  var ID = 'G-XM2XTJWEH9', KEY = 'mc-stats';
   var live = /(^|\.)megacook\.si$/.test(location.hostname);
 
-  function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function isOff() {
+    if (navigator.globalPrivacyControl) return true;
+    try { return localStorage.getItem(KEY) === 'no'; } catch (e) { return false; }
+  }
 
   function start() {
+    window['ga-disable-' + ID] = false;
     if (!live || window.gtag) return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
@@ -19,7 +22,8 @@
     document.head.appendChild(s);
   }
 
-  function clear() {
+  function stop() {
+    window['ga-disable-' + ID] = true;
     document.cookie.split(';').forEach(function (c) {
       var n = c.split('=')[0].trim();
       if (n.indexOf('_ga') !== 0) return;
@@ -29,50 +33,26 @@
     });
   }
 
-  function choose(v) {
-    save(v);
-    if (bar) { bar.remove(); bar = null; }
-    if (v === 'yes') { start(); return; }
-    window['ga-disable-' + ID] = true;
-    clear();
+  /* on/off button on the fine print page */
+  var b = document.getElementById('stats-switch');
+  function label() { b.textContent = isOff() ? 'Counting is off. Turn it on' : 'Stop counting my visits'; }
+  if (b && !navigator.globalPrivacyControl) {
+    b.hidden = false; label();
+    b.addEventListener('click', function () {
+      var turnOn = isOff();
+      try { localStorage.setItem(KEY, turnOn ? 'yes' : 'no'); } catch (e) {}
+      if (turnOn) start(); else stop();
+      label();
+    });
   }
-
-  function button(text, v, cls) {
-    var b = document.createElement('button');
-    b.type = 'button'; b.className = cls; b.textContent = text;
-    b.addEventListener('click', function () { if (v === 'yes') window['ga-disable-' + ID] = false; choose(v); });
-    return b;
-  }
-
-  function ask(focus) {
-    if (bar) return;
-    bar = document.createElement('section');
-    bar.className = 'ask'; bar.setAttribute('aria-label', 'Cookie choice');
-    var p = document.createElement('p');
-    p.textContent = 'Can we count your visit? It uses Google Analytics cookies. No ads. ';
-    var a = document.createElement('a'); a.href = '/fine-print/#stats'; a.textContent = 'Details';
-    p.appendChild(a);
-    var d = document.createElement('div');
-    var no = button('No', 'no', 'btn');
-    d.appendChild(no); d.appendChild(button('Yes', 'yes', 'btn'));
-    bar.appendChild(p); bar.appendChild(d); document.body.appendChild(bar);
-    if (focus) no.focus();
-  }
-
-  [].slice.call(document.querySelectorAll('[data-cookie-choice]')).forEach(function (b) {
-    b.hidden = false;
-    b.addEventListener('click', function () { ask(true); });
-  });
 
   /* Which install command or rage prompt button gets used. Never sends what anyone typed. */
   document.addEventListener('click', function (e) {
-    if (!window.gtag || read() !== 'yes' || !e.target.closest || !e.target.closest('#copy')) return;
+    if (!window.gtag || isOff() || !e.target.closest || !e.target.closest('#copy')) return;
     var tab = document.querySelector('.console .tab[aria-selected="true"]');
     if (tab) window.gtag('event', 'copy_install', { tool: tab.getAttribute('data-tool') });
     else window.gtag('event', 'copy_rage_prompt');
   });
 
-  var v = read();
-  if (v === 'yes') start();
-  else if (v !== 'no' && !navigator.globalPrivacyControl) ask(false);
+  if (!isOff()) start();
 })();
