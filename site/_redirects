@@ -3,10 +3,6 @@
 /guide      /guides/  301
 /install    /guides/install/  301
 # The rage prompt domains go to the rage button
-https://rageprompt.si/*  https://megacook.si/rage/  301!
-http://rageprompt.si/*  https://megacook.si/rage/  301!
-https://www.rageprompt.si/*  https://megacook.si/rage/  301!
-http://www.rageprompt.si/*  https://megacook.si/rage/  301!
 https://rageprompting.si/*  https://megacook.si/rage/  301!
 http://rageprompting.si/*  https://megacook.si/rage/  301!
 https://www.rageprompting.si/*  https://megacook.si/rage/  301!
