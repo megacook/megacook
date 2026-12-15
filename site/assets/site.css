@@ -224,3 +224,10 @@ section.band.first { margin-top: 30px; }
 }
 .article .spell-list .big { font-size: 30px; }
 @media (min-width: 960px) { .article .spell-list li { grid-template-columns: 1fr; } .article .spell-list p { grid-column: 1; grid-row: auto; margin-top: 4px; } .article .spell-list .big { font-size: 36px; } }
+
+/* the way to Rage Prompt: the one solid block in the menu */
+.nav a.build { background: var(--ink); color: var(--hull); border: 0; padding: 5px 11px 4px; border-radius: 3px; transition: transform .15s ease, box-shadow .15s ease; }
+.nav a.build:hover { transform: translate(-2px, -2px); box-shadow: 3px 3px 0 var(--white); }
+.nav a.build span { display: inline-block; transition: transform .15s ease; }
+.nav a.build:hover span { transform: translate(2px, -2px); }
+@media (prefers-reduced-motion: reduce) { .nav a.build, .nav a.build span { transition: none; } .nav a.build:hover, .nav a.build:hover span { transform: none; } }
