@@ -1,16 +1,12 @@
-/* Visit counting with Google Analytics. Nothing is loaded from Google, and no cookie is set, until the visitor says yes. No ads. */
+/* Visit counting with Google Analytics. No ads. Anyone can switch it off on the fine print page. */
 (function () {
   'use strict';
-  var ID = 'G-XM2XTJWEH9', KEY = 'mc-stats', bar = null;
+  var ID = 'G-XM2XTJWEH9', KEY = 'mc-stats';
   var live = /(^|\.)megacook\.si$/.test(location.hostname);
 
-  function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function isOff() { return !!navigator.globalPrivacyControl || read() !== 'yes'; }
-  function choose(v) {
-    try { localStorage.setItem(KEY, v); } catch (e) {}
-    if (bar) { bar.remove(); bar = null; }
-    if (v === 'yes') start(); else stop();
-    if (b) label();
+  function isOff() {
+    if (navigator.globalPrivacyControl) return true;
+    try { return localStorage.getItem(KEY) === 'no'; } catch (e) { return false; }
   }
 
   function start() {
@@ -37,28 +33,17 @@
     });
   }
 
-  /* the question, asked once */
-  function ask() {
-    bar = document.createElement('section');
-    bar.className = 'ask'; bar.setAttribute('aria-label', 'Visit counting');
-    var p = document.createElement('p');
-    p.textContent = 'Can we count your visit? It uses Google Analytics cookies. No ads. ';
-    var a = document.createElement('a'); a.href = '/fine-print/#stats'; a.textContent = 'Details';
-    p.appendChild(a);
-    var d = document.createElement('div');
-    [['No', 'no'], ['Yes', 'yes']].forEach(function (x) {
-      var k = document.createElement('button'); k.type = 'button'; k.className = 'btn'; k.textContent = x[0];
-      k.addEventListener('click', function () { choose(x[1]); }); d.appendChild(k);
-    });
-    bar.appendChild(p); bar.appendChild(d); document.body.appendChild(bar);
-  }
-
   /* on/off button on the fine print page */
   var b = document.getElementById('stats-switch');
   function label() { b.textContent = isOff() ? 'Counting is off. Turn it on' : 'Stop counting my visits'; }
   if (b && !navigator.globalPrivacyControl) {
     b.hidden = false; label();
-    b.addEventListener('click', function () { choose(isOff() ? 'yes' : 'no'); });
+    b.addEventListener('click', function () {
+      var turnOn = isOff();
+      try { localStorage.setItem(KEY, turnOn ? 'yes' : 'no'); } catch (e) {}
+      if (turnOn) start(); else stop();
+      label();
+    });
   }
 
   /* Which install command or rage prompt button gets used. Never sends what anyone typed. */
@@ -70,5 +55,4 @@
   });
 
   if (!isOff()) start();
-  else if (read() === null && !navigator.globalPrivacyControl) ask();
 })();
