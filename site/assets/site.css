@@ -215,8 +215,8 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 footer .links a { padding: 4px 0; }
 .sub h1 { font-size: 19vw; }
 section.band.first { margin-top: 30px; }
-@media (min-width: 1180px) {
-  .nav { position: absolute; top: 24px; left: 50%; transform: translateX(-50%); margin: 0; gap: 0 26px; }
+@media (min-width: 1240px) {
+  .nav { position: absolute; top: 24px; left: auto; right: max(calc(var(--pad) + 148px), min(calc(50% - 296px), calc(100% - 900px - var(--pad)))); margin: 0; gap: 0 26px; }
 }
 @media (min-width: 960px) {
   .sub h1 { font-size: min(13vw, 190px); }
