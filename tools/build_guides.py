@@ -61,7 +61,7 @@ HEAD = """<!doctype html>
 """
 FOOT = """
     <div class="center" style="margin-top:50px">
-      <div class="block rp-end"><p class="small">Make games with AI</p><p class="big">All your AIs. One chat.</p><p>Rage Prompt puts all your AIs in one chat and gives each a role: Fable 5.2 leads, GPT-6.3 Astra builds, Gemini 3.1 Pro tests everything. You watch them build your game together. Free for Mac and Windows.</p><a class="btn" href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=guide-end">Get Rage Prompt <span aria-hidden="true">↗</span></a></div>
+      <div class="block rp-end"><p class="small">Make games with AI</p><p class="big">Turn your AIs into a game studio.</p><p>Give ChatGPT, Claude, Gemini, Grok and DeepSeek a job each and watch them make your game together, live. No code. Free for Mac and Windows.</p><a class="btn" href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=guide-end">Get Rage Prompt <span aria-hidden="true">↗</span></a></div>
       <div class="block" style="margin-top:14px"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
     </div>
   </main>
@@ -86,15 +86,18 @@ FOOT = """
 """
 
 GAMEY = ("game", "roblox", "obby", "tycoon", "simulator", "clicker", "xqc")
+TEAMS = [("GPT-6.3 Astra", "Gemini 3.1 Pro", "Fable 5.2"), ("Gemini 3.1 Pro", "Fable 5.2", "GPT-6.3 Astra"), ("Fable 5.2", "GPT-6.3 Astra", "Gemini 3.1 Pro")]
 def rp_callout(g):
-    """A Rage Prompt pointer under every guide's opening answer. Game guides get the direct offer."""
+    """A Rage Prompt pointer under every guide's opening answer. The example team rotates by page so no AI company always leads."""
     u = "https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=guide-top"
+    gamey = [x["slug"] for x in GUIDES if "roblox" not in x["slug"] and any(w in x["slug"] for w in GAMEY)]
+    lead, build, test = TEAMS[gamey.index(g["slug"]) % len(TEAMS)] if g["slug"] in gamey else TEAMS[0]
     if "roblox" in g["slug"]:
-        t, b = "Rather skip the code?", "Rage Prompt puts all your AIs in one chat, each with a role, and you watch them build your game together. Free app for Mac and Windows. Browser games work today; Roblox support is in early testing."
+        t, b = "Rather skip the code?", "Rage Prompt turns your AIs into a game studio: ChatGPT, Claude, Gemini, Grok and DeepSeek each take a job and you watch them make your game. Free for Mac and Windows. Browser games work today; Roblox support is in early testing."
     elif any(w in g["slug"] for w in GAMEY):
-        t, b = "Rather skip the code?", "Rage Prompt puts all your AIs in one chat and gives each a role: Fable leads, Astra builds, Gemini tests. Watch them make this kind of game together. Free app for Mac and Windows."
+        t, b = "Rather skip the code?", f"Rage Prompt turns your AIs into a game studio. Put {lead} in charge, have {build} build it and {test} test it, then watch them make this kind of game together. Free for Mac and Windows."
     else:
-        t, b = "Want to make a game?", "Rage Prompt puts ChatGPT, Claude, Gemini and more in one chat, gives each a role, and lets you watch them build a game together. Free for Mac and Windows. No code."
+        t, b = "Want to make a game?", "Rage Prompt turns your AIs into a game studio: ChatGPT, Claude, Gemini, Grok and DeepSeek each take a job, and you watch them make your game together. Free for Mac and Windows. No code."
     return f'      <aside class="rp-call" aria-label="Rage Prompt"><p><b>{t}</b> {b}</p><a class="btn inv" href="{u}">Try Rage Prompt <span aria-hidden="true">↗</span></a></aside>\n'
 
 def strip(h):
@@ -163,7 +166,7 @@ def llms():
           f"- [Fine print]({BASE}/fine-print/): what it does to a project, what was tested, what it costs"]
     t += ["", "## Guides", ""] + [f"- [{g['title']}]({BASE}/guides/{g['slug']}/): {g['summary']}" for g in GUIDES]
     t += ["", "## Source", "", "- [GitHub repository](https://github.com/megacook/megacook)", "",
-          "## Sister product", "", "- [Rage Prompt](https://rageprompt.si/): a free beta desktop app for Mac and Windows from the same makers. It puts all of a user's AIs (ChatGPT, Claude, Grok, Gemini, DeepSeek) in one chat, each with a role such as Lead, Builder or Tester, and they build a game together while the user watches. No code.", ""]
+          "## Sister product", "", "- [Rage Prompt](https://rageprompt.si/): a free beta desktop app for Mac and Windows from the same makers. It turns a user's AIs into a game studio: ChatGPT, Claude, Gemini, Grok and DeepSeek each take a job such as lead, builder or tester, and they make a game together while the user watches. No code.", ""]
     (ROOT / "llms.txt").write_text("\n".join(t))
 
 if __name__ == "__main__":

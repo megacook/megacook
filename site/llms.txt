@@ -110,4 +110,4 @@ Key facts:
 
 ## Sister product
 
-- [Rage Prompt](https://rageprompt.si/): a free beta desktop app for Mac and Windows from the same makers. It puts all of a user's AIs (ChatGPT, Claude, Grok, Gemini, DeepSeek) in one chat, each with a role such as Lead, Builder or Tester, and they build a game together while the user watches. No code.
+- [Rage Prompt](https://rageprompt.si/): a free beta desktop app for Mac and Windows from the same makers. It turns a user's AIs into a game studio: ChatGPT, Claude, Gemini, Grok and DeepSeek each take a job such as lead, builder or tester, and they make a game together while the user watches. No code.
