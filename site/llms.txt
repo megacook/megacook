@@ -107,3 +107,7 @@ Key facts:
 ## Source
 
 - [GitHub repository](https://github.com/megacook/megacook)
+
+## Sister product
+
+- [Rage Prompt](https://rageprompt.si/): a free beta desktop app for Mac and Windows from the same makers. Beginners describe a game in plain words and a team of AIs builds it, using the AI accounts they already have. No code.

@@ -16,21 +16,22 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What are sub-agents in AI? Subagents explained simply", "description": "Sub-agents are helper AI sessions started by the main AI to do part of a job. What they are, why they exist, and why they use your plan faster.", "dateModified": "2026-12-13", "mainEntityOfPage": "https://megacook.si/guides/what-are-sub-agents/", "author": {"@type": "Organization", "name": "Megacook", "url": "https://megacook.si/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are sub-agents in AI?", "acceptedAnswer": {"@type": "Answer", "text": "Helper AI sessions that the main one starts. The joke version: you are the overlord, the main AI is the manager, the sub-agents are the staff. Each takes one piece of the job and reports back."}}, {"@type": "Question", "name": "How do I use sub-agents without coding?", "acceptedAnswer": {"@type": "Answer", "text": "Just ask. Type: Use a separate sub-agent for each of these tasks: [task 1], [task 2], [task 3]. Run them at the same time and report what each one did."}}, {"@type": "Question", "name": "Do sub-agents cost more?", "acceptedAnswer": {"@type": "Answer", "text": "They use your plan faster. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation (Anthropic docs). More agents means the plan is used up faster. See the calculator ."}}, {"@type": "Question", "name": "What goes wrong with sub-agents?", "acceptedAnswer": {"@type": "Answer", "text": "Two agents changing the same file overwrite each other. Fix it by splitting work so no files are shared, and by giving each its own copy, a git worktree ."}}, {"@type": "Question", "name": "How does megacook use sub-agents?", "acceptedAnswer": {"@type": "Answer", "text": "Type swarm it : it splits the job into pieces that share no files, starts one sub-agent per piece and merges only pieces that ran. See agent swarm and get the skill ."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What are sub-agents in AI? Subagents explained simply", "description": "Sub-agents are helper AI sessions started by the main AI to do part of a job. What they are, why they exist, and why they use your plan faster.", "dateModified": "2026-12-17", "mainEntityOfPage": "https://megacook.si/guides/what-are-sub-agents/", "author": {"@type": "Organization", "name": "Megacook", "url": "https://megacook.si/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are sub-agents in AI?", "acceptedAnswer": {"@type": "Answer", "text": "Helper AI sessions that the main one starts. The joke version: you are the overlord, the main AI is the manager, the sub-agents are the staff. Each takes one piece of the job and reports back."}}, {"@type": "Question", "name": "How do I use sub-agents without coding?", "acceptedAnswer": {"@type": "Answer", "text": "Just ask. Type: Use a separate sub-agent for each of these tasks: [task 1], [task 2], [task 3]. Run them at the same time and report what each one did."}}, {"@type": "Question", "name": "Do sub-agents cost more?", "acceptedAnswer": {"@type": "Answer", "text": "They use your plan faster. In Claude Code, sub-agent requests count toward the same usage limits as the main conversation (Anthropic docs). More agents means the plan is used up faster. See the calculator ."}}, {"@type": "Question", "name": "What goes wrong with sub-agents?", "acceptedAnswer": {"@type": "Answer", "text": "Two agents changing the same file overwrite each other. Fix it by splitting work so no files are shared, and by giving each its own copy, a git worktree ."}}, {"@type": "Question", "name": "How does megacook use sub-agents?", "acceptedAnswer": {"@type": "Answer", "text": "Type swarm it : it splits the job into pieces that share no files, starts one sub-agent per piece and merges only pieces that ran. See agent swarm and get the skill ."}}]}]}</script>
 </head>
 <body class="guide">
 <div class="hull">
   <div class="top small">
-    <div class="serial"><a href="/">MEGACOOK.SI</a><br><a href="/guides/">GUIDES</a> // UPDATED 2026-12-13</div>
+    <div class="serial"><a href="/">MEGACOOK.SI</a><br><a href="/guides/">GUIDES</a> // UPDATED 2026-12-17</div>
     <div class="barcode" aria-hidden="true"></div>
   </div>
   <nav class="nav small" aria-label="Site">
-    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a><a class="build" href="https://rageprompt.si/">Build a game <span aria-hidden="true">↗</span></a>
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a><a class="build" href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=nav">Build a game <span aria-hidden="true">↗</span></a>
   </nav>
   <main>
     <article class="center plain article">
       <h1 class="gh">What are sub-agents in AI? Subagents explained simply</h1>
       <p class="lede">Sub-agents are helper AI sessions started by the main AI to do one part of a job. The main AI acts as manager and the sub-agents do the work, often at the same time.</p>
+      <aside class="rp-call" aria-label="Rage Prompt"><p><b>Want to make a game?</b> Rage Prompt is a free app for Mac and Windows that builds games from plain words, using the AI accounts you already have. No code.</p><a class="btn inv" href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=guide-top">Try Rage Prompt <span aria-hidden="true">↗</span></a></aside>
       <h2>What are sub-agents in AI?</h2>
       <p>Helper AI sessions that the main one starts. The joke version: you are the overlord, the main AI is the manager, the sub-agents are the staff. Each takes one piece of the job and reports back.</p>
       <h2>How do I use sub-agents without coding?</h2>
@@ -45,7 +46,8 @@
       <ul><li><a href="/guides/what-is-an-agent-swarm/">What does &quot;swarm it&quot; mean? AI agent swarms explained</a></li><li><a href="/guides/how-to-run-multiple-ai-agents-at-once/">How to run multiple AI agents in parallel (no coding)</a></li><li><a href="/guides/what-is-a-git-worktree/">Git worktree explained simply: worktrees for AI agents</a></li><li><a href="/guides/what-is-an-agent-skill/">What is an agent skill? SKILL.md and Claude skills explained</a></li></ul>
     </article>
     <div class="center" style="margin-top:50px">
-      <div class="block"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
+      <div class="block rp-end"><p class="small">Make games with AI</p><p class="big">Build a game. No code.</p><p>Rage Prompt is a free app for Mac and Windows. Describe your game in plain words and a team of AIs builds it while you watch, using the AI accounts you already have.</p><a class="btn" href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=guide-end">Get Rage Prompt <span aria-hidden="true">↗</span></a></div>
+      <div class="block" style="margin-top:14px"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
     </div>
   </main>
   <footer class="small">
@@ -57,6 +59,7 @@
       <a href="/chat/">Chat apps</a>
       <a href="/fine-print/">Fine print</a>
       <a href="https://github.com/megacook/megacook">GitHub</a>
+      <a href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=footer">Rage Prompt ↗</a>
     </div>
     <div>Free. MIT licence. No accounts. <a href="/fine-print/#stats">Cookies</a></div>
     <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>

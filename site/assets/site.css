@@ -231,3 +231,12 @@ section.band.first { margin-top: 30px; }
 .nav a.build span { display: inline-block; transition: transform .15s ease; }
 .nav a.build:hover span { transform: translate(2px, -2px); }
 @media (prefers-reduced-motion: reduce) { .nav a.build, .nav a.build span { transition: none; } .nav a.build:hover, .nav a.build:hover span { transform: none; } }
+
+/* Rage Prompt pointers */
+.rp-call { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; border: 3px solid var(--ink); padding: 14px 16px; margin: 18px 0 26px; }
+.rp-call p { margin: 0; flex: 1 1 280px; font-weight: 500; }
+.rp-call b { font-weight: 700; }
+.rp-call .btn { white-space: nowrap; }
+.rp-end .small { color: var(--hull); margin: 0 0 6px; }
+.rp-band .block { display: grid; gap: 6px 24px; }
+@media (min-width: 760px) { .rp-band .block { grid-template-columns: 1fr auto; align-items: end; } }

@@ -55,13 +55,14 @@ HEAD = """<!doctype html>
     <div class="barcode" aria-hidden="true"></div>
   </div>
   <nav class="nav small" aria-label="Site">
-    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a>
+    <a href="/#spells">Spells</a><a href="/calculator/">Calculator</a><a href="/rage/">Rage button</a><a href="/guides/">Learn</a><a href="https://github.com/megacook/megacook">GitHub</a><a class="build" href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=nav">Build a game <span aria-hidden="true">↗</span></a>
   </nav>
   <main>
 """
 FOOT = """
     <div class="center" style="margin-top:50px">
-      <div class="block"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
+      <div class="block rp-end"><p class="small">Make games with AI</p><p class="big">Build a game. No code.</p><p>Rage Prompt is a free app for Mac and Windows. Describe your game in plain words and a team of AIs builds it while you watch, using the AI accounts you already have.</p><a class="btn" href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=guide-end">Get Rage Prompt <span aria-hidden="true">↗</span></a></div>
+      <div class="block" style="margin-top:14px"><p class="big">Megacook your vibecode.</p><p>A free skill for AI coding tools. One command to install.</p><a class="btn" href="/#get">Get the skill</a> <a class="btn" href="/rage/">Rage button</a></div>
     </div>
   </main>
   <footer class="small">
@@ -73,6 +74,7 @@ FOOT = """
       <a href="/chat/">Chat apps</a>
       <a href="/fine-print/">Fine print</a>
       <a href="https://github.com/megacook/megacook">GitHub</a>
+      <a href="https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=footer">Rage Prompt ↗</a>
     </div>
     <div>Free. MIT licence. No accounts. <a href="/fine-print/#stats">Cookies</a></div>
     <div>Not affiliated with any streamer or AI company. Tool names belong to their owners.</div>
@@ -82,6 +84,18 @@ FOOT = """
 </body>
 </html>
 """
+
+GAMEY = ("game", "roblox", "obby", "tycoon", "simulator", "clicker", "xqc")
+def rp_callout(g):
+    """A Rage Prompt pointer under every guide's opening answer. Game guides get the direct offer."""
+    u = "https://rageprompt.si/?utm_source=megacook&amp;utm_medium=referral&amp;utm_campaign=crosspromo&amp;utm_content=guide-top"
+    if "roblox" in g["slug"]:
+        t, b = "Rather skip the code?", "Rage Prompt is a free app for Mac and Windows that builds games from plain words while you watch. Browser games work today; Roblox support is in early testing."
+    elif any(w in g["slug"] for w in GAMEY):
+        t, b = "Rather skip the code?", "Rage Prompt makes this kind of game for you: describe it in plain words and a team of AIs builds it while you watch. Free app for Mac and Windows."
+    else:
+        t, b = "Want to make a game?", "Rage Prompt is a free app for Mac and Windows that builds games from plain words, using the AI accounts you already have. No code."
+    return f'      <aside class="rp-call" aria-label="Rage Prompt"><p><b>{t}</b> {b}</p><a class="btn inv" href="{u}">Try Rage Prompt <span aria-hidden="true">↗</span></a></aside>\n'
 
 def strip(h):
     import re
@@ -98,6 +112,7 @@ def page(g):
     out = HEAD.format(title=html.escape(g["title"], quote=True), desc=html.escape(g["desc"], quote=True), url=url, date=TODAY,
                       ld='<script type="application/ld+json">' + json.dumps(ld) + "</script>")
     out += f'    <article class="center plain article">\n      <h1 class="gh">{html.escape(g["title"])}</h1>\n      <p class="lede">{html.escape(g["summary"])}</p>\n'
+    out += rp_callout(g)
     for q, a in qa:
         out += f"      <h2>{html.escape(q)}</h2>\n      {a}\n"
     rel = [BY[r] for r in g.get("related", []) if r in BY and r != g["slug"]]
@@ -147,7 +162,8 @@ def llms():
           f"- [Chat apps]({BASE}/chat/): a paste-in block for chat apps without a coding tool",
           f"- [Fine print]({BASE}/fine-print/): what it does to a project, what was tested, what it costs"]
     t += ["", "## Guides", ""] + [f"- [{g['title']}]({BASE}/guides/{g['slug']}/): {g['summary']}" for g in GUIDES]
-    t += ["", "## Source", "", "- [GitHub repository](https://github.com/megacook/megacook)", ""]
+    t += ["", "## Source", "", "- [GitHub repository](https://github.com/megacook/megacook)", "",
+          "## Sister product", "", "- [Rage Prompt](https://rageprompt.si/): a free beta desktop app for Mac and Windows from the same makers. Beginners describe a game in plain words and a team of AIs builds it, using the AI accounts they already have. No code.", ""]
     (ROOT / "llms.txt").write_text("\n".join(t))
 
 if __name__ == "__main__":
